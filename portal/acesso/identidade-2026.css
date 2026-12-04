@@ -1,0 +1,77 @@
+/* Portal Imersão Azul · tela de acesso e área logada na identidade oficial do Instituto Gaia Soul (manual final 23-11-26).
+   Camada por cima do area.css e do estilo da página: só troca o visual (Barlow, 6 cores chapadas, sem gradiente). */
+:root{
+  --areia:#F3EBDD;--agua:#8CDBEA;--petroleo:#126782;--petroleo-2:#0A2342;--penumbra:#126782;--marinho:#0A2342;--marinho-2:#0A2342;
+  --texto:#0A2342;--ink-md:rgba(10,35,66,.8);--ink-lt:rgba(10,35,66,.62);
+  --t:'Barlow Condensed',sans-serif;--c:'Barlow',sans-serif;
+  --turquesa:#2CA6A4;--claro:#8CDBEA;--branco:#FFFFFF;
+}
+body{background:var(--areia);color:var(--texto)}
+.topbar{background:var(--marinho)}
+.topbar img{height:50px}
+.topbar nav a{font:500 .95rem var(--c)!important;letter-spacing:0!important;text-transform:none!important}
+.topbar nav a.on{border-bottom:3px solid var(--claro)!important}
+.topbar .conta a{font:700 .9rem var(--c)!important;letter-spacing:0!important;text-transform:none!important;color:var(--claro)}
+.topbar .sair{border-radius:999px;border:2px solid var(--claro);font:700 .9rem var(--c);letter-spacing:0;text-transform:none}
+.abas-mob{background:var(--marinho)!important}
+.abas-mob a{font:500 .92rem var(--c)!important;letter-spacing:0!important;text-transform:none!important}
+
+/* topo: cor chapada Azul Maré, foto real numa janela redonda abraçada pelo arco */
+.hero{background:var(--petroleo)!important;color:var(--branco);padding:4rem 1.6rem 4.4rem}
+.hero::before{content:'';background:none;opacity:1;position:absolute;inset:0;pointer-events:none}
+.hero .badge{color:var(--claro);font:700 .74rem var(--c);letter-spacing:.26em}
+.hero .badge::before{height:3px;border-radius:3px}
+.hero h1{font-family:var(--t);font-weight:800;color:var(--branco);font-size:clamp(2.6rem,5.6vw,4.6rem)}
+.hero h1 span{color:var(--claro)}
+.hero p{color:var(--branco);opacity:.9}
+.hero::after{content:'';position:absolute;top:50%;right:max(1.6rem,calc(50% - 560px));transform:translateY(-50%);width:300px;height:300px;border-radius:50%;
+  background:url('../../imagens/estande-imersao-azul.jpg') center 45%/cover;
+  outline:5px solid var(--turquesa);outline-offset:12px}
+.hero>*{padding-right:340px}
+.hero #heroTxt,.hero>p{padding-right:max(340px,calc(100% - 640px))}
+@media(max-width:900px){.hero::after{display:none}.hero>*{padding-right:0}.hero #heroTxt,.hero>p{padding-right:0}}
+
+/* títulos */
+.passo h3,.cab h2,.atalho b,.faixa h3,.livro b,.vcard .tela b,.vcard div.txt b,.player b,.bloco h3,.tabela b,.ficha b,.mais b,.leitor header b,.card h2{font-family:var(--t)!important;font-weight:800!important}
+.passo h3,.cab h2,.atalho b,.livro b,.vcard div.txt b,.bloco h3,.tabela b,.ficha b,.mais b,.card h2{color:var(--petroleo)}
+.op .ic,.atalho .ic,.etapas div::before{font-family:var(--t);font-weight:800;color:var(--turquesa);opacity:1}
+.lado a{font-family:var(--t)!important;font-weight:800}
+.prof{color:var(--turquesa)!important;font:700 .74rem var(--c)!important;letter-spacing:.26em!important}
+.prof::before{height:3px!important;border-radius:3px}
+
+/* abas, cartão e formulário */
+.abas{border-bottom:2px solid rgba(10,35,66,.15)}
+.abas button{font:700 .95rem var(--c);letter-spacing:0;text-transform:none}
+.abas button.on{color:var(--petroleo);border-bottom-color:var(--turquesa);background:var(--branco)}
+.card{border-top:0;border-radius:0 0 18px 18px}
+.prog{font:700 .74rem var(--c);letter-spacing:.14em}
+.barra{height:4px;background:var(--areia);border-radius:4px}.barra i{background:var(--turquesa);border-radius:4px}
+.opcoes{border-top:0;gap:.55rem}
+.op{border:2px solid var(--areia);border-radius:14px;padding:1rem .9rem;background:var(--branco)}
+.op:hover{background:var(--areia);padding-left:1.1rem}
+.op.on{background:var(--petroleo);border-color:var(--petroleo);padding-left:1.1rem}
+.op.chip{border:2px solid var(--areia);border-radius:999px}
+.op.chip.on{border-color:var(--petroleo)}
+label{font:700 .74rem var(--c);letter-spacing:.12em;color:var(--ink-md)}
+input,select{border-bottom:2px solid rgba(10,35,66,.2)}
+input:focus,select:focus{border-bottom-color:var(--turquesa)}
+.btn{border-radius:999px;font:700 1rem var(--c);letter-spacing:0;text-transform:none;background:var(--petroleo)}
+.btn:hover{background:var(--marinho)}
+.btn.ghost{background:transparent;color:var(--petroleo);border:2px solid var(--petroleo)}
+.msg.ok{border-color:var(--turquesa);color:var(--petroleo);background:rgba(44,166,164,.08)}
+.ajuda a{color:var(--petroleo)}
+
+/* área logada */
+.cab{border-bottom:2px solid rgba(10,35,66,.12)}
+.atalhos{border-top:2px solid var(--petroleo)}
+.atalho em{color:var(--turquesa);font:700 .78rem var(--c);letter-spacing:.1em}
+.faixa{background:var(--marinho);border-radius:18px}
+.faixa::before{background:none}
+.vcard .tela,.player{background:var(--petroleo)!important}
+.vcard .tela::before{background:none!important}
+.livro img{border-radius:6px}
+
+footer{background:var(--marinho);color:rgba(255,255,255,.75)}
+footer a{color:var(--claro)}
+
+.bloco{border-color:rgba(18,103,130,.35)!important}.grupo::after{background:rgba(18,103,130,.3)!important}

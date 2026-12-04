@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Imersão Azul  A Escola que Lidera o Futuro</title>
+  <title>Imersão Azul: A Escola que Lidera o Futuro</title>
   <meta name="description" content="Projeto Imersão Azul: educação oceânica, realidade virtual e conteúdo pedagógico para todas as escolas." />
   <link rel="icon" type="image/png" sizes="512x512" href="imagens/favicon-imersao-azul.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="imagens/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
   <style>
@@ -97,7 +97,7 @@
 
     /* === HERO === */
     #hero { min-height:100vh; position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:120px 1.5rem 5rem; overflow:hidden; }
-    .hero-bg { position:absolute; inset:-1px -2px; background:linear-gradient(to bottom, rgba(9,24,38,.35) 0%, rgba(9,24,38,.6) 55%, rgba(9,24,38,.97) 100%), url('imagens/hero-capa.jpg') center center/cover no-repeat; }
+    .hero-bg { position:absolute; inset:-1px -2px; background:url('imagens/hero-capa.jpg') center center/cover no-repeat; }
     .hero-c { position:relative; z-index:1; max-width:920px; }
     .hero-badge { display:inline-flex; align-items:center; gap:.5rem; background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.2); border-radius:6px; padding:.35rem .95rem; font-size:.68rem; font-weight:600; letter-spacing:2px; text-transform:uppercase; color:rgba(255,255,255,.88); margin-bottom:1.6rem; }
     .hero-badge .dot { width:6px; height:6px; border-radius:50%; background:var(--teal); }
@@ -169,7 +169,7 @@
     .quiz-result p { font-size:.95rem; color:var(--ink-md); margin:.75rem 0 1.5rem; line-height:1.7; }
     .quiz-result .share-hint { font-size:.78rem; color:var(--ink-lt); margin-top:.75rem; }
     #quiz-inner { position:relative; }
-    .quiz-ocean-fact { background:linear-gradient(135deg,var(--teal),var(--teal2)); border-radius:12px; padding:1rem 1.25rem; margin-top:1rem; display:none; }
+    .quiz-ocean-fact { background:#126782; border-radius:12px; padding:1rem 1.25rem; margin-top:1rem; display:none; }
     .quiz-ocean-fact.show { display:block; }
     .quiz-ocean-fact p { font-size:.82rem; color:var(--white); line-height:1.65; }
     .quiz-ocean-fact strong { font-weight:600; }
@@ -184,7 +184,7 @@
     .ig:hover img { transform:scale(1.06); }
     .ig-tall { grid-row:span 2; }
     .ig-wide { grid-column:span 2; }
-    .ig-overlay { position:absolute; inset:0; background:linear-gradient(to top,rgba(9,24,38,.78) 0%,transparent 52%); display:flex; align-items:flex-end; padding:1.2rem 1.4rem; }
+    .ig-overlay { position:absolute; inset:0; background:rgba(10,35,66,.55); display:flex; align-items:flex-end; padding:1.2rem 1.4rem; }
     .ig-overlay span { font-family:var(--fh); font-size:.8rem; font-weight:700; color:var(--white); letter-spacing:.8px; text-shadow:0 1px 6px rgba(0,0,0,.5); }
     .gal-caption { padding:2.5rem 0 0; text-align:center; }
     .gal-caption p { font-size:1.05rem; font-family:var(--fh); font-weight:600; color:var(--teal-lt); line-height:1.8; max-width:580px; margin:0 auto; letter-spacing:.2px; text-shadow:0 0 28px rgba(125,212,232,.25); }
@@ -297,7 +297,7 @@
     .bi p { font-size:.78rem; color:var(--ink-md); line-height:1.68; }
 
     /* === ESG STRIP  escuro === */
-    #esg { padding:5.5rem 1.5rem; background:linear-gradient(135deg,#0a2238 0%,#0d3048 100%); border-top:1px solid rgba(255,255,255,.06); }
+    #esg { padding:5.5rem 1.5rem; background:#0A2342; border-top:1px solid rgba(255,255,255,.06); }
     .esg-inner { display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center; max-width:1060px; margin:0 auto; }
     .esg-text .h2 { margin-bottom:1rem; }
     .esg-text .sub { margin-bottom:2rem; }
@@ -326,7 +326,7 @@
 
     /* === CTA FINAL === */
     #cta { padding:7rem 1.5rem; position:relative; overflow:hidden; text-align:center; }
-    .cta-bg { position:absolute; inset:0; background:linear-gradient(to bottom,rgba(9,24,38,.78) 0%,rgba(9,24,38,.93) 100%), url('https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=2000&q=80') center/cover no-repeat; }
+    .cta-bg { position:absolute; inset:0; background:url('https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=2000&q=80') center/cover no-repeat; }
     .cta-c { position:relative; z-index:1; max-width:740px; margin:0 auto; }
     .cta-ey { font-size:.67rem; letter-spacing:2.8px; text-transform:uppercase; color:var(--teal-lt); font-weight:600; margin-bottom:1.4rem; display:block; }
     .cta-h { font-family:var(--fh); font-size:clamp(1.9rem,4vw,3rem); font-weight:800; line-height:1.18; letter-spacing:-.3px; margin-bottom:1.2rem; }
@@ -482,6 +482,233 @@
       }
     }
   </style>
+<style id="identidade-2026">
+/* Imersão Azul · identidade oficial Instituto Gaia Soul (manual final 23-11-26).
+   Camada aplicada POR CIMA do CSS original das páginas index, professores, acesso-ebooks e confirmar-professores.
+   Só Barlow Condensed ExtraBold (títulos, caixa-alta) + Barlow. Só as 6 cores do manual, chapadas.
+   Sem gradiente, sem sombra, sem brilho, sem blur. Conteúdo, links, scripts e formulários ficam intactos. */
+
+:root{
+  --profundo:#0A2342;--mare:#126782;--turquesa:#2CA6A4;--claro:#8CDBEA;--areia:#F3EBDD;--mangue:#329020;--branco:#FFFFFF;
+  --fh:'Barlow Condensed',sans-serif;--fb:'Barlow',sans-serif;
+  /* tokens antigos remapeados para a paleta do manual */
+  --deep:#0A2342;--deep2:#0A2342;--teal:#126782;--teal2:#0A2342;--teal-lt:#8CDBEA;
+  --sand:#F3EBDD;--fog:#F3EBDD;--white:#FFFFFF;
+  --ink:#0A2342;--ink-md:#0A2342;--ink-lt:#126782;
+  --gold:#2CA6A4;--gold-lt:#F3EBDD;--sage:#2CA6A4;--coral:#0A2342;
+  --muted:rgba(255,255,255,.86);
+}
+body{font-family:var(--fb)!important}
+*,*::before,*::after{box-shadow:none!important;text-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+
+/* ---------- tipografia ---------- */
+h1,h2,h3,h4,h5,.h2,.hero-h1,.cta-h,.mq,.ctr-val,.proof-item .pv,.score-big,.quiz-q,.cnum .v,
+.nome,.hero h1,.pain-card h3,.pillar h3,.inov-item h4,.flip-f h4,.jor-step h4,.tp h4,.bi h4,.esg-p h5,.esg-cert h4,
+.parceiro-card h4,.ft-brand-name,.ft-col h5,.cs-badge p,.ig-overlay span,.gal-caption p{
+  font-family:var(--fh)!important;font-weight:800!important;text-transform:uppercase;letter-spacing:0!important;font-style:normal!important}
+.h2,.cta-h{font-size:clamp(2.3rem,4.6vw,3.7rem)!important;line-height:.98!important}
+.hero-h1{font-size:clamp(3rem,8vw,6.2rem)!important;line-height:.94!important}
+.hero h1{font-size:clamp(2.2rem,5vw,3.4rem)!important;line-height:1!important}
+.pain-card h3,.pillar h3,.inov-item h4,.flip-f h4,.tp h4,.bi h4,.esg-p h5,.esg-cert h4,.parceiro-card h4{font-size:1.28rem!important;line-height:1.05!important}
+.jor-step h4{font-size:1.02rem!important}
+.quiz-q{font-size:1.45rem!important;line-height:1.1!important}
+.mq{font-size:clamp(1.8rem,3.4vw,2.7rem)!important;line-height:1.05!important}
+.proof-item .pv,.ctr-val,.score-big,.cnum .v{font-size:clamp(2.2rem,5vw,3.6rem)!important;line-height:1!important}
+.cnum .v{font-size:2rem!important}
+.btn,.btn-sub,.btn-primary,.btn-send,.btn-dl,button{font-family:var(--fb)!important}
+.btn{font-weight:700!important;letter-spacing:0;border-radius:999px!important}
+.lbl,.cred-lbl,.welcome-badge,.hero-badge,.badge{font-family:var(--fb)!important;font-weight:700!important;letter-spacing:.22em!important}
+.lbl{color:var(--turquesa)!important}.lbl::before{background:var(--turquesa)!important;height:3px!important;width:34px!important}
+.lbl-dk,.lbl-dk::before{color:var(--mare)!important}.lbl-dk::before{background:var(--mare)!important}
+.sub,.sol-desc,.hero-p{color:rgba(255,255,255,.88)!important}
+.sub-dk{color:var(--profundo)!important}
+.hero-h1 .accent,.hero h1 .nome,.hero h1 .acc{color:var(--claro)!important}
+.hero-h1 .accent-g{color:var(--areia)!important}
+
+/* ---------- botões chapados ---------- */
+.btn-primary,.btn-sub,.btn-send{background:var(--mare)!important;color:var(--branco)!important}
+.btn-primary:hover,.btn-sub:hover,.btn-send:hover{background:var(--profundo)!important}
+.btn-ghost{border:2px solid var(--claro)!important;color:var(--branco)!important;background:transparent!important}
+.btn-ghost:hover{background:var(--claro)!important;color:var(--profundo)!important}
+.btn-gold{background:var(--turquesa)!important;color:var(--profundo)!important}
+.btn-ink{background:var(--profundo)!important;color:var(--branco)!important}
+.btn-outline-dk{border:2px solid var(--profundo)!important;color:var(--profundo)!important}
+.btn-outline-dk:hover{background:var(--profundo)!important;color:var(--branco)!important}
+#hero .btn-primary,#cta .btn-primary,#esg .btn-primary,#solucao .btn-primary,.hero .btn-primary{background:var(--claro)!important;color:var(--profundo)!important}
+#hero .btn-primary:hover,#cta .btn-primary:hover,.hero .btn-primary:hover{background:var(--branco)!important}
+
+/* ---------- topo ---------- */
+#navbar{background:transparent}
+#navbar.scrolled{background:var(--profundo)!important}
+#navbar.scrolled .nav-links a{color:var(--branco)!important}
+#navbar.scrolled .nav-links a:hover,.nav-links a:hover{color:var(--claro)!important}
+#navbar.scrolled .hamburger span{background:var(--branco)!important}
+.nav-links a{font-family:var(--fb)!important;font-weight:500!important}
+.mob-menu{background:var(--profundo)!important;border-top:0!important}
+.mob-menu a{color:var(--branco)!important;border-bottom:1px solid rgba(255,255,255,.16)!important;font-family:var(--fh);font-weight:800;text-transform:uppercase;font-size:1.5rem!important}
+.mob-cta a{font-family:var(--fb)!important;text-transform:none!important;font-size:.9rem!important}
+.topbar{background:var(--profundo)!important}
+
+/* ---------- hero: foto real + cor chapada, arco da logo por trás do texto ---------- */
+.hero-c{z-index:2}
+.hero-badge,.welcome-badge,.badge{background:var(--claro)!important;border:0!important;color:var(--profundo)!important;border-radius:999px!important}
+.hero-badge .dot,.badge .dot{background:var(--mare)!important}
+.hero-logo-card{background:var(--branco)!important;border:0!important;border-radius:22px!important}
+.proof-bar{border-top:2px solid var(--claro)!important}
+.proof-item .pl,.hero-logo-note{color:var(--branco)!important;opacity:.86}
+.scroll-hint{display:none}
+
+/* ---------- seções: só cor chapada ---------- */
+#pain,#inovacao,#beneficios,#conteudo,#quiz{background:var(--areia)!important}
+#ganhos,#credibilidade{background:var(--branco)!important;border-top:0!important}
+#solucao,#jornada,#galeria,#impacto,#contato,#cta,.hero,footer,#footer{background:var(--profundo)!important}
+#esg{background:var(--mare)!important;border-top:0!important}
+#impacto,#galeria{border-top:0!important}
+.vr-strip,#vr-strip{background:var(--mare)!important}
+#vr-strip [style*="font-size:2.8rem"],#vr-strip [style*="font-size:1.4rem"]{display:none!important}
+#vr-strip [style*="border-radius:10px"]{background:var(--profundo)!important;border-radius:999px!important}
+#vr-strip p[style*="font-family"]{font-size:1.6rem!important}
+
+/* ---------- cartões: chapados, sem sombra, sem ícone solto ---------- */
+.pain-icon{display:none!important}
+.pain-card,.bi,.cnum,.parceiro-card,.tabs-w,.quiz-box{background:var(--branco)!important;border:0!important;border-radius:22px!important}
+.pain-card:hover,.parceiro-card:hover{transform:none!important}
+.pillar,.esg-cert,.jor-detail,.jor-box{background:var(--mare)!important;border:0!important;border-radius:22px!important}
+.pillar:hover{border:0!important}
+.pillar p,.esg-cert p,.jor-detail p{color:var(--branco)!important}
+.p-ico,.inov-ico,.ec-ico{background:var(--claro)!important;color:var(--profundo)!important;border-radius:50%!important}
+.p-ico *,.inov-ico *,.ec-ico *{color:var(--profundo)!important}
+.flip-f{background:var(--branco)!important;border:0!important}
+.flip-b{background:var(--mare)!important}
+.tag,.tag-teal,.tag-gold,.tag-sage,.bncc-tag,.dtag{background:var(--claro)!important;color:var(--profundo)!important;border:0!important;border-radius:999px!important}
+.jor-bub{background:var(--claro)!important;border:0!important}
+.jor-track::before{background:var(--claro)!important;height:3px!important}
+.ctr-divider{background:var(--claro)!important}
+.esg-dot{background:var(--claro)!important}
+.ti.active{color:var(--mare)!important;border-bottom-color:var(--mare)!important}
+.bt.active{background:var(--mare)!important;border-color:var(--mare)!important}
+.bt{border:2px solid var(--profundo)!important;color:var(--profundo)!important;border-radius:999px!important}
+.bt.active{color:var(--branco)!important}
+.bi:hover,.qopt:hover{border-color:var(--mare)!important}
+.cs-badge{background:var(--areia)!important;border-radius:999px!important}
+
+/* ---------- quiz ---------- */
+.qopt{background:var(--areia)!important;border:2px solid var(--profundo)!important;color:var(--profundo)!important;border-radius:999px!important}
+.qopt:hover{background:var(--claro)!important;color:var(--profundo)!important}
+.qopt.correct{background:var(--turquesa)!important;border-color:var(--turquesa)!important;color:var(--profundo)!important}
+.qopt.wrong{background:var(--areia)!important;border:2px dashed var(--profundo)!important;color:var(--profundo)!important}
+.quiz-feedback.ok{background:var(--claro)!important;color:var(--profundo)!important;border:0!important}
+.quiz-feedback.nok{background:var(--areia)!important;color:var(--profundo)!important;border:2px solid var(--profundo)!important}
+.quiz-ocean-fact{background:var(--mare)!important}
+.qp{background:var(--areia)!important}.qp.done,.qp.active{background:var(--mare)!important}
+.quiz-result .score-big{color:var(--mare)!important}
+
+/* ---------- fotos reais em janela curva, sem moldura ---------- */
+.ig{border-radius:140px 28px 140px 28px!important;border:0!important}
+.ig-overlay{background:transparent!important;align-items:flex-end}
+.ig-overlay span{background:var(--profundo);color:var(--branco);padding:.35rem .9rem;border-radius:999px;font-size:1.05rem!important}
+.gal-caption p{color:var(--claro)!important}
+.cs-card{border-radius:120px 24px 120px 24px!important;border:0!important}
+.cs-card-2{border-radius:24px 120px 24px 120px!important}
+.parceiro-logo img{border-radius:0!important}
+
+/* ---------- formulários (mesmos campos, só visual) ---------- */
+.fg input,.fg textarea,.fg select,input,textarea,select{font-family:var(--fb)!important}
+.fg input,.fg textarea,.fg select{background:var(--branco)!important;color:var(--profundo)!important;border:2px solid var(--claro)!important;border-radius:14px!important}
+.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--turquesa)!important}
+.fg input::placeholder,.fg textarea::placeholder{color:var(--mare)!important;opacity:.7}
+.fg label{color:var(--branco)!important}
+
+/* ---------- rodapé ---------- */
+.ft-col h5{color:var(--claro)!important;font-size:1.2rem!important}
+.ft-col a,.ft-col li,.ft-col p,footer p{color:rgba(255,255,255,.82)!important}
+.ft-col a:hover{color:var(--claro)!important}
+
+/* ---------- pós-escrita: acesso-ebooks e confirmar-professores ---------- */
+.hero{background:var(--profundo)!important}
+
+/* emojis coloridos fora da paleta: ocultos (o texto de cada item fica) */
+.flip-f .fi,.fb-icon,.cs-badge .cb-icon,.jor-bub{filter:grayscale(1)}
+.flip-f .fi,.fb-icon{display:none!important}
+.flip-f{background:var(--areia)!important}
+#ganhos{background:var(--branco)!important}
+.flip-b h4,.flip-b p{color:var(--branco)!important}
+.ci span{color:var(--profundo)!important;display:inline!important}
+
+/* hero: fundo chapado + foto real (Baía do Iguape) em janela circular com o arco da logo, sobreposição chapada */
+.hero-bg{background:var(--profundo)!important;overflow:hidden}
+.hero-bg::before,.hero-bg::after{content:'';position:absolute;left:50%;top:50%;width:max(1100px,92vh);height:max(1100px,92vh);transform:translate(-50%,-50%);border-radius:50%}
+.hero-bg::before{background:url('imagens/hero-baia-iguape-aerea.jpg') center/cover no-repeat;border:6px solid var(--claro)}
+.hero-bg::after{background:rgba(10,35,66,.68)}
+#hero::after{content:none!important}
+@media(max-width:700px){.hero-bg::before,.hero-bg::after{width:250vw;height:250vw}}
+/* CTA: foto real do Instituto em janela curva, sobreposição chapada */
+.cta-bg{background:var(--profundo)!important}
+.cta-bg::before,.cta-bg::after{content:'';position:absolute;inset:1.5rem;border-radius:140px 28px 140px 28px}
+.cta-bg::before{background:url('imagens/cta-praia-veleiros.jpg') center/cover no-repeat}
+.cta-bg::after{background:rgba(10,35,66,.80)}
+@media(max-width:700px){.cta-bg::before,.cta-bg::after{inset:.75rem;border-radius:64px 20px 64px 20px}}
+button i.fa-lock,button i.fa-unlock,button i.fa-unlock-keyhole,.fg i.fa-lock,.fg i.fa-unlock{display:none!important}
+
+#jornada{counter-reset:jor}
+.jor-step{counter-increment:jor}
+.jor-bub{background:var(--claro)!important;border:0!important;color:var(--profundo)!important;font-family:var(--fh)!important;font-weight:800!important;filter:none!important}
+.jor-bub::before{content:counter(jor);font-size:1.8rem;line-height:1}
+.p-ico,.inov-ico,.ec-ico,.access-icon{background:var(--claro)!important;color:var(--profundo)!important;border-radius:50%!important}
+.urgency{background:var(--claro)!important;color:var(--profundo)!important;border:0!important;border-radius:999px!important}
+.urgency *{color:var(--profundo)!important}
+
+</style>
+<style id="paleta-2026">
+.cc-ico{background:var(--claro)!important}
+.cc-ico i,.cc-ico .fa-whatsapp,.fa-whatsapp{color:var(--profundo)!important}
+.ben-ico{background:var(--claro)!important;color:var(--profundo)!important}
+.level-badge{background:var(--profundo)!important}
+.sobre-card,.cert-text,.cert-visual,.cert-box,.access-card,.eval-guide,.terms-box,.termo-wrap,.fields-locked-note,.access-link-box,.termo-box,.terms-callout,#prof-nome,#prof-whatsapp,#accessPhone,.field input,.field select{border-color:var(--claro)!important}
+.terms-callout,.terms-box,.termo-wrap,.fields-locked-note,.access-link-box,.termo-box{background:var(--areia)!important}
+.form-section-lbl::after{background:var(--claro)!important}
+input[type=checkbox],input[type=radio]{color:var(--profundo)!important}
+.card,.card *,.page,#form-wrap,#form-wrap *{color:var(--profundo)}
+.card-sub,.card .field label,.privacy-note,.card p{color:var(--mare)!important}
+.card h2,.card h3,.card input,.card select,.card option{color:var(--profundo)!important}
+.success-icon{background:var(--claro)!important;color:var(--profundo)!important}
+.check{background:rgba(140,219,234,.13)!important}
+.cc-ico{color:var(--profundo)!important}
+#website{border-color:var(--claro)!important}
+</style>
+<style id="espelho-instituto">
+/* Espelho do site institutogaiasoul.ong.br: menu branco, botão pílula Azul Claro, títulos em caixa normal com arco turquesa, hero Azul Maré */
+#navbar,#navbar.scrolled{background:var(--branco)!important;padding:.45rem 0!important;border-bottom:0}
+#navbar .nav-links a,#navbar.scrolled .nav-links a{color:var(--profundo)!important;font-weight:600!important;font-size:.88rem!important}
+#navbar .nav-links a:hover{color:var(--mare)!important}
+#navbar .hamburger span,#navbar.scrolled .hamburger span{background:var(--profundo)!important}
+#navbar .nav-cta .btn-ghost{border:2px solid var(--mare)!important;color:var(--mare)!important;background:transparent!important}
+#navbar .nav-cta .btn-ghost:hover{background:var(--mare)!important;color:var(--branco)!important}
+#navbar .nav-cta .btn-primary,#navbar .nav-cta .btn-gold{background:var(--claro)!important;color:var(--profundo)!important}
+.btn{border-radius:60px!important}
+.btn-primary,.btn-sub,.btn-send,.btn-gold{background:var(--claro)!important;color:var(--profundo)!important}
+.btn-primary:hover,.btn-sub:hover,.btn-send:hover,.btn-gold:hover{background:var(--mare)!important;color:var(--branco)!important}
+h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item h4,.flip-f h4,.jor-step h4,.tp h4,.bi h4,.esg-p h5,.esg-cert h4,.parceiro-card h4,.quiz-q{text-transform:none!important}
+.h2,.cta-h{font-size:clamp(2.1rem,4vw,3.1rem)!important;line-height:1.05!important}
+.hero-h1{font-size:clamp(2.6rem,6.4vw,5rem)!important;line-height:1!important}
+.h2::after,.cta-h::after{content:"";display:block;width:46px;height:10px;border-top:3px solid var(--turquesa);border-radius:50%/100% 100% 0 0;margin:.7rem 0 0}
+.pain-intro .h2::after,.sol-hd .h2::after,.quiz-hd .h2::after,.gal-hd .h2::after,.imp-intro .h2::after,.ganhos-hd .h2::after,.jor-hd .h2::after,.ben-hd .h2::after,.ct-hd .h2::after,.sobre-intro .h2::after,.cf-hd .h2::after,.ebooks-hd .h2::after,.faq-hd .h2::after,.cta-c .cta-h::after,#credibilidade .container .h2::after{margin-inline:auto}
+#hero,#hero .hero-c{background:transparent}
+.hero{background:var(--mare)!important}
+#hero{background:var(--mare)!important}
+.hero-badge,.welcome-badge,.badge{background:var(--claro)!important;color:var(--profundo)!important}
+.card,.pain-card,.pillar{border-radius:8px!important}
+.mob-menu{background:var(--branco)!important;border-top:2px solid var(--claro)!important}
+.mob-menu a{color:var(--profundo)!important;border-bottom:1px solid rgba(10,35,66,.12)!important;font-family:var(--fb)!important;font-weight:600!important;text-transform:none!important;font-size:1.05rem!important}
+.mob-menu a:hover{color:var(--mare)!important}
+@media(max-width:700px){
+.hero-bg::before{border-width:0!important}
+.proof-bar{position:relative;z-index:3;background:var(--profundo)!important;padding:1.4rem 1rem!important;border-top:2px solid var(--claro)!important;border-radius:0 0 20px 20px;max-width:100%!important;width:100%!important}
+}
+.mob-cta a{border-bottom:0!important}
+.mob-cta a.btn-ink,.mob-cta a.btn-ghost{background:transparent!important;border:2px solid var(--mare)!important;color:var(--mare)!important}
+.mob-cta a.btn-primary{color:var(--profundo)!important}
+</style>
 </head>
 <body>
 
@@ -538,20 +765,20 @@
       <span class="accent-g">lidera o futuro.</span>
     </h1>
     <p class="hero-p fade-up">
-      O <strong>Projeto Imersão Azul</strong> coloca <strong>óculos de Realidade Virtual</strong> nas mãos dos seus alunos  e os leva ao fundo do oceano sem sair da sala de aula. Uma experiência imersiva que une tecnologia VR, conteúdo BNCC e engajamento real para escolas de diferentes realidades.
+      O <strong>Projeto Imersão Azul</strong> coloca <strong>óculos de Realidade Virtual</strong> nas mãos dos seus alunos e os leva ao fundo do oceano sem sair da sala de aula. Uma experiência imersiva que une tecnologia VR, conteúdo BNCC e engajamento real para escolas de diferentes realidades.
     </p>
     <div class="hero-logos fade-up" aria-label="Apoio institucional Década do Oceano">
-      <span class="hero-logo-note">Apoio Década do Oceano</span>
+      <span class="hero-logo-note">Apoio Década do Oceano (ONU)</span>
       <div class="hero-logo-card">
         <img src="imagens/logo-decada-oceano-hero.png" alt="Década do Oceano 2021-2030" />
       </div>
     </div>
     <div class="hero-ctas fade-up">
-      <a href="#cta" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> Agendar Apresentação Gratuita</a>
-      <a href="#inovacao" class="btn btn-ghost">Ver como funciona <i class="fa-solid fa-arrow-down"></i></a>
+      <a href="#cta" class="btn btn-primary">Agendar Apresentação Gratuita</a>
+      <a href="#inovacao" class="btn btn-ghost">Ver como funciona </a>
     </div>
     <div class="proof-bar fade-up">
-      <div class="proof-item"><span class="pv" data-count="1300" data-suffix="+">1300+</span><span class="pl">Páginas de conteúdo autoral</span></div>
+      <div class="proof-item"><span class="pv" data-count="1300" data-suffix="+">1.300+</span><span class="pl">Páginas de conteúdo autoral</span></div>
       <div class="proof-item"><span class="pv">5</span><span class="pl">Segmentos de ensino</span></div>
       <div class="proof-item"><span class="pv">VR</span><span class="pl">Realidade Virtual</span></div>
       <div class="proof-item"><span class="pv">BNCC</span><span class="pl">Alinhado à Base Nacional Comum Curricular</span></div>
@@ -565,7 +792,7 @@
 <section id="vr-strip" style="background:var(--teal);padding:0;">
   <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.5rem;padding-top:2.5rem;padding-bottom:2.5rem;">
     <div style="display:flex;align-items:center;gap:1.25rem;">
-      <div style="font-size:2.8rem;line-height:1;">🥽</div>
+      <div style="font-size:2.8rem;line-height:1;"></div>
       <div>
         <p style="font-family:var(--fh);font-size:1.05rem;font-weight:800;color:var(--white);margin-bottom:.25rem;">Como funciona na prática?</p>
         <p style="font-size:.88rem;color:rgba(255,255,255,.85);line-height:1.6;max-width:560px;">O aluno coloca os <strong style="color:var(--white);">óculos de realidade virtual</strong> e mergulha em recifes de coral, observa baleias e explora o oceano profundo sem sair da escola, por meio de experiências imersivas de 5 a 10 minutos por aula.</p>
@@ -573,15 +800,15 @@
     </div>
     <div style="display:flex;gap:.75rem;flex-wrap:wrap;flex-shrink:0;">
       <div style="background:rgba(255,255,255,.18);border-radius:10px;padding:.75rem 1.1rem;text-align:center;">
-        <div style="font-size:1.4rem;">🌊</div>
+        <div style="font-size:1.4rem;"></div>
         <p style="font-size:.72rem;font-weight:700;color:var(--white);margin-top:.3rem;">Oceano imersivo</p>
       </div>
       <div style="background:rgba(255,255,255,.18);border-radius:10px;padding:.75rem 1.1rem;text-align:center;">
-        <div style="font-size:1.4rem;">📚</div>
+        <div style="font-size:1.4rem;"></div>
         <p style="font-size:.72rem;font-weight:700;color:var(--white);margin-top:.3rem;">Alinhado à BNCC</p>
       </div>
       <div style="background:rgba(255,255,255,.18);border-radius:10px;padding:.75rem 1.1rem;text-align:center;">
-        <div style="font-size:1.4rem;">🏫</div>
+        <div style="font-size:1.4rem;"></div>
         <p style="font-size:.72rem;font-weight:700;color:var(--white);margin-top:.3rem;">Qualquer série</p>
       </div>
     </div>
@@ -599,29 +826,29 @@
     </div>
     <div class="pain-grid">
       <div class="pain-card fade-up">
-        <div class="pain-icon">📊</div>
+        <div class="pain-icon"></div>
         <h3>Captação cada vez mais competitiva</h3>
-        <p>Os pais estão comparando escolas com base em inovação, projetos especiais e diferenciação real — não apenas em notas.</p>
+        <p>Os pais estão comparando escolas com base em inovação, projetos especiais e diferenciação real, não apenas em notas.</p>
       </div>
       <div class="pain-card fade-up">
-        <div class="pain-icon">🌿</div>
+        <div class="pain-icon"></div>
         <h3>ESG virou critério de escolha</h3>
         <p>Famílias conscientes buscam escolas com compromisso ambiental genuíno. Não basta ter papel reciclado.</p>
       </div>
       <div class="pain-card fade-up">
-        <div class="pain-icon">🧠</div>
+        <div class="pain-icon"></div>
         <h3>Alunos desengajados com o modelo tradicional</h3>
         <p>A geração atual aprende com experiência e imersão. Aula expositiva sobre meio ambiente não gera conexão.</p>
       </div>
       <div class="pain-card fade-up">
-        <div class="pain-icon">🏆</div>
+        <div class="pain-icon"></div>
         <h3>Valor percebido pelos pais é baixo</h3>
         <p>Sem projetos visíveis e experiências marcantes, o investimento na escola passa a ser percebido como "mais do mesmo".</p>
       </div>
     </div>
     <div class="pain-cta-strip fade-up">
       <p>A <strong>Imersão Azul</strong> foi criada para resolver exatamente isso.</p>
-      <a href="#solucao" class="btn btn-ink">Ver a solução <i class="fa-solid fa-arrow-down"></i></a>
+      <a href="#solucao" class="btn btn-ink">Ver a solução </a>
     </div>
   </div>
 </section>
@@ -660,7 +887,7 @@
 <section id="quiz">
   <div class="container">
     <div class="quiz-hd">
-      <span class="lbl lbl-dk fade-up">Teste seus alunos  e você</span>
+      <span class="lbl lbl-dk fade-up">Teste seus alunos e você</span>
       <h2 class="h2 h2-dk fade-up">O oceano está mais perto do que você imagina.</h2>
       <p class="sub sub-dk fade-up" style="margin:.8rem auto 0;">Responda 5 perguntas e descubra o quanto você sabe sobre o oceano. É exatamente esse nível de curiosidade que a Imersão Azul desperta nos alunos.</p>
     </div>
@@ -682,7 +909,7 @@
         <div class="quiz-ocean-fact" id="qfact"></div>
         <div class="quiz-nav">
           <span class="quiz-score-lbl" id="qscore">Pontuação: 0 / 5</span>
-          <button class="btn btn-primary" id="qnext" style="display:none;">Próxima <i class="fa-solid fa-arrow-right"></i></button>
+          <button class="btn btn-primary" id="qnext" style="display:none;">Próxima </button>
         </div>
       </div>
 
@@ -690,8 +917,8 @@
       <div class="quiz-result" id="qresult">
         <div class="score-big" id="qfinal">0/5</div>
         <p id="qmsg"></p>
-        <a href="#cta" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> Quero essa experiência na minha escola</a>
-        <p class="share-hint"><i class="fa-solid fa-circle-info"></i> Imagine seus alunos respondendo isso depois de uma imersão VR no recife de coral.</p>
+        <a href="#cta" class="btn btn-primary">Quero essa experiência na minha escola</a>
+        <p class="share-hint">Imagine seus alunos respondendo isso depois de uma imersão VR no recife de coral.</p>
       </div>
     </div>
   </div>
@@ -719,7 +946,7 @@
     </div>
     <div class="ig ig-wide">
       <img src="imagens 2/whalesdiver.jpeg.webp" alt="Baleia e mergulhador" loading="lazy"/>
-      <div class="ig-overlay"><span>Baleias — Oceano Aberto</span></div>
+      <div class="ig-overlay"><span>Baleias: Oceano Aberto</span></div>
     </div>
     <div class="ig">
       <img src="imagens 2/cardume.webp" alt="Cardume de peixes" loading="lazy"/>
@@ -731,7 +958,7 @@
     </div>
   </div>
   <div class="gal-caption container">
-    <p>Cada ecossistema explorado na plataforma é documentado com imagens reais e dados científicos  trazendo o oceano para dentro da sala de aula com profundidade e beleza.</p>
+    <p>Cada ecossistema explorado na plataforma é documentado com imagens reais e dados científicos, trazendo o oceano para dentro da sala de aula com profundidade e beleza.</p>
   </div>
 </section>
 
@@ -773,11 +1000,11 @@
   <div class="container inov-inner">
     <div class="inov-text">
       <div class="inov-tag-row fade-up">
-        <span class="tag tag-teal"><i class="fa-solid fa-bolt"></i> Inovação Pedagógica</span>
-        <span class="tag tag-gold"><i class="fa-solid fa-star"></i> Valor Percebido</span>
-        <span class="tag tag-sage"><i class="fa-solid fa-leaf"></i> ESG Educacional</span>
+        <span class="tag tag-teal">Inovação Pedagógica</span>
+        <span class="tag tag-gold">Valor Percebido</span>
+        <span class="tag tag-sage">ESG Educacional</span>
       </div>
-      <h2 class="h2 h2-dk fade-up">A Imersão Azul transforma o que os pais veem  e o que sentem.</h2>
+      <h2 class="h2 h2-dk fade-up">A Imersão Azul transforma o que os pais veem e o que sentem.</h2>
       <p class="sub sub-dk fade-up" style="margin:.9rem 0 0;">Quando um pai vê o filho saindo de um mergulho virtual no oceano profundo e falando sobre a acidificação dos mares, ele não pensa em "educação ambiental". Ele pensa: <em>"Essa escola é diferente."</em></p>
       <div class="inov-list">
         <div class="inov-item fade-up">
@@ -806,13 +1033,13 @@
     <div class="inov-visual fade-up">
       <div class="card-stack">
         <div class="cs-card cs-card-1">
-          <img src="imagens/gemini.jpg" alt="Aluno com óculos de realidade virtual explorando o oceano" />
+          <img src="imagens/inovacao-oculos-vr-evento.jpg" alt="Visitante experimentando os óculos de realidade virtual no estande da Imersão Azul" />
         </div>
         <div class="cs-card cs-card-2">
           <img src="imagens/segundafoto.jpg" alt="Alunos em sala de aula inovadora" />
         </div>
         <div class="cs-badge">
-          <div class="cb-icon">🏆</div>
+          <div class="cb-icon"></div>
           <div>
             <p>Escola referência<br>em inovação</p>
             <span>Percebido pelos pais</span>
@@ -835,42 +1062,42 @@
     <div class="flip-grid">
       <div class="flip-card fade-up">
         <div class="flip-inner">
-          <div class="flip-f"><div class="fi">🎯</div><h4>Diferenciação Pedagógica</h4><small>Ver benefício</small></div>
-          <div class="flip-b"><div class="fb-icon">🎯</div><p>Destaque sua escola como pioneira em educação oceânica, fortalecendo sua marca com uma proposta inovadora e uma identidade que a diferencia no mercado educacional.</p></div>
+          <div class="flip-f"><div class="fi"></div><h4>Diferenciação Pedagógica</h4><small>Ver benefício</small></div>
+          <div class="flip-b"><div class="fb-icon"></div><p>Destaque sua escola como pioneira em educação oceânica, fortalecendo sua marca com uma proposta inovadora e uma identidade que a diferencia no mercado educacional.</p></div>
         </div>
       </div>
       <div class="flip-card fade-up">
         <div class="flip-inner">
-          <div class="flip-f"><div class="fi">💰</div><h4>Maior Valor Percebido</h4><small>Ver benefício</small></div>
-          <div class="flip-b"><div class="fb-icon">💰</div><p>Experiências imersivas e tecnológicas elevam o valor percebido da escola, contribuindo para a valorização da mensalidade e para a atração de famílias que buscam inovação educacional.</p></div>
+          <div class="flip-f"><div class="fi"></div><h4>Maior Valor Percebido</h4><small>Ver benefício</small></div>
+          <div class="flip-b"><div class="fb-icon"></div><p>Experiências imersivas e tecnológicas elevam o valor percebido da escola, contribuindo para a valorização da mensalidade e para a atração de famílias que buscam inovação educacional.</p></div>
         </div>
       </div>
       <div class="flip-card fade-up">
         <div class="flip-inner">
-          <div class="flip-f"><div class="fi">📐</div><h4>Alinhamento à BNCC</h4><small>Ver benefício</small></div>
-          <div class="flip-b"><div class="fb-icon">📐</div><p>Todo o material está alinhado às competências da Base Nacional Comum Curricular (BNCC), garantindo integração ao currículo escolar. O professor recebe conteúdos e atividades prontos para aplicação, com praticidade e segurança pedagógica.</p></div>
+          <div class="flip-f"><div class="fi"></div><h4>Alinhamento à BNCC</h4><small>Ver benefício</small></div>
+          <div class="flip-b"><div class="fb-icon"></div><p>Todo o material está alinhado às competências da Base Nacional Comum Curricular (BNCC), garantindo integração ao currículo escolar. O professor recebe conteúdos e atividades prontos para aplicação, com praticidade e segurança pedagógica.</p></div>
         </div>
       </div>
       <div class="flip-card fade-up">
         <div class="flip-inner">
-          <div class="flip-f"><div class="fi">🌱</div><h4>ESG e Sustentabilidade</h4><small>Ver benefício</small></div>
-          <div class="flip-b"><div class="fb-icon">🌱</div><p>Alinhado aos princípios da Década do Oceano da UNESCO, o projeto gera dados mensuráveis de impacto e conteúdo qualificado para fundamentar relatórios ESG com credibilidade e transparência.</p></div>
+          <div class="flip-f"><div class="fi"></div><h4>ESG e Sustentabilidade</h4><small>Ver benefício</small></div>
+          <div class="flip-b"><div class="fb-icon"></div><p>Alinhado aos princípios da Década das Nações Unidas da Ciência Oceânica para o Desenvolvimento Sustentável (2021 a 2030), o projeto gera dados mensuráveis de impacto e conteúdo qualificado para fundamentar relatórios ESG com credibilidade e transparência.</p></div>
         </div>
       </div>
       <div class="flip-card fade-up">
         <div class="flip-inner">
-          <div class="flip-f"><div class="fi">📊</div><h4>Dados e Gestão</h4><small>Ver benefício</small></div>
-          <div class="flip-b"><div class="fb-icon">📊</div><p>Painel completo com indicadores de engajamento, desempenho e evolução individual dos alunos, oferecendo subsídios concretos para reuniões pedagógicas e acompanhamento do desenvolvimento educacional.</p></div>
+          <div class="flip-f"><div class="fi"></div><h4>Dados e Gestão</h4><small>Ver benefício</small></div>
+          <div class="flip-b"><div class="fb-icon"></div><p>Painel completo com indicadores de engajamento, desempenho e evolução individual dos alunos, oferecendo subsídios concretos para reuniões pedagógicas e acompanhamento do desenvolvimento educacional.</p></div>
         </div>
       </div>
       <div class="flip-card fade-up">
         <div class="flip-inner">
-          <div class="flip-f"><div class="fi">🔁</div><h4>Maior Retenção</h4><small>Ver benefício</small></div>
-          <div class="flip-b"><div class="fb-icon">🔁</div><p>Experiências memoráveis fortalecem o vínculo emocional com a escola. Alunos que vivenciam o oceano de forma imersiva permanecem engajados e tornam-se promotores espontâneos da instituição.</p></div>
+          <div class="flip-f"><div class="fi"></div><h4>Maior Retenção</h4><small>Ver benefício</small></div>
+          <div class="flip-b"><div class="fb-icon"></div><p>Experiências memoráveis fortalecem o vínculo emocional com a escola. Alunos que vivenciam o oceano de forma imersiva permanecem engajados e tornam-se promotores espontâneos da instituição.</p></div>
         </div>
       </div>
     </div>
-    <p class="flip-hint fade-up"><i class="fa-regular fa-hand-pointer"></i> Toque ou passe o mouse em cada card para revelar o benefício</p>
+    <p class="flip-hint fade-up">Toque ou passe o mouse em cada card para revelar o benefício</p>
   </div>
 </section>
 
@@ -885,33 +1112,33 @@
     </div>
     <div class="jor-track">
       <div class="jor-step active" data-jd="0">
-        <div class="jor-bub">🏖️</div>
+        <div class="jor-bub"></div>
         <h4>Praia &amp; Costa</h4>
         <p>Primeiro contato</p>
       </div>
       <div class="jor-step" data-jd="1">
-        <div class="jor-bub">🐠</div>
+        <div class="jor-bub"></div>
         <h4>Recifes de Coral</h4>
         <p>Biodiversidade</p>
       </div>
       <div class="jor-step" data-jd="2">
-        <div class="jor-bub">🐢</div>
+        <div class="jor-bub"></div>
         <h4>Vida Marinha</h4>
         <p>Espécies e relações</p>
       </div>
       <div class="jor-step" data-jd="3">
-        <div class="jor-bub">🐋</div>
+        <div class="jor-bub"></div>
         <h4>Oceano Aberto</h4>
         <p>Grandes migrações</p>
       </div>
       <div class="jor-step" data-jd="4">
-        <div class="jor-bub">🌑</div>
+        <div class="jor-bub"></div>
         <h4>Oceano Profundo</h4>
         <p>O último bioma</p>
       </div>
     </div>
     <div class="jor-detail" id="jorDetail">
-      <p id="jorText"><strong>Praia &amp; Costa</strong>  O aluno começa onde o oceano toca a terra. Explora manguezais, costões rochosos e zonas de maré. Conteúdo integrado com Ciências e Geografia do Ensino Fundamental I.</p>
+      <p id="jorText"><strong>Praia &amp; Costa</strong>: O aluno começa onde o oceano toca a terra. Explora manguezais, costões rochosos e zonas de maré. Conteúdo integrado com Ciências e Geografia do Ensino Fundamental I.</p>
     </div>
     <div class="jor-box fade-up">
       <p>Cada etapa inclui <strong>conquistas desbloqueáveis</strong>, missões interativas e material pedagógico pronto para o professor. O aluno evolui ao longo do ano, enquanto a escola acompanha cada etapa de sua jornada de aprendizagem.</p>
@@ -925,12 +1152,12 @@
 <section id="conteudo">
   <div class="container cnt-inner">
     <div class="cnt-text">
-      <div class="bncc-tag fade-up"><i class="fa-solid fa-certificate"></i> Alinhado à BNCC</div>
+      <div class="bncc-tag fade-up">Alinhado à BNCC</div>
       <h2 class="h2 h2-dk fade-up">Mais de 1.300 páginas.<br>Cada uma pronta para ser utilizada em sala de aula.</h2>
       <p class="sub sub-dk fade-up" style="margin:.85rem 0 0;">Material autoral desenvolvido por especialistas em educação oceânica, organizado por segmento de ensino, disciplina e competências curriculares.</p>
       <div class="cnt-nums fade-up">
         <div class="cnum"><div class="v">1.300<sup style="font-size:.55em">+</sup></div><div class="l">Páginas de conteúdo autoral</div></div>
-        <div class="cnum"><div class="v">5</div><div class="l">Faixas por etapa escolar</div></div>
+        <div class="cnum"><div class="v">5</div><div class="l">Segmentos de ensino por etapa escolar</div></div>
         <div class="cnum"><div class="v">10<sup style="font-size:.55em">+</sup></div><div class="l">Ecossistemas oceânicos mapeados</div></div>
         <div class="cnum"><div class="v">Multi</div><div class="l">Disciplinas integradas</div></div>
       </div>
@@ -943,65 +1170,65 @@
     </div>
     <div class="tabs-w fade-up">
       <div class="tabs-nav" role="tablist">
-        <button class="ti active" data-tp="t0">🐟 1º–3º ano</button>
-        <button class="ti" data-tp="t1">🦀 4º–5º ano</button>
-        <button class="ti" data-tp="t2">🐬 6º–7º ano</button>
-        <button class="ti" data-tp="t3">🦈 8º–9º ano</button>
-        <button class="ti" data-tp="t4">🌊 Ens. Médio</button>
+        <button class="ti active" data-tp="t0"> 1º ao 3º ano</button>
+        <button class="ti" data-tp="t1"> 4º ao 5º ano</button>
+        <button class="ti" data-tp="t2"> 6º ao 7º ano</button>
+        <button class="ti" data-tp="t3"> 8º ao 9º ano</button>
+        <button class="ti" data-tp="t4"> Ens. Médio</button>
       </div>
       <div id="t0" class="tp active">
-        <h4>Fundamental I — 1º ao 3º ano</h4>
+        <h4>Fundamental I: 1º ao 3º ano</h4>
         <ul class="tlist">
-          <li><i class="fa-solid fa-circle-dot"></i>Conhecendo os animais marinhos e seus habitats</li>
-          <li><i class="fa-solid fa-circle-dot"></i>A água: origem, ciclo e importância para a vida</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Vida na praia e nos ecossistemas costeiros</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Manguezais e a riqueza da biodiversidade</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Cuidando do oceano: atitudes para a preservação ambiental</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Reciclagem e formação da consciência ambiental</li>
+          <li>Conhecendo os animais marinhos e seus habitats</li>
+          <li>A água: origem, ciclo e importância para a vida</li>
+          <li>Vida na praia e nos ecossistemas costeiros</li>
+          <li>Manguezais e a riqueza da biodiversidade</li>
+          <li>Cuidando do oceano: atitudes para a preservação ambiental</li>
+          <li>Reciclagem e formação da consciência ambiental</li>
         </ul>
       </div>
       <div id="t1" class="tp">
-        <h4>Fundamental I — 4º ao 5º ano</h4>
+        <h4>Fundamental I: 4º ao 5º ano</h4>
         <ul class="tlist">
-          <li><i class="fa-solid fa-circle-dot"></i>Conhecendo os ecossistemas marinhos brasileiros</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Correntes oceânicas e sua influência no clima do planeta</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Biodiversidade das regiões costeiras</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Poluição marinha: causas, consequências e soluções</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Pesca sustentável e uso consciente dos recursos naturais</li>
-          <li><i class="fa-solid fa-circle-dot"></i>O ciclo hidrológico global e a importância da água para a vida</li>
+          <li>Conhecendo os ecossistemas marinhos brasileiros</li>
+          <li>Correntes oceânicas e sua influência no clima do planeta</li>
+          <li>Biodiversidade das regiões costeiras</li>
+          <li>Poluição marinha: causas, consequências e soluções</li>
+          <li>Pesca sustentável e uso consciente dos recursos naturais</li>
+          <li>O ciclo hidrológico global e a importância da água para a vida</li>
         </ul>
       </div>
       <div id="t2" class="tp">
-        <h4>Fundamental II — 6º e 7º ano</h4>
+        <h4>Fundamental II: 6º e 7º ano</h4>
         <ul class="tlist">
-          <li><i class="fa-solid fa-circle-dot"></i>Biomas marinhos: diversidade e características</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Cadeia alimentar e equilíbrio dos ecossistemas oceânicos</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Mudanças climáticas e seus impactos nos oceanos</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Microplásticos e poluição invisível</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Energias renováveis e o potencial dos oceanos</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Áreas de conservação marinha e proteção da biodiversidade</li>
+          <li>Biomas marinhos: diversidade e características</li>
+          <li>Cadeia alimentar e equilíbrio dos ecossistemas oceânicos</li>
+          <li>Mudanças climáticas e seus impactos nos oceanos</li>
+          <li>Microplásticos e poluição invisível</li>
+          <li>Energias renováveis e o potencial dos oceanos</li>
+          <li>Áreas de conservação marinha e proteção da biodiversidade</li>
         </ul>
       </div>
       <div id="t3" class="tp">
-        <h4>Fundamental II — 8º e 9º ano</h4>
+        <h4>Fundamental II: 8º e 9º ano</h4>
         <ul class="tlist">
-          <li><i class="fa-solid fa-circle-dot"></i>Fundamentos e aplicações da Oceanografia</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Química dos oceanos e acidificação marinha</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Física das ondas, marés e circulação oceânica</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Ecologia dos sistemas marinhos profundos</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Legislação e direito ambiental aplicados à conservação dos oceanos</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Elaboração e desenvolvimento de projetos de pesquisa ambiental</li>
+          <li>Fundamentos e aplicações da Oceanografia</li>
+          <li>Química dos oceanos e acidificação marinha</li>
+          <li>Física das ondas, marés e circulação oceânica</li>
+          <li>Ecologia dos sistemas marinhos profundos</li>
+          <li>Legislação e direito ambiental aplicados à conservação dos oceanos</li>
+          <li>Elaboração e desenvolvimento de projetos de pesquisa ambiental</li>
         </ul>
       </div>
       <div id="t4" class="tp">
-        <h4>Ensino Médio — 1ª à 3ª série</h4>
+        <h4>Ensino Médio: 1ª à 3ª série</h4>
         <ul class="tlist">
-          <li><i class="fa-solid fa-circle-dot"></i>Oceanografia avançada e ciências do mar</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Biotecnologia e recursos marinhos</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Geopolítica dos oceanos e sustentabilidade global</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Crise climática e o papel dos oceanos no equilíbrio do planeta</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Empreendedorismo Azul (Blue Economy)</li>
-          <li><i class="fa-solid fa-circle-dot"></i>Desenvolvimento de TCC ambiental integrado, com foco em pesquisa, inovação e impacto socioambiental</li>
+          <li>Oceanografia avançada e ciências do mar</li>
+          <li>Biotecnologia e recursos marinhos</li>
+          <li>Geopolítica dos oceanos e sustentabilidade global</li>
+          <li>Crise climática e o papel dos oceanos no equilíbrio do planeta</li>
+          <li>Empreendedorismo Azul (Blue Economy)</li>
+          <li>Desenvolvimento de TCC ambiental integrado, com foco em pesquisa, inovação e impacto socioambiental</li>
         </ul>
       </div>
     </div>
@@ -1017,41 +1244,41 @@
       <h2 class="h2 h2-dk fade-up">Cada perfil ganha de um jeito diferente.</h2>
     </div>
     <div class="ben-tabs fade-up">
-      <button class="bt active" data-b="be0">🏫 Para a Escola</button>
-      <button class="bt" data-b="be1">👩‍🏫 Para Professores</button>
-      <button class="bt" data-b="be2">🎒 Para Alunos</button>
-      <button class="bt" data-b="be3">👨‍👩‍👧 Para os Pais</button>
+      <button class="bt active" data-b="be0"> Para a Escola</button>
+      <button class="bt" data-b="be1"> Para Professores</button>
+      <button class="bt" data-b="be2"> Para Alunos</button>
+      <button class="bt" data-b="be3"> Para os Pais</button>
     </div>
     <div id="be0" class="bp active">
       <div class="ben-g">
-        <div class="bi fade-up"><div class="icon">🏆</div><h4>Diferenciação Pedagógica</h4><p>Posicione sua escola como referência em inovação educacional por meio de um projeto de alto valor percebido, com resultados concretos e mensuráveis.</p></div>
-        <div class="bi fade-up"><div class="icon">📐</div><h4>Alinhamento à BNCC</h4><p>Todo o conteúdo está alinhado às competências da Base Nacional Comum Curricular (BNCC), sem exigir adaptações extras do coordenador pedagógico.</p></div>
-        <div class="bi fade-up"><div class="icon">📊</div><h4>Dados e Gestão</h4><p>Relatórios de engajamento e evolução por aluno, com dados reais para a tomada de decisão pedagógica.</p></div>
-        <div class="bi fade-up"><div class="icon">🌱</div><h4>ESG e Sustentabilidade</h4><p>Projeto documentado que integra o compromisso ambiental da escola ao currículo de forma autêntica, mensurável e alinhada às melhores práticas de sustentabilidade.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Diferenciação Pedagógica</h4><p>Posicione sua escola como referência em inovação educacional por meio de um projeto de alto valor percebido, com resultados concretos e mensuráveis.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Alinhamento à BNCC</h4><p>Todo o conteúdo está alinhado às competências da Base Nacional Comum Curricular (BNCC), sem exigir adaptações extras do coordenador pedagógico.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Dados e Gestão</h4><p>Relatórios de engajamento e evolução por aluno, com dados reais para a tomada de decisão pedagógica.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>ESG e Sustentabilidade</h4><p>Projeto documentado que integra o compromisso ambiental da escola ao currículo de forma autêntica, mensurável e alinhada às melhores práticas de sustentabilidade.</p></div>
       </div>
     </div>
     <div id="be1" class="bp">
       <div class="ben-g">
-        <div class="bi fade-up"><div class="icon">📋</div><h4>Material Pronto para Usar</h4><p>Planos de aula, atividades e avaliações prontos para aplicação, reduzindo o tempo de preparação e o trabalho extra do professor.</p></div>
-        <div class="bi fade-up"><div class="icon">🎯</div><h4>Engajamento Garantido</h4><p>A experiência em realidade virtual (VR) desperta a curiosidade dos alunos e aumenta o interesse pelo aprendizado desde o primeiro contato.</p></div>
-        <div class="bi fade-up"><div class="icon">🔗</div><h4>Integração Interdisciplinar</h4><p>Conecte temas relacionados ao oceano com Ciências, Geografia, Biologia, Física e outras disciplinas, de forma natural e curricular.</p></div>
-        <div class="bi fade-up"><div class="icon">👁️</div><h4>Acompanhamento Individual</h4><p>Monitore o progresso de cada aluno, identificando oportunidades de desenvolvimento, necessidades de apoio e destaques de desempenho.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Material Pronto para Usar</h4><p>Planos de aula, atividades e avaliações prontos para aplicação, reduzindo o tempo de preparação e o trabalho extra do professor.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Engajamento Garantido</h4><p>A experiência em realidade virtual (VR) desperta a curiosidade dos alunos e aumenta o interesse pelo aprendizado desde o primeiro contato.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Integração Interdisciplinar</h4><p>Conecte temas relacionados ao oceano com Ciências, Geografia, Biologia, Física e outras disciplinas, de forma natural e curricular.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Acompanhamento Individual</h4><p>Monitore o progresso de cada aluno, identificando oportunidades de desenvolvimento, necessidades de apoio e destaques de desempenho.</p></div>
       </div>
     </div>
     <div id="be2" class="bp">
       <div class="ben-g">
-        <div class="bi fade-up"><div class="icon">🥽</div><h4>Imersão Real</h4><p>Mergulhos virtuais em ecossistemas que a maioria dos alunos jamais teria a oportunidade de conhecer, criando uma conexão emocional duradoura com o tema.</p></div>
-        <div class="bi fade-up"><div class="icon">🎮</div><h4>Aprendizado Gamificado</h4><p>Missões, conquistas e progressão transformam cada aula em uma experiência envolvente que motiva o aluno a continuar aprendendo.</p></div>
-        <div class="bi fade-up"><div class="icon">🧠</div><h4>Maior Retenção do Conhecimento</h4><p>A aprendizagem baseada em experiências sensoriais aumenta significativamente a retenção do conteúdo, conforme comprovado por estudos da neurociência.</p></div>
-        <div class="bi fade-up"><div class="icon">🌍</div><h4>Consciência que se Transforma em Ação</h4><p>Quando o aluno vivencia o oceano de forma imersiva, desenvolve maior consciência ambiental, tornando-se agente de transformação dentro e fora da escola.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Imersão Real</h4><p>Mergulhos virtuais em ecossistemas que a maioria dos alunos jamais teria a oportunidade de conhecer, criando uma conexão emocional duradoura com o tema.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Aprendizado Gamificado</h4><p>Missões, conquistas e progressão transformam cada aula em uma experiência envolvente que motiva o aluno a continuar aprendendo.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Maior Retenção do Conhecimento</h4><p>A aprendizagem baseada em experiências sensoriais aumenta significativamente a retenção do conteúdo, conforme comprovado por estudos da neurociência.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Consciência que se Transforma em Ação</h4><p>Quando o aluno vivencia o oceano de forma imersiva, desenvolve maior consciência ambiental, tornando-se agente de transformação dentro e fora da escola.</p></div>
       </div>
     </div>
     <div id="be3" class="bp">
       <div class="ben-g">
-        <div class="bi fade-up"><div class="icon">💬</div><h4>Assunto que Chega em Casa</h4><p>O aluno chega em casa compartilhando o que aprendeu. A aula se transforma em conversa, fortalecendo o vínculo entre escola e família.</p></div>
-        <div class="bi fade-up"><div class="icon">📸</div><h4>Projeto Visível e Concreto</h4><p>Os pais percebem claramente o impacto da iniciativa. Não se trata de um conceito abstrato, mas de uma experiência real, tangível e memorável.</p></div>
-        <div class="bi fade-up"><div class="icon">🌿</div><h4>Valores que Fazem Diferença</h4><p>Uma educação ambiental autêntica, alinhada aos valores das famílias que buscam uma formação mais consciente e conectada com os desafios do futuro.</p></div>
-        <div class="bi fade-up"><div class="icon">🎖️</div><h4>Orgulho da Escolha</h4><p>Quando as famílias reconhecem o valor da experiência oferecida pela escola, aumentam a satisfação, a fidelização e as recomendações espontâneas.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Assunto que Chega em Casa</h4><p>O aluno chega em casa compartilhando o que aprendeu. A aula se transforma em conversa, fortalecendo o vínculo entre escola e família.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Projeto Visível e Concreto</h4><p>Os pais percebem claramente o impacto da iniciativa. Não se trata de um conceito abstrato, mas de uma experiência real, tangível e memorável.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Valores que Fazem Diferença</h4><p>Uma educação ambiental autêntica, alinhada aos valores das famílias que buscam uma formação mais consciente e conectada com os desafios do futuro.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4>Orgulho da Escolha</h4><p>Quando as famílias reconhecem o valor da experiência oferecida pela escola, aumentam a satisfação, a fidelização e as recomendações espontâneas.</p></div>
       </div>
     </div>
   </div>
@@ -1084,7 +1311,7 @@
           <div class="esg-dot" style="background:var(--sage);"></div>
           <div>
             <h5>Governança (G)</h5>
-            <p>Relatórios de impacto, indicadores de engajamento e alinhamento às diretrizes da Década do Oceano da UNESCO (2021–2030), fortalecendo a transparência e a gestão institucional.</p>
+            <p>Relatórios de impacto, indicadores de engajamento e alinhamento às diretrizes da Década das Nações Unidas da Ciência Oceânica para o Desenvolvimento Sustentável (2021 a 2030), fortalecendo a transparência e a gestão institucional.</p>
           </div>
         </div>
       </div>
@@ -1108,7 +1335,7 @@
         <div class="ec-ico" style="background:rgba(122,171,138,.14);color:#aacdb5;">G</div>
         <div>
           <h4>Governança (G)</h4>
-          <p>Relatórios de impacto, indicadores de engajamento e alinhamento às diretrizes da Década do Oceano da UNESCO (2021–2030), fortalecendo a transparência e a gestão institucional.</p>
+          <p>Relatórios de impacto, indicadores de engajamento e alinhamento às diretrizes da Década das Nações Unidas da Ciência Oceânica para o Desenvolvimento Sustentável (2021 a 2030), fortalecendo a transparência e a gestão institucional.</p>
         </div>
       </div>
     </div>
@@ -1145,10 +1372,10 @@
       </div>
       <div class="parceiro-card">
         <div class="parceiro-logo">
-          <img src="imagens/logo-decada-oceano-hero.png" alt="UNESCO Década do Oceano" />
+          <img src="imagens/logo-decada-oceano-hero.png" alt="Década do Oceano (ONU)" />
         </div>
-        <h4>UNESCO · Década do Oceano</h4>
-        <p>Apoio da Década das Nações Unidas da Ciência Oceânica para o Desenvolvimento Sustentável (2021-2030).</p>
+        <h4>Década do Oceano (ONU)</h4>
+        <p>Apoio da Década das Nações Unidas da Ciência Oceânica para o Desenvolvimento Sustentável (2021 a 2030).</p>
       </div>
       <div class="parceiro-card">
         <div class="parceiro-logo">
@@ -1168,14 +1395,13 @@
   <div class="cta-bg"></div>
   <div class="container cta-c">
     <span class="cta-ey fade-up">Pronto para liderar o futuro?</span>
-    <div class="urgency fade-up"><i class="fa-solid fa-clock"></i> Apresentações gratuitas disponíveis para escolas até junho de 2026</div>
     <h2 class="cta-h fade-up">Transforme sua escola na referência de <span class="cy">inovação e ESG</span> da sua cidade.</h2>
     <p class="cta-desc fade-up">Agende uma apresentação gratuita e personalizada. Em 45 minutos, sua equipe pedagógica verá como o Projeto Imersão Azul se encaixa na grade curricular, no calendário escolar e na narrativa que diferencia sua escola.</p>
     <div class="cta-btns fade-up">
-      <a href="#contato" class="btn btn-primary" style="padding:.95rem 2rem;font-size:.97rem;"><i class="fa-solid fa-calendar-check"></i> Agendar Apresentação Gratuita</a>
+      <a href="#contato" class="btn btn-primary" style="padding:.95rem 2rem;font-size:.97rem;">Agendar Apresentação Gratuita</a>
       <a href="https://wa.me/5571999972427" target="_blank" rel="noopener" class="btn btn-ghost" style="padding:.95rem 2rem;font-size:.97rem;"><i class="fa-brands fa-whatsapp"></i> Falar com Consultor</a>
     </div>
-    <p class="cta-note fade-up"><i class="fa-solid fa-shield-halved"></i> Sem compromisso. Apresentação gratuita e personalizada para a realidade da sua escola.</p>
+    <p class="cta-note fade-up">Sem compromisso. Apresentação gratuita e personalizada para a realidade da sua escola.</p>
   </div>
 </section>
 
@@ -1200,11 +1426,11 @@
         </div>
         <div class="ct-card">
           <div class="cc-ico" style="background:rgba(196,154,60,.14);color:var(--gold);"><i class="fa-solid fa-location-dot"></i></div>
-          <div><h4>Localização</h4><p>Av. Tancredo Neves, 620<br>Caminho das Árvores<br>Salvador – BA, 41820-020</p></div>
+          <div><h4>Localização</h4><p>Av. Tancredo Neves, 620<br>Caminho das Árvores<br>Salvador, BA, 41820-020</p></div>
         </div>
         <div class="ct-card">
           <div class="cc-ico" style="background:rgba(122,171,138,.18);color:var(--sage);"><i class="fa-regular fa-clock"></i></div>
-          <div><h4>Atendimento</h4><p>Seg – Sex, 8h às 18h</p></div>
+          <div><h4>Atendimento</h4><p>Seg a Sex, 8h às 18h</p></div>
         </div>
       </div>
       <form id="ctForm" class="ct-form fade-up" onsubmit="handleSubmit(event)" novalidate>
@@ -1218,8 +1444,8 @@
           <div class="fg"><label for="ct-tel">Telefone / WhatsApp</label><input type="tel" id="ct-tel" name="telefone" placeholder="(00) 00000-0000" /></div>
         </div>
         <div class="fg"><label for="ct-msg">Mensagem</label><textarea id="ct-msg" name="mensagem" placeholder="Como podemos ajudar sua escola?" required></textarea></div>
-        <button type="submit" class="btn-sub"><i class="fa-solid fa-paper-plane"></i> Enviar e Agendar Apresentação</button>
-        <p id="fsuccess"><i class="fa-solid fa-circle-check"></i> Mensagem enviada! Entraremos em contato em até 24h.</p>
+        <button type="submit" class="btn-sub">Enviar e Agendar Apresentação</button>
+        <p id="fsuccess">Mensagem enviada! Entraremos em contato em até 24h.</p>
       </form>
     </div>
   </div>
@@ -1271,13 +1497,13 @@
       <ul>
         <li><a href="mailto:contato@institutogaiasoul.ong.br">contato@institutogaiasoul.ong.br</a></li>
         <li><a href="https://wa.me/5571999972427">(71) 99997-2427</a></li>
-        <li><a href="#">Salvador – BA</a></li>
+        <li><a href="#">Salvador, BA</a></li>
       </ul>
     </div>
   </div>
   <div class="ft-bot container">
     <p>&copy; 2026 Imersão Azul. Todos os direitos reservados.</p>
-    <a href="#">Década da Ciência Oceânica  UNESCO 2021–2030</a>
+    <a href="#">Década do Oceano (ONU), 2021 a 2030</a>
   </div>
 </footer>
 
@@ -1354,10 +1580,10 @@ document.querySelectorAll('.flip-card').forEach(card => {
 
 /* ---- Jornada Interativa ---- */
 const jorDetails = [
-  '<strong>Praia &amp; Costa</strong>  O aluno começa onde o oceano toca a terra. Manguezais, costões rochosos e zonas de maré. Conteúdo integrado com Ciências e Geografia do Ensino Fundamental I.',
-  '<strong>Recifes de Coral</strong>  Mergulho virtual em um dos ecossistemas mais ricos do planeta. Biodiversidade, simbiose e ameaças climáticas. Integração com Biologia e Ciências do Fundamental II.',
-  '<strong>Vida Marinha</strong>  Espécies, comportamentos e redes ecológicas. O aluno entende como tudo está conectado  e o que acontece quando uma parte é afetada. Ciências, Biologia e Sociologia.',
-  '<strong>Oceano Aberto</strong>  Grandes migrações, cadeia alimentar em escala global e o papel do oceano no clima. Física, Química e Geografia do Ensino Médio ganham profundidade literal.',
+  '<strong>Praia &amp; Costa</strong>: O aluno começa onde o oceano toca a terra. Manguezais, costões rochosos e zonas de maré. Conteúdo integrado com Ciências e Geografia do Ensino Fundamental I.',
+  '<strong>Recifes de Coral</strong>: Mergulho virtual em um dos ecossistemas mais ricos do planeta. Biodiversidade, simbiose e ameaças climáticas. Integração com Biologia e Ciências do Fundamental II.',
+  '<strong>Vida Marinha</strong>: Espécies, comportamentos e redes ecológicas. O aluno entende como tudo está conectado, e o que acontece quando uma parte é afetada. Ciências, Biologia e Sociologia.',
+  '<strong>Oceano Aberto</strong>: Grandes migrações, cadeia alimentar em escala global e o papel do oceano no clima. Física, Química e Geografia do Ensino Médio ganham profundidade literal.',
   '<strong>Oceano Profundo</strong>: o último bioma inexplorado da Terra. Criaturas bioluminescentes, pressão extrema e biotecnologia. Conteúdo para o Ensino Médio que amplia horizontes, abre mentes e desperta vocações científicas.',
 ];
 const jorSteps = document.querySelectorAll('.jor-step');
@@ -1376,41 +1602,41 @@ const questions = [
     q: 'Quanto do nosso oxigênio é produzido pelo oceano?',
     opts: ['10%', '25%', 'Cerca de 50%', '70%'],
     correct: 2,
-    feedback: '✅ Correto! O oceano produz aproximadamente 50% do oxigênio do planeta  principalmente através do fitoplâncton.',
-    fact: '🌊 <strong>Fato Oceânico:</strong> Se o oceano parar de produzir oxigênio, o ar que respiramos ficará comprometido em décadas. Ainda assim, menos de 5% dele foi explorado pela ciência.'
+    feedback: 'Correto! O oceano produz aproximadamente 50% do oxigênio do planeta, principalmente através do fitoplâncton.',
+    fact: '<strong>Fato Oceânico:</strong> Se o oceano parar de produzir oxigênio, o ar que respiramos ficará comprometido em décadas. Ainda assim, menos de 5% dele foi explorado pela ciência.'
   },
   {
     q: 'Qual porcentagem da superfície terrestre é coberta pelo oceano?',
     opts: ['51%', '61%', '71%', '81%'],
     correct: 2,
-    feedback: '✅ Correto! 71% da Terra é coberta pelo oceano  e ainda assim ele é o ambiente mais desconhecido do planeta.',
-    fact: '🌊 <strong>Fato Oceânico:</strong> Conhecemos melhor a superfície de Marte do que o fundo dos nossos oceanos. A exploração profunda ainda é um território vasto.'
+    feedback: 'Correto! 71% da Terra é coberta pelo oceano, e ainda assim ele é o ambiente mais desconhecido do planeta.',
+    fact: '<strong>Fato Oceânico:</strong> Conhecemos melhor a superfície de Marte do que o fundo dos nossos oceanos. A exploração profunda ainda é um território vasto.'
   },
   {
     q: 'Quantas espécies marinhas estão ameaçadas de extinção hoje?',
     opts: ['Menos de 500', 'Cerca de 1.000', 'Mais de 2.000', 'Mais de 10.000'],
     correct: 3,
-    feedback: '✅ Correto! Mais de 10.000 espécies marinhas estão na lista vermelha da IUCN, muitas por poluição e mudanças climáticas.',
-    fact: '🌊 <strong>Fato Oceânico:</strong> O branqueamento de corais é uma das maiores ameaças aos oceanos e já impactou mais de 50% dos recifes do mundo. Os recifes brasileiros ainda preservam uma das maiores concentrações de biodiversidade do Atlântico.'
+    feedback: 'Correto! Mais de 10.000 espécies marinhas estão na lista vermelha da IUCN, muitas por poluição e mudanças climáticas.',
+    fact: '<strong>Fato Oceânico:</strong> O branqueamento de corais é uma das maiores ameaças aos oceanos e já impactou mais de 50% dos recifes do mundo. Os recifes brasileiros ainda preservam uma das maiores concentrações de biodiversidade do Atlântico.'
   },
   {
     q: 'Qual é o oceano mais profundo do mundo e sua profundidade máxima?',
-    opts: ['Atlântico — 7.647 m', 'Índico — 8.047 m', 'Ártico — 5.450 m', 'Pacífico — cerca de 11.000 m'],
+    opts: ['Atlântico: 7.647 m', 'Índico: 8.047 m', 'Ártico: 5.450 m', 'Pacífico: cerca de 11.000 m'],
     correct: 3,
-    feedback: '✅ Correto! A Fossa das Marianas, no Pacífico, tem cerca de 11.000 m de profundidade — mais fundo do que o Everest é alto.',
-    fact: '🌊 <strong>Fato Oceânico:</strong> A pressão no fundo da Fossa das Marianas é 1.000 vezes maior que a superfície. Ainda assim, encontramos vida lá, inclusive sinais da presença humana como resíduos plásticos.'
+    feedback: 'Correto! A Fossa das Marianas, no Pacífico, tem cerca de 11.000 m de profundidade, mais fundo do que o Everest é alto.',
+    fact: '<strong>Fato Oceânico:</strong> A pressão no fundo da Fossa das Marianas é 1.000 vezes maior que a superfície. Ainda assim, encontramos vida lá, inclusive sinais da presença humana como resíduos plásticos.'
   },
   {
     q: 'O que são microplásticos e por que eles são perigosos?',
     opts: [
-      'Plásticos biodegradáveis  são seguros',
+      'Plásticos biodegradáveis são seguros',
       'Fragmentos de plástico menores que 5mm que entram na cadeia alimentar',
       'Tipo de embalagem sustentável',
       'Plásticos usados em medicina'
     ],
     correct: 1,
-    feedback: '✅ Correto! Microplásticos são fragmentos invisíveis que penetram na cadeia alimentar oceânica  e chegam até o nosso prato.',
-    fact: '🌊 <strong>Fato Oceânico:</strong> Estudos encontraram microplásticos no sangue humano, no leite materno e nas nuvens. O problema é sistêmico, e a educação é a principal ferramenta de mudança.'
+    feedback: 'Correto! Microplásticos são fragmentos invisíveis que penetram na cadeia alimentar oceânica e chegam até o nosso prato.',
+    fact: '<strong>Fato Oceânico:</strong> Estudos encontraram microplásticos no sangue humano, no leite materno e nas nuvens. O problema é sistêmico, e a educação é a principal ferramenta de mudança.'
   }
 ];
 
@@ -1463,7 +1689,7 @@ function answerQuestion(idx) {
     fb.textContent = q.feedback;
   } else {
     fb.className = 'quiz-feedback show nok';
-    fb.textContent = `❌ Não foi dessa vez. A resposta correta é: "${q.opts[q.correct]}"`;
+    fb.textContent = `Não foi dessa vez. A resposta correta é: "${q.opts[q.correct]}"`;
   }
   const fact = document.getElementById('qfact');
   fact.className = 'quiz-ocean-fact show';
@@ -1490,8 +1716,8 @@ function showResult() {
   const msgs = [
     'O oceano está esperando você. Seus alunos vão te surpreender depois de uma experiência VR de imersão.',
     'Bom começo! Imagine o que acontece quando seus alunos exploram o oceano em realidade virtual imersiva.',
-    'Ótimo resultado! Você já tem a curiosidade certa  e seus alunos precisam da mesma experiência.',
-    'Impressionante! Você já sente o oceano. Seus alunos podem ter essa mesma conexão  todos os anos.',
+    'Ótimo resultado! Você já tem a curiosidade certa, e seus alunos precisam da mesma experiência.',
+    'Impressionante! Você já sente o oceano. Seus alunos podem ter essa mesma conexão, todos os anos.',
     'Perfeito! Você é exatamente o tipo de educador que a Imersão Azul precisa. Vamos conversar?'
   ];
   document.getElementById('qmsg').textContent = msgs[Math.min(qScore, 4)];

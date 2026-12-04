@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Confirme sua Participação — Imersão Azul</title>
+  <title>Confirme sua Participação: Imersão Azul</title>
   <meta name="description" content="Professor parceiro, confirme sua participação no projeto Imersão Azul e acesse todos os e-books gratuitamente."/>
   <link rel="icon" type="image/png" sizes="512x512" href="imagens/favicon-imersao-azul.png"/>
   <link rel="apple-touch-icon" sizes="180x180" href="imagens/apple-touch-icon.png"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous"/>
   <style>
     *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
@@ -29,7 +29,7 @@
     .topbar img{height:54px;width:auto;display:block;object-fit:contain}
 
     /* === HERO STRIP === */
-    .hero{background:linear-gradient(140deg,var(--deep2) 0%,#0e3553 100%);padding:3.2rem 1.5rem 2.8rem;text-align:center;color:var(--white)}
+    .hero{background:#0A2342;padding:3.2rem 1.5rem 2.8rem;text-align:center;color:var(--white)}
     .badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:6px;padding:.3rem .9rem;font-size:.66rem;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,.9);margin-bottom:1.3rem}
     .badge .dot{width:6px;height:6px;border-radius:50%;background:var(--teal)}
     .hero h1{font-family:var(--fh);font-size:clamp(1.65rem,4vw,2.5rem);font-weight:800;line-height:1.15;margin-bottom:.85rem}
@@ -61,7 +61,7 @@
     /* === FORM SECTION === */
     .form-section{padding:2.5rem 1.5rem 4.5rem}
     .form-card{background:var(--white);border-radius:16px;box-shadow:0 4px 40px rgba(0,0,0,.1);overflow:hidden}
-    .form-head{background:linear-gradient(135deg,rgba(26,143,160,.08),rgba(26,143,160,.04));border-bottom:1px solid rgba(26,143,160,.12);padding:1.8rem 2rem 1.6rem}
+    .form-head{background:#F3EBDD;border-bottom:1px solid rgba(26,143,160,.12);padding:1.8rem 2rem 1.6rem}
     .form-head h2{font-family:var(--fh);font-size:1.25rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
     .form-head p{font-size:.86rem;color:var(--ink-lt);line-height:1.6}
     .form-body{padding:2rem}
@@ -92,7 +92,7 @@
     .btn-sub{
       width:100%;padding:1.1rem;border:none;border-radius:12px;cursor:pointer;
       font-family:var(--fh);font-size:1rem;font-weight:700;
-      background:linear-gradient(135deg,#1a8fa0 0%,#20b2c8 100%);color:var(--white);
+      background:#2CA6A4;color:var(--white);
       display:flex;align-items:center;justify-content:center;gap:.55rem;
       box-shadow:0 4px 20px rgba(26,143,160,.35);
       transition:transform .25s,box-shadow .3s,filter .25s;
@@ -115,6 +115,221 @@
     footer{background:var(--deep);color:rgba(255,255,255,.72);padding:2.2rem 1.5rem;text-align:center;font-size:.84rem;line-height:1.9}
     footer a{color:var(--teal-lt);text-decoration:none;font-weight:700;word-break:break-word}
   </style>
+<style id="identidade-2026">
+/* Imersão Azul · identidade oficial Instituto Gaia Soul (manual final 23-11-26).
+   Camada aplicada POR CIMA do CSS original das páginas index, professores, acesso-ebooks e confirmar-professores.
+   Só Barlow Condensed ExtraBold (títulos, caixa-alta) + Barlow. Só as 6 cores do manual, chapadas.
+   Sem gradiente, sem sombra, sem brilho, sem blur. Conteúdo, links, scripts e formulários ficam intactos. */
+
+:root{
+  --profundo:#0A2342;--mare:#126782;--turquesa:#2CA6A4;--claro:#8CDBEA;--areia:#F3EBDD;--mangue:#329020;--branco:#FFFFFF;
+  --fh:'Barlow Condensed',sans-serif;--fb:'Barlow',sans-serif;
+  /* tokens antigos remapeados para a paleta do manual */
+  --deep:#0A2342;--deep2:#0A2342;--teal:#126782;--teal2:#0A2342;--teal-lt:#8CDBEA;
+  --sand:#F3EBDD;--fog:#F3EBDD;--white:#FFFFFF;
+  --ink:#0A2342;--ink-md:#0A2342;--ink-lt:#126782;
+  --gold:#2CA6A4;--gold-lt:#F3EBDD;--sage:#2CA6A4;--coral:#0A2342;
+  --muted:rgba(255,255,255,.86);
+}
+body{font-family:var(--fb)!important}
+*,*::before,*::after{box-shadow:none!important;text-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+
+/* ---------- tipografia ---------- */
+h1,h2,h3,h4,h5,.h2,.hero-h1,.cta-h,.mq,.ctr-val,.proof-item .pv,.score-big,.quiz-q,.cnum .v,
+.nome,.hero h1,.pain-card h3,.pillar h3,.inov-item h4,.flip-f h4,.jor-step h4,.tp h4,.bi h4,.esg-p h5,.esg-cert h4,
+.parceiro-card h4,.ft-brand-name,.ft-col h5,.cs-badge p,.ig-overlay span,.gal-caption p{
+  font-family:var(--fh)!important;font-weight:800!important;text-transform:uppercase;letter-spacing:0!important;font-style:normal!important}
+.h2,.cta-h{font-size:clamp(2.3rem,4.6vw,3.7rem)!important;line-height:.98!important}
+.hero-h1{font-size:clamp(3rem,8vw,6.2rem)!important;line-height:.94!important}
+.hero h1{font-size:clamp(2.2rem,5vw,3.4rem)!important;line-height:1!important}
+.pain-card h3,.pillar h3,.inov-item h4,.flip-f h4,.tp h4,.bi h4,.esg-p h5,.esg-cert h4,.parceiro-card h4{font-size:1.28rem!important;line-height:1.05!important}
+.jor-step h4{font-size:1.02rem!important}
+.quiz-q{font-size:1.45rem!important;line-height:1.1!important}
+.mq{font-size:clamp(1.8rem,3.4vw,2.7rem)!important;line-height:1.05!important}
+.proof-item .pv,.ctr-val,.score-big,.cnum .v{font-size:clamp(2.2rem,5vw,3.6rem)!important;line-height:1!important}
+.cnum .v{font-size:2rem!important}
+.btn,.btn-sub,.btn-primary,.btn-send,.btn-dl,button{font-family:var(--fb)!important}
+.btn{font-weight:700!important;letter-spacing:0;border-radius:999px!important}
+.lbl,.cred-lbl,.welcome-badge,.hero-badge,.badge{font-family:var(--fb)!important;font-weight:700!important;letter-spacing:.22em!important}
+.lbl{color:var(--turquesa)!important}.lbl::before{background:var(--turquesa)!important;height:3px!important;width:34px!important}
+.lbl-dk,.lbl-dk::before{color:var(--mare)!important}.lbl-dk::before{background:var(--mare)!important}
+.sub,.sol-desc,.hero-p{color:rgba(255,255,255,.88)!important}
+.sub-dk{color:var(--profundo)!important}
+.hero-h1 .accent,.hero h1 .nome,.hero h1 .acc{color:var(--claro)!important}
+.hero-h1 .accent-g{color:var(--areia)!important}
+
+/* ---------- botões chapados ---------- */
+.btn-primary,.btn-sub,.btn-send{background:var(--mare)!important;color:var(--branco)!important}
+.btn-primary:hover,.btn-sub:hover,.btn-send:hover{background:var(--profundo)!important}
+.btn-ghost{border:2px solid var(--claro)!important;color:var(--branco)!important;background:transparent!important}
+.btn-ghost:hover{background:var(--claro)!important;color:var(--profundo)!important}
+.btn-gold{background:var(--turquesa)!important;color:var(--profundo)!important}
+.btn-ink{background:var(--profundo)!important;color:var(--branco)!important}
+.btn-outline-dk{border:2px solid var(--profundo)!important;color:var(--profundo)!important}
+.btn-outline-dk:hover{background:var(--profundo)!important;color:var(--branco)!important}
+#hero .btn-primary,#cta .btn-primary,#esg .btn-primary,#solucao .btn-primary,.hero .btn-primary{background:var(--claro)!important;color:var(--profundo)!important}
+#hero .btn-primary:hover,#cta .btn-primary:hover,.hero .btn-primary:hover{background:var(--branco)!important}
+
+/* ---------- topo ---------- */
+#navbar{background:transparent}
+#navbar.scrolled{background:var(--profundo)!important}
+#navbar.scrolled .nav-links a{color:var(--branco)!important}
+#navbar.scrolled .nav-links a:hover,.nav-links a:hover{color:var(--claro)!important}
+#navbar.scrolled .hamburger span{background:var(--branco)!important}
+.nav-links a{font-family:var(--fb)!important;font-weight:500!important}
+.mob-menu{background:var(--profundo)!important;border-top:0!important}
+.mob-menu a{color:var(--branco)!important;border-bottom:1px solid rgba(255,255,255,.16)!important;font-family:var(--fh);font-weight:800;text-transform:uppercase;font-size:1.5rem!important}
+.mob-cta a{font-family:var(--fb)!important;text-transform:none!important;font-size:.9rem!important}
+.topbar{background:var(--profundo)!important}
+
+/* ---------- hero: foto real + cor chapada, arco da logo por trás do texto ---------- */
+.hero-c{z-index:2}
+.hero-badge,.welcome-badge,.badge{background:var(--claro)!important;border:0!important;color:var(--profundo)!important;border-radius:999px!important}
+.hero-badge .dot,.badge .dot{background:var(--mare)!important}
+.hero-logo-card{background:var(--branco)!important;border:0!important;border-radius:22px!important}
+.proof-bar{border-top:2px solid var(--claro)!important}
+.proof-item .pl,.hero-logo-note{color:var(--branco)!important;opacity:.86}
+.scroll-hint{display:none}
+
+/* ---------- seções: só cor chapada ---------- */
+#pain,#inovacao,#beneficios,#conteudo,#quiz{background:var(--areia)!important}
+#ganhos,#credibilidade{background:var(--branco)!important;border-top:0!important}
+#solucao,#jornada,#galeria,#impacto,#contato,#cta,.hero,footer,#footer{background:var(--profundo)!important}
+#esg{background:var(--mare)!important;border-top:0!important}
+#impacto,#galeria{border-top:0!important}
+.vr-strip,#vr-strip{background:var(--mare)!important}
+#vr-strip [style*="font-size:2.8rem"],#vr-strip [style*="font-size:1.4rem"]{display:none!important}
+#vr-strip [style*="border-radius:10px"]{background:var(--profundo)!important;border-radius:999px!important}
+#vr-strip p[style*="font-family"]{font-size:1.6rem!important}
+
+/* ---------- cartões: chapados, sem sombra, sem ícone solto ---------- */
+.pain-icon{display:none!important}
+.pain-card,.bi,.cnum,.parceiro-card,.tabs-w,.quiz-box{background:var(--branco)!important;border:0!important;border-radius:22px!important}
+.pain-card:hover,.parceiro-card:hover{transform:none!important}
+.pillar,.esg-cert,.jor-detail,.jor-box{background:var(--mare)!important;border:0!important;border-radius:22px!important}
+.pillar:hover{border:0!important}
+.pillar p,.esg-cert p,.jor-detail p{color:var(--branco)!important}
+.p-ico,.inov-ico,.ec-ico{background:var(--claro)!important;color:var(--profundo)!important;border-radius:50%!important}
+.p-ico *,.inov-ico *,.ec-ico *{color:var(--profundo)!important}
+.flip-f{background:var(--branco)!important;border:0!important}
+.flip-b{background:var(--mare)!important}
+.tag,.tag-teal,.tag-gold,.tag-sage,.bncc-tag,.dtag{background:var(--claro)!important;color:var(--profundo)!important;border:0!important;border-radius:999px!important}
+.jor-bub{background:var(--claro)!important;border:0!important}
+.jor-track::before{background:var(--claro)!important;height:3px!important}
+.ctr-divider{background:var(--claro)!important}
+.esg-dot{background:var(--claro)!important}
+.ti.active{color:var(--mare)!important;border-bottom-color:var(--mare)!important}
+.bt.active{background:var(--mare)!important;border-color:var(--mare)!important}
+.bt{border:2px solid var(--profundo)!important;color:var(--profundo)!important;border-radius:999px!important}
+.bt.active{color:var(--branco)!important}
+.bi:hover,.qopt:hover{border-color:var(--mare)!important}
+.cs-badge{background:var(--areia)!important;border-radius:999px!important}
+
+/* ---------- quiz ---------- */
+.qopt{background:var(--areia)!important;border:2px solid var(--profundo)!important;color:var(--profundo)!important;border-radius:999px!important}
+.qopt:hover{background:var(--claro)!important;color:var(--profundo)!important}
+.qopt.correct{background:var(--turquesa)!important;border-color:var(--turquesa)!important;color:var(--profundo)!important}
+.qopt.wrong{background:var(--areia)!important;border:2px dashed var(--profundo)!important;color:var(--profundo)!important}
+.quiz-feedback.ok{background:var(--claro)!important;color:var(--profundo)!important;border:0!important}
+.quiz-feedback.nok{background:var(--areia)!important;color:var(--profundo)!important;border:2px solid var(--profundo)!important}
+.quiz-ocean-fact{background:var(--mare)!important}
+.qp{background:var(--areia)!important}.qp.done,.qp.active{background:var(--mare)!important}
+.quiz-result .score-big{color:var(--mare)!important}
+
+/* ---------- fotos reais em janela curva, sem moldura ---------- */
+.ig{border-radius:140px 28px 140px 28px!important;border:0!important}
+.ig-overlay{background:transparent!important;align-items:flex-end}
+.ig-overlay span{background:var(--profundo);color:var(--branco);padding:.35rem .9rem;border-radius:999px;font-size:1.05rem!important}
+.gal-caption p{color:var(--claro)!important}
+.cs-card{border-radius:120px 24px 120px 24px!important;border:0!important}
+.cs-card-2{border-radius:24px 120px 24px 120px!important}
+.parceiro-logo img{border-radius:0!important}
+
+/* ---------- formulários (mesmos campos, só visual) ---------- */
+.fg input,.fg textarea,.fg select,input,textarea,select{font-family:var(--fb)!important}
+.fg input,.fg textarea,.fg select{background:var(--branco)!important;color:var(--profundo)!important;border:2px solid var(--claro)!important;border-radius:14px!important}
+.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--turquesa)!important}
+.fg input::placeholder,.fg textarea::placeholder{color:var(--mare)!important;opacity:.7}
+.fg label{color:var(--branco)!important}
+.form-card .fg label{color:var(--profundo)!important;font-family:var(--fb)!important;font-weight:500!important}
+.form-card .form-head{background:var(--areia)!important}
+
+/* ---------- rodapé ---------- */
+.ft-col h5{color:var(--claro)!important;font-size:1.2rem!important}
+.ft-col a,.ft-col li,.ft-col p,footer p{color:rgba(255,255,255,.82)!important}
+.ft-col a:hover{color:var(--claro)!important}
+
+/* ---------- pós-escrita: acesso-ebooks e confirmar-professores ---------- */
+.hero{background:var(--profundo)!important}
+
+/* emojis coloridos fora da paleta: ocultos (o texto de cada item fica) */
+.flip-f .fi,.fb-icon,.cs-badge .cb-icon,.jor-bub{filter:grayscale(1)}
+.flip-f .fi,.fb-icon{display:none!important}
+.flip-f{background:var(--areia)!important}
+#ganhos{background:var(--branco)!important}
+.flip-b h4,.flip-b p{color:var(--branco)!important}
+.ci span{color:var(--profundo)!important;display:inline!important}
+
+/* hero: fundo chapado + foto real (Baía do Iguape) em janela circular com o arco da logo, sobreposição chapada */
+.hero-bg{background:var(--profundo)!important;overflow:hidden}
+.hero-bg::before,.hero-bg::after{content:'';position:absolute;left:50%;top:50%;width:max(1100px,92vh);height:max(1100px,92vh);transform:translate(-50%,-50%);border-radius:50%}
+.hero-bg::before{background:url('imagens/hero-baia-iguape-aerea.jpg') center/cover no-repeat;border:6px solid var(--claro)}
+.hero-bg::after{background:rgba(10,35,66,.68)}
+#hero::after{content:none!important}
+@media(max-width:700px){.hero-bg::before,.hero-bg::after{width:250vw;height:250vw}}
+/* CTA: foto real do Instituto em janela curva, sobreposição chapada */
+.cta-bg{background:var(--profundo)!important}
+.cta-bg::before,.cta-bg::after{content:'';position:absolute;inset:1.5rem;border-radius:140px 28px 140px 28px}
+.cta-bg::before{background:url('imagens/cta-praia-veleiros.jpg') center/cover no-repeat}
+.cta-bg::after{background:rgba(10,35,66,.80)}
+@media(max-width:700px){.cta-bg::before,.cta-bg::after{inset:.75rem;border-radius:64px 20px 64px 20px}}
+button i.fa-lock,button i.fa-unlock,button i.fa-unlock-keyhole,.fg i.fa-lock,.fg i.fa-unlock{display:none!important}
+
+#jornada{counter-reset:jor}
+.jor-step{counter-increment:jor}
+.jor-bub{background:var(--claro)!important;border:0!important;color:var(--profundo)!important;font-family:var(--fh)!important;font-weight:800!important;filter:none!important}
+.jor-bub::before{content:counter(jor);font-size:1.8rem;line-height:1}
+.p-ico,.inov-ico,.ec-ico,.access-icon{background:var(--claro)!important;color:var(--profundo)!important;border-radius:50%!important}
+.urgency{background:var(--claro)!important;color:var(--profundo)!important;border:0!important;border-radius:999px!important}
+.urgency *{color:var(--profundo)!important}
+
+</style>
+<style id="paleta-2026">
+.cc-ico{background:var(--claro)!important}
+.cc-ico i,.cc-ico .fa-whatsapp,.fa-whatsapp{color:var(--profundo)!important}
+.ben-ico{background:var(--claro)!important;color:var(--profundo)!important}
+.level-badge{background:var(--profundo)!important}
+.sobre-card,.cert-text,.cert-visual,.cert-box,.access-card,.eval-guide,.terms-box,.termo-wrap,.fields-locked-note,.access-link-box,.termo-box,.terms-callout,#prof-nome,#prof-whatsapp,#accessPhone,.field input,.field select{border-color:var(--claro)!important}
+.terms-callout,.terms-box,.termo-wrap,.fields-locked-note,.access-link-box,.termo-box{background:var(--areia)!important}
+.form-section-lbl::after{background:var(--claro)!important}
+input[type=checkbox],input[type=radio]{color:var(--profundo)!important}
+.card,.card *,.page,#form-wrap,#form-wrap *{color:var(--profundo)}
+.card-sub,.card .field label,.privacy-note,.card p{color:var(--mare)!important}
+.card h2,.card h3,.card input,.card select,.card option{color:var(--profundo)!important}
+.success-icon{background:var(--claro)!important;color:var(--profundo)!important}
+.check{background:rgba(140,219,234,.13)!important}
+.cc-ico{color:var(--profundo)!important}
+#website{border-color:var(--claro)!important}
+.hero{max-width:none!important;width:100%!important}
+</style>
+<style id="espelho-instituto">
+/* Espelho do site institutogaiasoul.ong.br: menu branco, botão pílula Azul Claro, títulos em caixa normal com arco turquesa, hero Azul Maré */
+.btn{border-radius:60px!important}
+.btn-primary,.btn-sub,.btn-send,.btn-gold{background:var(--claro)!important;color:var(--profundo)!important}
+.btn-primary:hover,.btn-sub:hover,.btn-send:hover,.btn-gold:hover{background:var(--mare)!important;color:var(--branco)!important}
+h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item h4,.flip-f h4,.jor-step h4,.tp h4,.bi h4,.esg-p h5,.esg-cert h4,.parceiro-card h4,.quiz-q{text-transform:none!important}
+.h2,.cta-h{font-size:clamp(2.1rem,4vw,3.1rem)!important;line-height:1.05!important}
+.hero-h1{font-size:clamp(2.6rem,6.4vw,5rem)!important;line-height:1!important}
+.h2::after,.cta-h::after{content:"";display:block;width:46px;height:10px;border-top:3px solid var(--turquesa);border-radius:50%/100% 100% 0 0;margin:.7rem 0 0}
+#solucao .h2::after,#quiz .h2::after,#esg .h2::after,#cta .cta-h::after,.pain-intro .h2::after,.gal-hd .h2::after,.sec-center .h2::after,[style*="text-align:center"] .h2::after{margin-inline:auto}
+#hero,#hero .hero-c{background:transparent}
+.hero{background:var(--mare)!important}
+#hero{background:var(--mare)!important}
+.hero-badge,.welcome-badge,.badge{background:var(--claro)!important;color:var(--profundo)!important}
+.card,.pain-card,.pillar{border-radius:8px!important}
+/* cabeçalho branco */
+.topbar{background:#FFFFFF!important;border-bottom:1px solid rgba(10,35,66,.10)!important}
+</style>
 </head>
 <body>
 
@@ -123,16 +338,16 @@
 </header>
 
 <div class="hero">
-  <div class="badge"><span class="dot"></span>Professor Parceiro — Projeto Imersão Azul</div>
-  <h1>Confirme sua<br>participação na<br><span class="acc">Imersão Azul</span> 🌊</h1>
+  <div class="badge"><span class="dot"></span>Professor Parceiro: Projeto Imersão Azul</div>
+  <h1>Confirme sua<br>participação na<br><span class="acc">Imersão Azul</span> </h1>
   <p>Preencha o formulário abaixo para formalizar sua participação. Assim que concluir, você acessa imediatamente todos os e-books da Coleção Imersão Azul para leitura e avaliação pedagógica.</p>
 </div>
 
 <div class="steps">
   <div class="step"><div class="sn">1</div><span>Preencha o formulário</span></div>
-  <div class="sarr"><i class="fa-solid fa-chevron-right"></i></div>
+  <div class="sarr"></div>
   <div class="step"><div class="sn">2</div><span>Confirme seu aceite</span></div>
-  <div class="sarr"><i class="fa-solid fa-chevron-right"></i></div>
+  <div class="sarr"></div>
   <div class="step"><div class="sn">3</div><span>Acesse todos os e-books</span></div>
 </div>
 
@@ -141,7 +356,7 @@
     <div class="form-card">
 
       <div class="form-head">
-        <h2>📋 Dados do professor parceiro</h2>
+        <h2> Dados do professor parceiro</h2>
         <p>Suas informações são usadas exclusivamente no âmbito do projeto Imersão Azul.</p>
       </div>
 
@@ -149,7 +364,7 @@
         <div id="formContent">
           <form id="confirmForm" novalidate>
 
-            <p class="fsec">👤 Dados pessoais</p>
+            <p class="fsec"> Dados pessoais</p>
             <div class="fg">
               <label for="nome">Nome completo *</label>
               <input type="text" id="nome" name="nome" placeholder="Maria da Silva" required autocomplete="name"/>
@@ -165,7 +380,7 @@
               </div>
             </div>
 
-            <p class="fsec">🏫 Sua escola</p>
+            <p class="fsec"> Sua escola</p>
             <div class="fg">
               <label for="escola">Nome da escola / instituição *</label>
               <input type="text" id="escola" name="escola" placeholder="Ex: EMEF João da Silva" required/>
@@ -212,7 +427,7 @@
               </div>
             </div>
 
-            <p class="fsec">📖 Sua atuação</p>
+            <p class="fsec"> Sua atuação</p>
             <div class="fg">
               <label for="disciplina">Disciplina(s) que leciona *</label>
               <input type="text" id="disciplina" name="disciplina" placeholder="Ex: Ciências, Biologia, Geografia..." required/>
@@ -253,17 +468,17 @@
             </div>
 
             <button type="submit" class="btn-sub" id="btnSubmit">
-              <i class="fa-solid fa-lock-open"></i> Confirmar e Acessar os E-books
+              Confirmar e Acessar os E-books
             </button>
-            <p class="fnote"><i class="fa-solid fa-shield-halved"></i> Dados protegidos e usados exclusivamente no âmbito do projeto.</p>
+            <p class="fnote">Dados protegidos e usados exclusivamente no âmbito do projeto.</p>
 
           </form>
         </div>
 
         <div id="successBox">
-          <span class="ico">🎉</span>
+          <span class="ico"></span>
           <h3>Participação confirmada!</h3>
-          <p>Redirecionando para os e-books...<br><br><span class="spin">🌀</span></p>
+          <p>Redirecionando para os e-books...<br><br><span class="spin"></span></p>
         </div>
       </div>
 
@@ -273,7 +488,7 @@
 
 <footer>
   <p>© 2026 Imersão Azul &nbsp;·&nbsp; <a href="mailto:contato@institutogaiasoul.ong.br">contato@institutogaiasoul.ong.br</a> &nbsp;·&nbsp; <a href="https://wa.me/5571999972427">(71) 99997-2427</a></p>
-  <p style="margin-top:.4rem">Projeto apoiado pela Década da Ciência Oceânica — UNESCO 2021–2030</p>
+  <p style="margin-top:.4rem">Projeto apoiado pela Década do Oceano (ONU), 2021 a 2030</p>
 </footer>
 
 <script>
@@ -315,7 +530,7 @@ document.getElementById('confirmForm').addEventListener('submit', async function
 
   if (invalidos.length) {
     const orig = btn.innerHTML;
-    btn.textContent = '⚠️ Preencha todos os campos obrigatórios';
+    btn.textContent = 'Preencha todos os campos obrigatórios';
     btn.disabled = true;
     setTimeout(() => { btn.innerHTML = orig; btn.disabled = false; }, 3000);
     const el = document.getElementById(invalidos[0]);

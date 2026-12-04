@@ -1,0 +1,93 @@
+/* Portal Imersão Azul · identidade oficial Instituto Gaia Soul (manual final 23-11-26).
+   Só Barlow Condensed ExtraBold + Barlow. Só as 6 cores do manual, cor chapada, sem gradiente.
+   Fotos reais em janela; o arco da logo nasce da borda da foto e passa por trás do assunto. */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --profundo:#0A2342;--mare:#126782;--turquesa:#2CA6A4;--claro:#8CDBEA;--areia:#F3EBDD;--branco:#FFFFFF;
+  --t:'Barlow Condensed',sans-serif;--c:'Barlow',sans-serif;
+  /* nomes antigos usados no HTML */
+  --petroleo:#126782;--marinho:#0A2342;--agua:#8CDBEA;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--c);color:var(--profundo);background:var(--areia);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1200px,90%);margin-inline:auto;position:relative}
+
+/* rótulo de seção */
+.prof{display:flex;align-items:center;gap:.8rem;font:700 .74rem var(--c);letter-spacing:.26em;text-transform:uppercase;margin-bottom:1.8rem;color:var(--turquesa)}
+.prof::before{content:'';width:34px;height:3px;border-radius:3px;background:currentColor}
+.escuro .prof{color:var(--claro)}
+
+/* tipografia */
+.tt{font-family:var(--t);font-weight:800;line-height:.92;letter-spacing:0;text-transform:uppercase}
+.tt-xl{font-size:clamp(3.2rem,7.4vw,6.8rem)}
+.tt-l{font-size:clamp(2.5rem,5.2vw,4.6rem)}
+.tt-m{font-size:clamp(2rem,3.8vw,3.2rem)}
+.apoio{font-size:1.12rem;line-height:1.7;max-width:620px}
+.kicker{font:500 1.15rem var(--c);letter-spacing:0}
+.claro-sec{background:var(--areia);color:var(--profundo)}
+.claro-sec .apoio{color:var(--profundo);opacity:.86}
+.escuro{color:var(--branco)}
+.escuro .apoio{color:var(--branco);opacity:.86}
+.s-mare{background:var(--mare)}
+.s-profundo{background:var(--profundo)}
+
+/* botões chapados, cantos de pílula */
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font:700 1rem var(--c);text-decoration:none;padding:1rem 1.6rem;border:2px solid transparent;border-radius:999px;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.bt:hover{transform:translateY(-2px)}
+.bt-p{background:var(--mare);color:var(--branco)}.bt-p:hover{background:var(--profundo)}
+.bt-c{background:var(--branco);color:var(--profundo)}.bt-c:hover{background:var(--claro)}
+.bt-o{border-color:currentColor;background:transparent}
+.bt .seta{font-weight:400}
+
+/* listas com fios finos */
+.fios{display:grid;border-top:2px solid currentColor}
+.fios>*{border-bottom:1px solid rgba(10,35,66,.18);padding:1.35rem 0}
+.escuro .fios{border-top-color:var(--claro)}
+.escuro .fios>*{border-bottom-color:rgba(255,255,255,.16)}
+.num{font-family:var(--t);font-weight:800;font-size:2.2rem;line-height:1;color:var(--turquesa)}
+.escuro .num{color:var(--claro)}
+
+/* arco da logo */
+.arco{position:absolute;pointer-events:none;overflow:visible}
+.arco path{fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke}
+
+/* topo */
+.topo{position:fixed;top:0;left:0;right:0;z-index:20;padding:.8rem 0;background:var(--profundo)}
+.topo .wrap{display:flex;align-items:center;gap:2rem}
+.topo .marca img{height:58px;width:auto}
+.topo nav{display:flex;gap:1.6rem;margin-left:auto}
+.topo nav a{text-decoration:none;font:500 .95rem var(--c);color:var(--branco);opacity:.85}
+.topo nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--claro)}
+.topo .acoes{display:flex;gap:.6rem}
+.topo .acoes .bt{padding:.7rem 1.15rem;font-size:.9rem}
+.topo .acoes .bt-o{color:var(--branco)!important}
+.topo .acoes .bt-p{background:var(--claro);color:var(--profundo)}
+.topo .acoes .bt-p:hover{background:var(--branco)}
+.menu-mob{display:none;margin-left:auto;background:none;border:2px solid var(--claro);border-radius:999px;font:700 .9rem var(--c);color:var(--branco);cursor:pointer;padding:.55rem 1.1rem}
+.gaveta{display:none;position:fixed;inset:0;z-index:40;background:var(--profundo);color:#fff;padding:1.4rem 5% 2rem;flex-direction:column}
+.gaveta.aberta{display:flex}
+.gaveta .fecha{align-self:flex-end;background:none;border:0;color:#fff;font:700 .9rem var(--c);cursor:pointer;padding:.6rem 0}
+.gaveta a{font-family:var(--t);font-weight:800;text-transform:uppercase;font-size:2.2rem;text-decoration:none;color:#fff;padding:.4rem 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.gaveta .bts{display:grid;gap:.6rem;margin-top:auto}
+.gaveta .bts a{font:700 1rem var(--c);text-transform:none;border-bottom:0}
+@media(max-width:1060px){.topo nav,.topo .acoes{display:none}.menu-mob{display:block}.topo .marca img{height:48px}}
+
+/* rodapé */
+.rodape{background:var(--profundo);color:rgba(255,255,255,.75);padding:4.5rem 0 2rem;font-size:.95rem}
+.rodape .g{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3rem}
+@media(max-width:800px){.rodape .g{grid-template-columns:1fr}}
+.rodape h5{font:800 1.3rem var(--t);text-transform:uppercase;color:#fff;margin-bottom:1rem}
+.rodape ul{list-style:none;display:grid;gap:.55rem}.rodape a{text-decoration:none}.rodape a:hover{color:#fff}
+.rodape .realiza{display:flex;align-items:center;gap:1rem;margin-top:1.6rem;font:700 .74rem var(--c);letter-spacing:.2em;text-transform:uppercase}
+.rodape .realiza img{height:46px;width:auto}
+.rodape .base{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;padding-top:1.4rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.82rem}
+.mg-credit{display:block!important;text-align:center!important;margin-top:1.4rem!important;font-size:.74rem!important;color:rgba(255,255,255,.5)!important}
+.mg-credit a{color:var(--claro)!important;text-decoration:none!important}
+@media(max-width:520px){.mg-credit .sep{display:none!important}.mg-credit .l2{display:block!important}}
+
+/* entrada suave */
+.sobe{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.sobe.ok{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.sobe{opacity:1;transform:none;transition:none}}
