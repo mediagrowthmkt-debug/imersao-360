@@ -7,10 +7,11 @@
   <meta name="description" content="Projeto Imersão Azul: educação oceânica, realidade virtual e conteúdo pedagógico para todas as escolas." />
   <link rel="icon" type="image/png" sizes="512x512" href="imagens/favicon-imersao-azul.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="imagens/apple-touch-icon.png" />
+  <link rel="preload" as="image" href="imagens/hero-baia-iguape-aerea.webp" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" /><noscript><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" /></noscript>
 
   <style>
     /* === RESET & TOKENS === */
@@ -255,7 +256,7 @@
     .jor-step p { font-size:.68rem; color:var(--muted); text-align:center; line-height:1.55; }
     .jor-detail { max-width:680px; margin:0 auto 2.5rem; background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.09); border-radius:14px; padding:1.75rem 2rem; min-height:90px; transition:opacity .3s; }
     .jor-detail p { font-size:.95rem; color:rgba(255,255,255,.84); line-height:1.8; }
-    .jor-detail strong { color:var(--teal-lt); font-weight:600; }
+    .jor-detail strong { color:#FFFFFF; font-weight:600; }
     .jor-box { background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); border-radius:12px; padding:2rem 2.5rem; max-width:640px; margin:0 auto; }
     .jor-box p { font-size:.95rem; color:var(--muted); line-height:1.8; margin-bottom:1.5rem; }
 
@@ -638,14 +639,14 @@ h1,h2,h3,h4,h5,.h2,.hero-h1,.cta-h,.mq,.ctr-val,.proof-item .pv,.score-big,.quiz
 /* hero: fundo chapado + foto real (Baía do Iguape) em janela circular com o arco da logo, sobreposição chapada */
 .hero-bg{background:var(--profundo)!important;overflow:hidden}
 .hero-bg::before,.hero-bg::after{content:'';position:absolute;left:50%;top:50%;width:max(1100px,92vh);height:max(1100px,92vh);transform:translate(-50%,-50%);border-radius:50%}
-.hero-bg::before{background:url('imagens/hero-baia-iguape-aerea.jpg') center/cover no-repeat;border:6px solid var(--claro)}
+.hero-bg::before{background:url('imagens/hero-baia-iguape-aerea.webp') center/cover no-repeat;border:6px solid var(--claro)}
 .hero-bg::after{background:rgba(10,35,66,.68)}
 #hero::after{content:none!important}
 @media(max-width:700px){.hero-bg::before,.hero-bg::after{width:250vw;height:250vw}}
 /* CTA: foto real do Instituto em janela curva, sobreposição chapada */
 .cta-bg{background:var(--profundo)!important}
 .cta-bg::before,.cta-bg::after{content:'';position:absolute;inset:1.5rem;border-radius:140px 28px 140px 28px}
-.cta-bg::before{background:url('imagens/cta-praia-veleiros.jpg') center/cover no-repeat}
+.cta-bg::before{background:url('imagens/cta-praia-veleiros.webp') center/cover no-repeat}
 .cta-bg::after{background:rgba(10,35,66,.80)}
 @media(max-width:700px){.cta-bg::before,.cta-bg::after{inset:.75rem;border-radius:64px 20px 64px 20px}}
 button i.fa-lock,button i.fa-unlock,button i.fa-unlock-keyhole,.fg i.fa-lock,.fg i.fa-unlock{display:none!important}
@@ -740,6 +741,22 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
 .onda.ctr{margin-left:auto;margin-right:auto}
 .onda+.h2::after,.onda+.tt::after{display:none!important}
 </style>
+<style id="stats-bncc-2026">
+.proof-bar{display:flex!important;flex-wrap:nowrap!important;justify-content:center!important;align-items:flex-start!important;gap:clamp(1rem,3vw,3rem)!important}
+.proof-item{flex:1 1 0;min-width:0;max-width:260px;text-align:center}
+.proof-item .pl{text-align:center;line-height:1.3}
+@media(max-width:768px){.proof-bar{display:grid!important;grid-template-columns:1fr 1fr!important;gap:1.2rem 1rem!important;max-width:100%!important}.proof-item{max-width:none;align-items:center}}
+</style>
+<style id="toque-2026">
+@media(max-width:768px){
+button,.btn,.menu-mob,select,[role=button],a.btn-ebook,a[class*="btn"]{min-height:44px}
+.hamburger{min-width:44px;min-height:44px;padding:10px;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box}
+.sb{width:44px!important;height:44px!important;display:inline-flex!important;align-items:center;justify-content:center}
+footer a:not(.btn):not(.sb),.topbar a,.topo nav a{display:inline-flex;align-items:center;min-height:44px}
+input[type=checkbox],input[type=radio]{width:22px;height:22px;flex:none}
+label:has(input[type=checkbox]),label:has(input[type=radio]){min-height:44px;display:flex;align-items:center;gap:.6rem}
+}
+</style>
 <style id="piso-2026">
 /* Piso de leitura: apoio 14px; botões, pílulas e chips 16px (15px no celular) */
 section#hero>div:nth-child(2)>div:nth-child(4)>span:nth-child(1){font-size:14px!important}
@@ -761,9 +778,9 @@ section#impacto>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child
 section#impacto>div:nth-child(1)>div:nth-child(2)>div:nth-child(3)>div:nth-child(2){font-size:14px!important}
 section#impacto>div:nth-child(1)>div:nth-child(2)>div:nth-child(5)>div:nth-child(2){font-size:14px!important}
 section#impacto>div:nth-child(1)>div:nth-child(2)>div:nth-child(7)>div:nth-child(2){font-size:14px!important}
-section#inovacao>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
-section#inovacao>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(2)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
-section#inovacao>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(3)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#inovacao>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#inovacao>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(2)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#inovacao>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(3)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
 section#ganhos>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
 section#ganhos>div:nth-child(1)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
 section#ganhos>div:nth-child(1)>div:nth-child(3)>div:nth-child(2)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
@@ -772,10 +789,10 @@ section#ganhos>div:nth-child(1)>div:nth-child(3)>div:nth-child(4)>div:nth-child(
 section#ganhos>div:nth-child(1)>div:nth-child(3)>div:nth-child(5)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
 section#ganhos>div:nth-child(1)>div:nth-child(3)>div:nth-child(6)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
 section#jornada>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
-section#conteudo>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(1)>div:nth-child(2){font-size:14px!important}
-section#conteudo>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(2)>div:nth-child(2){font-size:14px!important}
-section#conteudo>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(3)>div:nth-child(2){font-size:14px!important}
-section#conteudo>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(4)>div:nth-child(2){font-size:14px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(1)>div:nth-child(2){font-size:14px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(2)>div:nth-child(2){font-size:14px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(3)>div:nth-child(2){font-size:14px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(4)>div:nth-child(2){font-size:14px!important}
 section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-child(1){font-size:16px!important}
 section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-child(2){font-size:16px!important}
 section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-child(3){font-size:16px!important}
@@ -793,18 +810,18 @@ div#be0>div:nth-child(1)>div:nth-child(2)>p:nth-child(3){font-size:14px!importan
 div#be0>div:nth-child(1)>div:nth-child(3)>p:nth-child(3){font-size:14px!important}
 div#be0>div:nth-child(1)>div:nth-child(4)>p:nth-child(3){font-size:14px!important}
 section#esg>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
-section#esg>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
-section#esg>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(2)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
-section#esg>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(3)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#esg>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#esg>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(2)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#esg>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(3)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
 section#esg>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
 section#esg>div:nth-child(1)>div:nth-child(2)>div:nth-child(2)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
 section#esg>div:nth-child(1)>div:nth-child(2)>div:nth-child(3)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
 section#credibilidade>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
-section#credibilidade>div:nth-child(1)>div:nth-child(4)>div:nth-child(1)>p:nth-child(3){font-size:14px!important}
-section#credibilidade>div:nth-child(1)>div:nth-child(4)>div:nth-child(2)>p:nth-child(3){font-size:14px!important}
-section#credibilidade>div:nth-child(1)>div:nth-child(4)>div:nth-child(3)>p:nth-child(3){font-size:14px!important}
-section#credibilidade>div:nth-child(1)>div:nth-child(4)>div:nth-child(4)>p:nth-child(3){font-size:14px!important}
-section#credibilidade>div:nth-child(1)>div:nth-child(4)>div:nth-child(5)>p:nth-child(3){font-size:14px!important}
+section#credibilidade>div:nth-child(1)>div:nth-child(3)>div:nth-child(1)>p:nth-child(3){font-size:14px!important}
+section#credibilidade>div:nth-child(1)>div:nth-child(3)>div:nth-child(2)>p:nth-child(3){font-size:14px!important}
+section#credibilidade>div:nth-child(1)>div:nth-child(3)>div:nth-child(3)>p:nth-child(3){font-size:14px!important}
+section#credibilidade>div:nth-child(1)>div:nth-child(3)>div:nth-child(4)>p:nth-child(3){font-size:14px!important}
+section#credibilidade>div:nth-child(1)>div:nth-child(3)>div:nth-child(5)>p:nth-child(3){font-size:14px!important}
 section#contato>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
 section#contato>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>h4:nth-child(1){font-size:20px!important}
 section#contato>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
@@ -822,12 +839,6 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
 section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-child(5){font-size:15px!important}
 }
 </style>
-<style id="stats-bncc-2026">
-.proof-bar{display:flex!important;flex-wrap:nowrap!important;justify-content:center!important;align-items:flex-start!important;gap:clamp(1rem,3vw,3rem)!important}
-.proof-item{flex:1 1 0;min-width:0;max-width:260px;text-align:center}
-.proof-item .pl{text-align:center;line-height:1.3}
-@media(max-width:768px){.proof-bar{display:grid!important;grid-template-columns:1fr 1fr!important;gap:1.2rem 1rem!important;max-width:100%!important}.proof-item{max-width:none;align-items:center}}
-</style>
 </head>
 <body>
 
@@ -836,7 +847,7 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
   <div class="container nav-inner">
     <!-- Logo absoluto — fora do fluxo -->
     <a href="#hero" class="nav-logo">
-      <img src="imagens/logo-projeto-imersao-azul-oficial-2026-05-27.png" alt="Projeto Imersão Azul" />
+      <img width="400" height="400" src="imagens/logo-projeto-imersao-azul-oficial-2026-05-27.webp" alt="Projeto Imersão Azul" />
     </a>
     <!-- Espaçador invisível que ocupa o lugar do logo no fluxo -->
     <div class="nav-logo-spacer"></div>
@@ -889,7 +900,7 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
     <div class="hero-logos fade-up" aria-label="Apoio institucional Década do Oceano">
       <span class="hero-logo-note">Apoio Década do Oceano (ONU)</span>
       <div class="hero-logo-card">
-        <img src="imagens/logo-decada-oceano-hero.png" alt="Década do Oceano 2021-2030" />
+        <img width="610" height="436" src="imagens/logo-decada-oceano-hero.webp" alt="Década do Oceano 2021-2030" />
       </div>
     </div>
     <div class="hero-ctas fade-up">
@@ -940,7 +951,7 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
   <div class="container">
     <div class="pain-intro">
       <span class="lbl lbl-dk fade-up">O Cenário Atual</span>
-      <svg class="onda ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">Sua escola quer se diferenciar.<br>Os pais exigem mais.<br>O mercado também.</h2>
+      <h2 class="h2 h2-dk fade-up">Sua escola quer se diferenciar.<br>Os pais exigem mais.<br>O mercado também.</h2>
       <p class="sub sub-dk fade-up" style="margin:.9rem auto 0;">As escolas que crescem hoje têm algo em comum: oferecem uma experiência educacional que vai além do currículo tradicional.</p>
     </div>
     <div class="pain-grid">
@@ -1007,7 +1018,7 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
   <div class="container">
     <div class="quiz-hd">
       <span class="lbl lbl-dk fade-up">Teste seus alunos e você</span>
-      <svg class="onda ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">O oceano está mais perto do que você imagina.</h2>
+      <h2 class="h2 h2-dk fade-up">O oceano está mais perto do que você imagina.</h2>
       <p class="sub sub-dk fade-up" style="margin:.8rem auto 0;">Responda 5 perguntas e descubra o quanto você sabe sobre o oceano. É exatamente esse nível de curiosidade que a Imersão Azul desperta nos alunos.</p>
     </div>
     <div class="quiz-box fade-up" id="quiz-inner">
@@ -1048,11 +1059,11 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
 <section id="galeria">
   <div class="gal-hd container">
     <span class="lbl fade-up">O Mundo que Seus Alunos Vão Conhecer</span>
-    <svg class="onda on-dk ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 fade-up" style="margin-bottom:.75rem;">Do litoral ao abismo <br>em cada aula.</h2>
+    <h2 class="h2 fade-up" style="margin-bottom:.75rem;">Do litoral ao abismo <br>em cada aula.</h2>
   </div>
   <div class="img-grid">
     <div class="ig ig-tall">
-      <img src="imagens 2/costa.jpg" alt="Costa brasileira" loading="lazy"/>
+      <img width="1200" height="800" src="imagens 2/costa.webp" alt="Costa brasileira" loading="lazy"/>
       <div class="ig-overlay"><span>Costa Brasileira</span></div>
     </div>
     <div class="ig">
@@ -1123,27 +1134,27 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
         <span class="tag tag-gold">Valor Percebido</span>
         <span class="tag tag-sage">ESG Educacional</span>
       </div>
-      <svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">A Imersão Azul transforma o que os pais veem e o que sentem.</h2>
+      <h2 class="h2 h2-dk fade-up">A Imersão Azul transforma o que os pais veem e o que sentem.</h2>
       <p class="sub sub-dk fade-up" style="margin:.9rem 0 0;">Quando um pai vê o filho saindo de um mergulho virtual no oceano profundo e falando sobre a acidificação dos mares, ele não pensa em "educação ambiental". Ele pensa: <em>"Essa escola é diferente."</em></p>
       <div class="inov-list">
         <div class="inov-item fade-up">
           <div class="inov-ico" style="background:rgba(26,143,160,.12);color:var(--teal);"><i class="fa-solid fa-trophy"></i></div>
           <div>
-            <h4>Diferenciação real na captação</h4>
+            <h4 aria-level="3">Diferenciação real na captação</h4>
             <p>Um projeto estruturado e exclusivo que se destaca em eventos de open house, materiais de marketing e redes sociais, com resultado visual imediato.</p>
           </div>
         </div>
         <div class="inov-item fade-up">
           <div class="inov-ico" style="background:rgba(196,154,60,.12);color:var(--gold);"><i class="fa-solid fa-users"></i></div>
           <div>
-            <h4>Retenção de famílias que valorizam inovação</h4>
+            <h4 aria-level="3">Retenção de famílias que valorizam inovação</h4>
             <p>Escolas com projetos únicos e experiências memoráveis apresentam menor índice de evasão. Os pais não trocam aquilo que consideram especial apenas por preço.</p>
           </div>
         </div>
         <div class="inov-item fade-up">
           <div class="inov-ico" style="background:rgba(122,171,138,.14);color:var(--sage);"><i class="fa-solid fa-seedling"></i></div>
           <div>
-            <h4>ESG que se comprova, não apenas se declara</h4>
+            <h4 aria-level="3">ESG que se comprova, não apenas se declara</h4>
             <p>A plataforma documenta o aprendizado, os dados de engajamento e o impacto ambiental, gerando conteúdo real e mensurável para os relatórios ESG da escola.</p>
           </div>
         </div>
@@ -1152,10 +1163,10 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
     <div class="inov-visual fade-up">
       <div class="card-stack">
         <div class="cs-card cs-card-1">
-          <img src="imagens/inovacao-oculos-vr-evento.jpg" alt="Visitante experimentando os óculos de realidade virtual no estande da Imersão Azul" />
+          <img loading="lazy" decoding="async" width="585" height="550" src="imagens/inovacao-oculos-vr-evento.webp" alt="Visitante experimentando os óculos de realidade virtual no estande da Imersão Azul" />
         </div>
         <div class="cs-card cs-card-2">
-          <img src="imagens/segundafoto.jpg" alt="Alunos em sala de aula inovadora" />
+          <img loading="lazy" decoding="async" width="1200" height="800" src="imagens/segundafoto.webp" alt="Alunos em sala de aula inovadora" />
         </div>
         <div class="cs-badge">
           <div class="cb-icon"></div>
@@ -1175,43 +1186,43 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
   <div class="container">
     <div class="ganhos-hd">
       <span class="lbl lbl-dk fade-up">O que sua escola ganha</span>
-      <svg class="onda ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">Explore os benefícios.</h2>
+      <h2 class="h2 h2-dk fade-up">Explore os benefícios.</h2>
     </div>
     <p class="ganhos-sub fade-up">Cada card revela um benefício concreto. Assim como a Imersão Azul, o maior valor está além do que se vê na superfície.</p>
     <div class="flip-grid">
       <div class="flip-card fade-up">
         <div class="flip-inner">
-          <div class="flip-f"><div class="fi"></div><h4>Diferenciação Pedagógica</h4><small>Ver benefício</small></div>
+          <div class="flip-f"><div class="fi"></div><h4 aria-level="3">Diferenciação Pedagógica</h4><small>Ver benefício</small></div>
           <div class="flip-b"><div class="fb-icon"></div><p>Destaque sua escola como pioneira em educação oceânica, fortalecendo sua marca com uma proposta inovadora e uma identidade que a diferencia no mercado educacional.</p></div>
         </div>
       </div>
       <div class="flip-card fade-up">
         <div class="flip-inner">
-          <div class="flip-f"><div class="fi"></div><h4>Maior Valor Percebido</h4><small>Ver benefício</small></div>
+          <div class="flip-f"><div class="fi"></div><h4 aria-level="3">Maior Valor Percebido</h4><small>Ver benefício</small></div>
           <div class="flip-b"><div class="fb-icon"></div><p>Experiências imersivas e tecnológicas elevam o valor percebido da escola, contribuindo para a valorização da mensalidade e para a atração de famílias que buscam inovação educacional.</p></div>
         </div>
       </div>
       <div class="flip-card fade-up">
         <div class="flip-inner">
-          <div class="flip-f"><div class="fi"></div><h4>Alinhamento à BNCC</h4><small>Ver benefício</small></div>
+          <div class="flip-f"><div class="fi"></div><h4 aria-level="3">Alinhamento à BNCC</h4><small>Ver benefício</small></div>
           <div class="flip-b"><div class="fb-icon"></div><p>Todo o material está alinhado às competências da Base Nacional Comum Curricular (BNCC), garantindo integração ao currículo escolar. O professor recebe conteúdos e atividades prontos para aplicação, com praticidade e segurança pedagógica.</p></div>
         </div>
       </div>
       <div class="flip-card fade-up">
         <div class="flip-inner">
-          <div class="flip-f"><div class="fi"></div><h4>ESG e Sustentabilidade</h4><small>Ver benefício</small></div>
+          <div class="flip-f"><div class="fi"></div><h4 aria-level="3">ESG e Sustentabilidade</h4><small>Ver benefício</small></div>
           <div class="flip-b"><div class="fb-icon"></div><p>Alinhado aos princípios da Década das Nações Unidas da Ciência Oceânica para o Desenvolvimento Sustentável (2021 a 2030), o projeto gera dados mensuráveis de impacto e conteúdo qualificado para fundamentar relatórios ESG com credibilidade e transparência.</p></div>
         </div>
       </div>
       <div class="flip-card fade-up">
         <div class="flip-inner">
-          <div class="flip-f"><div class="fi"></div><h4>Dados e Gestão</h4><small>Ver benefício</small></div>
+          <div class="flip-f"><div class="fi"></div><h4 aria-level="3">Dados e Gestão</h4><small>Ver benefício</small></div>
           <div class="flip-b"><div class="fb-icon"></div><p>Painel completo com indicadores de engajamento, desempenho e evolução individual dos alunos, oferecendo subsídios concretos para reuniões pedagógicas e acompanhamento do desenvolvimento educacional.</p></div>
         </div>
       </div>
       <div class="flip-card fade-up">
         <div class="flip-inner">
-          <div class="flip-f"><div class="fi"></div><h4>Maior Retenção</h4><small>Ver benefício</small></div>
+          <div class="flip-f"><div class="fi"></div><h4 aria-level="3">Maior Retenção</h4><small>Ver benefício</small></div>
           <div class="flip-b"><div class="fb-icon"></div><p>Experiências memoráveis fortalecem o vínculo emocional com a escola. Alunos que vivenciam o oceano de forma imersiva permanecem engajados e tornam-se promotores espontâneos da instituição.</p></div>
         </div>
       </div>
@@ -1226,33 +1237,33 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
   <div class="container">
     <div class="jor-hd">
       <span class="lbl fade-up">Experiência do Aluno</span>
-      <svg class="onda on-dk ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 fade-up">A jornada que o aluno vai lembrar para sempre.</h2>
+      <h2 class="h2 fade-up">A jornada que o aluno vai lembrar para sempre.</h2>
       <p class="sub fade-up" style="margin:.9rem auto 0;text-align:center;">Clique em cada etapa para entender o que o aluno vive.</p>
     </div>
     <div class="jor-track">
       <div class="jor-step active" data-jd="0">
         <div class="jor-bub"></div>
-        <h4>Praia &amp; Costa</h4>
+        <h4 aria-level="3">Praia &amp; Costa</h4>
         <p>Primeiro contato</p>
       </div>
       <div class="jor-step" data-jd="1">
         <div class="jor-bub"></div>
-        <h4>Recifes de Coral</h4>
+        <h4 aria-level="3">Recifes de Coral</h4>
         <p>Biodiversidade</p>
       </div>
       <div class="jor-step" data-jd="2">
         <div class="jor-bub"></div>
-        <h4>Vida Marinha</h4>
+        <h4 aria-level="3">Vida Marinha</h4>
         <p>Espécies e relações</p>
       </div>
       <div class="jor-step" data-jd="3">
         <div class="jor-bub"></div>
-        <h4>Oceano Aberto</h4>
+        <h4 aria-level="3">Oceano Aberto</h4>
         <p>Grandes migrações</p>
       </div>
       <div class="jor-step" data-jd="4">
         <div class="jor-bub"></div>
-        <h4>Oceano Profundo</h4>
+        <h4 aria-level="3">Oceano Profundo</h4>
         <p>O último bioma</p>
       </div>
     </div>
@@ -1272,7 +1283,7 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
   <div class="container cnt-inner">
     <div class="cnt-text">
       <div class="bncc-tag fade-up">Alinhado à BNCC</div>
-      <svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">Mais de 1.300 páginas.<br>Cada uma pronta para ser utilizada em sala de aula.</h2>
+      <h2 class="h2 h2-dk fade-up">Mais de 1.300 páginas.<br>Cada uma pronta para ser utilizada em sala de aula.</h2>
       <p class="sub sub-dk fade-up" style="margin:.85rem 0 0;">Material autoral desenvolvido por especialistas em educação oceânica, organizado por segmento de ensino, disciplina e competências curriculares.</p>
       <div class="cnt-nums fade-up">
         <div class="cnum"><div class="v">1.300<sup style="font-size:.55em">+</sup></div><div class="l">Páginas de conteúdo autoral</div></div>
@@ -1288,7 +1299,7 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
       </div>
     </div>
     <div class="tabs-w fade-up">
-      <div class="tabs-nav" role="tablist">
+      <div class="tabs-nav">
         <button class="ti active" data-tp="t0"> 1º ao 3º ano</button>
         <button class="ti" data-tp="t1"> 4º ao 5º ano</button>
         <button class="ti" data-tp="t2"> 6º ao 7º ano</button>
@@ -1296,7 +1307,7 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
         <button class="ti" data-tp="t4"> Ens. Médio</button>
       </div>
       <div id="t0" class="tp active">
-        <h4>Fundamental I: 1º ao 3º ano</h4>
+        <h4 aria-level="3">Fundamental I: 1º ao 3º ano</h4>
         <ul class="tlist">
           <li>Conhecendo os animais marinhos e seus habitats</li>
           <li>A água: origem, ciclo e importância para a vida</li>
@@ -1307,7 +1318,7 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
         </ul>
       </div>
       <div id="t1" class="tp">
-        <h4>Fundamental I: 4º ao 5º ano</h4>
+        <h4 aria-level="3">Fundamental I: 4º ao 5º ano</h4>
         <ul class="tlist">
           <li>Conhecendo os ecossistemas marinhos brasileiros</li>
           <li>Correntes oceânicas e sua influência no clima do planeta</li>
@@ -1318,7 +1329,7 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
         </ul>
       </div>
       <div id="t2" class="tp">
-        <h4>Fundamental II: 6º e 7º ano</h4>
+        <h4 aria-level="3">Fundamental II: 6º e 7º ano</h4>
         <ul class="tlist">
           <li>Biomas marinhos: diversidade e características</li>
           <li>Cadeia alimentar e equilíbrio dos ecossistemas oceânicos</li>
@@ -1329,7 +1340,7 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
         </ul>
       </div>
       <div id="t3" class="tp">
-        <h4>Fundamental II: 8º e 9º ano</h4>
+        <h4 aria-level="3">Fundamental II: 8º e 9º ano</h4>
         <ul class="tlist">
           <li>Fundamentos e aplicações da Oceanografia</li>
           <li>Química dos oceanos e acidificação marinha</li>
@@ -1340,7 +1351,7 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
         </ul>
       </div>
       <div id="t4" class="tp">
-        <h4>Ensino Médio: 1ª à 3ª série</h4>
+        <h4 aria-level="3">Ensino Médio: 1ª à 3ª série</h4>
         <ul class="tlist">
           <li>Oceanografia avançada e ciências do mar</li>
           <li>Biotecnologia e recursos marinhos</li>
@@ -1360,7 +1371,7 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
   <div class="container">
     <div class="ben-hd">
       <span class="lbl lbl-dk fade-up">Para Toda a Comunidade Escolar</span>
-      <svg class="onda ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">Cada perfil ganha de um jeito diferente.</h2>
+      <h2 class="h2 h2-dk fade-up">Cada perfil ganha de um jeito diferente.</h2>
     </div>
     <div class="ben-tabs fade-up">
       <button class="bt active" data-b="be0"> Para a Escola</button>
@@ -1370,34 +1381,34 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
     </div>
     <div id="be0" class="bp active">
       <div class="ben-g">
-        <div class="bi fade-up"><div class="icon"></div><h4>Diferenciação Pedagógica</h4><p>Posicione sua escola como referência em inovação educacional por meio de um projeto de alto valor percebido, com resultados concretos e mensuráveis.</p></div>
-        <div class="bi fade-up"><div class="icon"></div><h4>Alinhamento à BNCC</h4><p>Todo o conteúdo está alinhado às competências da Base Nacional Comum Curricular (BNCC), sem exigir adaptações extras do coordenador pedagógico.</p></div>
-        <div class="bi fade-up"><div class="icon"></div><h4>Dados e Gestão</h4><p>Relatórios de engajamento e evolução por aluno, com dados reais para a tomada de decisão pedagógica.</p></div>
-        <div class="bi fade-up"><div class="icon"></div><h4>ESG e Sustentabilidade</h4><p>Projeto documentado que integra o compromisso ambiental da escola ao currículo de forma autêntica, mensurável e alinhada às melhores práticas de sustentabilidade.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Diferenciação Pedagógica</h4><p>Posicione sua escola como referência em inovação educacional por meio de um projeto de alto valor percebido, com resultados concretos e mensuráveis.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Alinhamento à BNCC</h4><p>Todo o conteúdo está alinhado às competências da Base Nacional Comum Curricular (BNCC), sem exigir adaptações extras do coordenador pedagógico.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Dados e Gestão</h4><p>Relatórios de engajamento e evolução por aluno, com dados reais para a tomada de decisão pedagógica.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">ESG e Sustentabilidade</h4><p>Projeto documentado que integra o compromisso ambiental da escola ao currículo de forma autêntica, mensurável e alinhada às melhores práticas de sustentabilidade.</p></div>
       </div>
     </div>
     <div id="be1" class="bp">
       <div class="ben-g">
-        <div class="bi fade-up"><div class="icon"></div><h4>Material Pronto para Usar</h4><p>Planos de aula, atividades e avaliações prontos para aplicação, reduzindo o tempo de preparação e o trabalho extra do professor.</p></div>
-        <div class="bi fade-up"><div class="icon"></div><h4>Engajamento Garantido</h4><p>A experiência em realidade virtual (VR) desperta a curiosidade dos alunos e aumenta o interesse pelo aprendizado desde o primeiro contato.</p></div>
-        <div class="bi fade-up"><div class="icon"></div><h4>Integração Interdisciplinar</h4><p>Conecte temas relacionados ao oceano com Ciências, Geografia, Biologia, Física e outras disciplinas, de forma natural e curricular.</p></div>
-        <div class="bi fade-up"><div class="icon"></div><h4>Acompanhamento Individual</h4><p>Monitore o progresso de cada aluno, identificando oportunidades de desenvolvimento, necessidades de apoio e destaques de desempenho.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Material Pronto para Usar</h4><p>Planos de aula, atividades e avaliações prontos para aplicação, reduzindo o tempo de preparação e o trabalho extra do professor.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Engajamento Garantido</h4><p>A experiência em realidade virtual (VR) desperta a curiosidade dos alunos e aumenta o interesse pelo aprendizado desde o primeiro contato.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Integração Interdisciplinar</h4><p>Conecte temas relacionados ao oceano com Ciências, Geografia, Biologia, Física e outras disciplinas, de forma natural e curricular.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Acompanhamento Individual</h4><p>Monitore o progresso de cada aluno, identificando oportunidades de desenvolvimento, necessidades de apoio e destaques de desempenho.</p></div>
       </div>
     </div>
     <div id="be2" class="bp">
       <div class="ben-g">
-        <div class="bi fade-up"><div class="icon"></div><h4>Imersão Real</h4><p>Mergulhos virtuais em ecossistemas que a maioria dos alunos jamais teria a oportunidade de conhecer, criando uma conexão emocional duradoura com o tema.</p></div>
-        <div class="bi fade-up"><div class="icon"></div><h4>Aprendizado Gamificado</h4><p>Missões, conquistas e progressão transformam cada aula em uma experiência envolvente que motiva o aluno a continuar aprendendo.</p></div>
-        <div class="bi fade-up"><div class="icon"></div><h4>Maior Retenção do Conhecimento</h4><p>A aprendizagem baseada em experiências sensoriais aumenta significativamente a retenção do conteúdo, conforme comprovado por estudos da neurociência.</p></div>
-        <div class="bi fade-up"><div class="icon"></div><h4>Consciência que se Transforma em Ação</h4><p>Quando o aluno vivencia o oceano de forma imersiva, desenvolve maior consciência ambiental, tornando-se agente de transformação dentro e fora da escola.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Imersão Real</h4><p>Mergulhos virtuais em ecossistemas que a maioria dos alunos jamais teria a oportunidade de conhecer, criando uma conexão emocional duradoura com o tema.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Aprendizado Gamificado</h4><p>Missões, conquistas e progressão transformam cada aula em uma experiência envolvente que motiva o aluno a continuar aprendendo.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Maior Retenção do Conhecimento</h4><p>A aprendizagem baseada em experiências sensoriais aumenta significativamente a retenção do conteúdo, conforme comprovado por estudos da neurociência.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Consciência que se Transforma em Ação</h4><p>Quando o aluno vivencia o oceano de forma imersiva, desenvolve maior consciência ambiental, tornando-se agente de transformação dentro e fora da escola.</p></div>
       </div>
     </div>
     <div id="be3" class="bp">
       <div class="ben-g">
-        <div class="bi fade-up"><div class="icon"></div><h4>Assunto que Chega em Casa</h4><p>O aluno chega em casa compartilhando o que aprendeu. A aula se transforma em conversa, fortalecendo o vínculo entre escola e família.</p></div>
-        <div class="bi fade-up"><div class="icon"></div><h4>Projeto Visível e Concreto</h4><p>Os pais percebem claramente o impacto da iniciativa. Não se trata de um conceito abstrato, mas de uma experiência real, tangível e memorável.</p></div>
-        <div class="bi fade-up"><div class="icon"></div><h4>Valores que Fazem Diferença</h4><p>Uma educação ambiental autêntica, alinhada aos valores das famílias que buscam uma formação mais consciente e conectada com os desafios do futuro.</p></div>
-        <div class="bi fade-up"><div class="icon"></div><h4>Orgulho da Escolha</h4><p>Quando as famílias reconhecem o valor da experiência oferecida pela escola, aumentam a satisfação, a fidelização e as recomendações espontâneas.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Assunto que Chega em Casa</h4><p>O aluno chega em casa compartilhando o que aprendeu. A aula se transforma em conversa, fortalecendo o vínculo entre escola e família.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Projeto Visível e Concreto</h4><p>Os pais percebem claramente o impacto da iniciativa. Não se trata de um conceito abstrato, mas de uma experiência real, tangível e memorável.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Valores que Fazem Diferença</h4><p>Uma educação ambiental autêntica, alinhada aos valores das famílias que buscam uma formação mais consciente e conectada com os desafios do futuro.</p></div>
+        <div class="bi fade-up"><div class="icon"></div><h4 aria-level="3">Orgulho da Escolha</h4><p>Quando as famílias reconhecem o valor da experiência oferecida pela escola, aumentam a satisfação, a fidelização e as recomendações espontâneas.</p></div>
       </div>
     </div>
   </div>
@@ -1409,27 +1420,27 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
   <div class="container esg-inner">
     <div class="esg-text">
       <span class="lbl fade-up">Compromisso Real com o Futuro</span>
-      <svg class="onda on-dk" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 fade-up">ESG não é trend.<br>É responsabilidade e diferencial.</h2>
+      <h2 class="h2 fade-up">ESG não é trend.<br>É responsabilidade e diferencial.</h2>
       <p class="sub fade-up" style="margin:.9rem 0 2rem;">A Imersão Azul posiciona sua escola na agenda global da sustentabilidade, unindo credibilidade, indicadores de impacto e consistência pedagógica.</p>
       <div class="esg-pillars">
         <div class="esg-p fade-up">
           <div class="esg-dot"></div>
           <div>
-            <h5>Ambiental (E)</h5>
+            <h5 aria-level="3">Ambiental (E)</h5>
             <p>Conteúdo fundamentado em ciência oceânica real e educação ambiental, formando cidadãos conscientes e comprometidos com a preservação do meio ambiente.</p>
           </div>
         </div>
         <div class="esg-p fade-up">
           <div class="esg-dot" style="background:var(--gold);"></div>
           <div>
-            <h5>Social (S)</h5>
+            <h5 aria-level="3">Social (S)</h5>
             <p>Experiências imersivas que democratizam e ampliam o acesso ao conhecimento sobre os oceanos, especialmente para quem nunca viu o mar.</p>
           </div>
         </div>
         <div class="esg-p fade-up">
           <div class="esg-dot" style="background:var(--sage);"></div>
           <div>
-            <h5>Governança (G)</h5>
+            <h5 aria-level="3">Governança (G)</h5>
             <p>Relatórios de impacto, indicadores de engajamento e alinhamento às diretrizes da Década das Nações Unidas da Ciência Oceânica para o Desenvolvimento Sustentável (2021 a 2030), fortalecendo a transparência e a gestão institucional.</p>
           </div>
         </div>
@@ -1439,21 +1450,21 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
       <div class="esg-cert">
         <div class="ec-ico" style="background:rgba(26,143,160,.14);color:var(--teal-lt);">E</div>
         <div>
-          <h4>Ambiental (E)</h4>
+          <h4 aria-level="3">Ambiental (E)</h4>
           <p>Conteúdo fundamentado em ciência oceânica real e educação ambiental, formando cidadãos conscientes e comprometidos com a preservação do meio ambiente.</p>
         </div>
       </div>
       <div class="esg-cert">
         <div class="ec-ico" style="background:rgba(196,154,60,.12);color:#F3EBDD;">S</div>
         <div>
-          <h4>Social (S)</h4>
+          <h4 aria-level="3">Social (S)</h4>
           <p>Experiências imersivas que democratizam e ampliam o acesso ao conhecimento sobre os oceanos, especialmente para quem nunca viu o mar.</p>
         </div>
       </div>
       <div class="esg-cert">
         <div class="ec-ico" style="background:rgba(122,171,138,.14);color:#8CDBEA;">G</div>
         <div>
-          <h4>Governança (G)</h4>
+          <h4 aria-level="3">Governança (G)</h4>
           <p>Relatórios de impacto, indicadores de engajamento e alinhamento às diretrizes da Década das Nações Unidas da Ciência Oceânica para o Desenvolvimento Sustentável (2021 a 2030), fortalecendo a transparência e a gestão institucional.</p>
         </div>
       </div>
@@ -1466,41 +1477,41 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
 <section id="credibilidade">
   <div class="container">
     <span class="cred-lbl fade-up">Estrutura Institucional</span>
-    <svg class="onda ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up" style="margin-bottom:2.5rem;">Idealização, realização e apoios</h2>
+    <h2 class="h2 h2-dk fade-up" style="margin-bottom:2.5rem;">Idealização, realização e apoios</h2>
     <div class="parceiros-grid fade-up">
       <div class="parceiro-card">
         <div class="parceiro-logo">
-          <img src="imagens/logo-instituto-gaia-soul-transp.png" alt="Instituto Gaia Soul" />
+          <img loading="lazy" decoding="async" width="400" height="400" src="imagens/logo-instituto-gaia-soul-transp.webp" alt="Instituto Gaia Soul" />
         </div>
-        <h4>Instituto Gaia Soul</h4>
+        <h4 aria-level="3">Instituto Gaia Soul</h4>
         <p>Idealizador e realizador do Projeto Imersão Azul, responsável pelo desenvolvimento da metodologia, dos conteúdos e da execução da iniciativa.</p>
       </div>
       <div class="parceiro-card">
         <div class="parceiro-logo">
-          <img src="imagens/logo-escola-azul-brasil.png" alt="Projeto Escola Azul Brasil" />
+          <img loading="lazy" decoding="async" width="800" height="163" src="imagens/logo-escola-azul-brasil.webp" alt="Projeto Escola Azul Brasil" />
         </div>
-        <h4>Projeto Escola Azul Brasil</h4>
+        <h4 aria-level="3">Projeto Escola Azul Brasil</h4>
         <p>Parceiro institucional que apoia e fortalece a promoção da cultura oceânica no ambiente escolar.</p>
       </div>
       <div class="parceiro-card">
         <div class="parceiro-logo">
-          <img src="imagens/logo-fundacao-aleixo-belov.png" alt="Fundação Aleixo Belov" />
+          <img loading="lazy" decoding="async" width="676" height="206" src="imagens/logo-fundacao-aleixo-belov.webp" alt="Fundação Aleixo Belov" />
         </div>
-        <h4>Fundação Aleixo Belov</h4>
+        <h4 aria-level="3">Fundação Aleixo Belov</h4>
         <p>Instituição apoiadora da expansão da cultura oceânica.</p>
       </div>
       <div class="parceiro-card">
         <div class="parceiro-logo">
-          <img src="imagens/logo-decada-oceano-hero.png" alt="Década do Oceano (ONU)" />
+          <img loading="lazy" decoding="async" width="610" height="436" src="imagens/logo-decada-oceano-hero.webp" alt="Década do Oceano (ONU)" />
         </div>
-        <h4>Década do Oceano (ONU)</h4>
+        <h4 aria-level="3">Década do Oceano (ONU)</h4>
         <p>Apoio da Década das Nações Unidas da Ciência Oceânica para o Desenvolvimento Sustentável (2021 a 2030).</p>
       </div>
       <div class="parceiro-card">
         <div class="parceiro-logo">
-          <img src="imagens/WhatsApp Image 2026-04-02 at 17.04.540.jpeg" alt="AOCEANO" />
+          <img loading="lazy" decoding="async" src="imagens/WhatsApp Image 2026-04-02 at 17.04.540.jpeg" alt="AOCEANO" />
         </div>
-        <h4>AOCEANO</h4>
+        <h4 aria-level="3">AOCEANO</h4>
         <p>Associação Brasileira de Oceanografia.</p>
       </div>
     </div>
@@ -1530,37 +1541,37 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
   <div class="container">
     <div class="ct-hd">
       <span class="lbl fade-up">Contato</span>
-      <svg class="onda on-dk ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 fade-up">Vamos conversar?</h2>
+      <h2 class="h2 fade-up">Vamos conversar?</h2>
       <p class="sub fade-up" style="margin:.8rem auto 0;text-align:center;">Nossa equipe está pronta para apresentar a plataforma, responder suas dúvidas e montar uma proposta para a sua escola.</p>
     </div>
     <div class="ct-grid">
       <div class="ct-cards fade-up">
         <div class="ct-card">
           <div class="cc-ico" style="background:rgba(26,143,160,.14);color:var(--teal);"><i class="fa-solid fa-envelope"></i></div>
-          <div><h4>E-mail</h4><p>contato@institutogaiasoul.ong.br</p></div>
+          <div><h4 aria-level="3">E-mail</h4><p>contato@institutogaiasoul.ong.br</p></div>
         </div>
         <div class="ct-card">
           <div class="cc-ico" style="background:rgba(34,197,94,.14);color:#2CA6A4;"><i class="fa-brands fa-whatsapp"></i></div>
-          <div><h4>WhatsApp</h4><p>(71) 99997-2427</p></div>
+          <div><h4 aria-level="3">WhatsApp</h4><p>(71) 99997-2427</p></div>
         </div>
         <div class="ct-card">
           <div class="cc-ico" style="background:rgba(196,154,60,.14);color:var(--gold);"><i class="fa-solid fa-location-dot"></i></div>
-          <div><h4>Localização</h4><p>Av. Tancredo Neves, 620<br>Caminho das Árvores<br>Salvador, BA, 41820-020</p></div>
+          <div><h4 aria-level="3">Localização</h4><p>Av. Tancredo Neves, 620<br>Caminho das Árvores<br>Salvador, BA, 41820-020</p></div>
         </div>
         <div class="ct-card">
           <div class="cc-ico" style="background:rgba(122,171,138,.18);color:var(--sage);"><i class="fa-regular fa-clock"></i></div>
-          <div><h4>Atendimento</h4><p>Seg a Sex, 8h às 18h</p></div>
+          <div><h4 aria-level="3">Atendimento</h4><p>Seg a Sex, 8h às 18h</p></div>
         </div>
       </div>
       <form id="ctForm" class="ct-form fade-up" onsubmit="handleSubmit(event)" novalidate>
         <div class="frow">
-          <div class="fg"><label for="ct-nome">Nome</label><input type="text" id="ct-nome" name="nome" placeholder="Seu nome completo" required /></div>
-          <div class="fg"><label for="ct-cargo">Cargo</label><input type="text" id="ct-cargo" name="cargo" placeholder="Diretor, Coordenador…" /></div>
+          <div class="fg"><label for="ct-nome">Nome</label><input type="text" id="ct-nome" name="nome" placeholder="Seu nome completo" required autocomplete="name" /></div>
+          <div class="fg"><label for="ct-cargo">Cargo</label><input type="text" id="ct-cargo" name="cargo" placeholder="Diretor, Coordenador…" autocomplete="organization-title" /></div>
         </div>
-        <div class="fg"><label for="ct-escola">Escola</label><input type="text" id="ct-escola" name="escola" placeholder="Nome da sua escola" /></div>
+        <div class="fg"><label for="ct-escola">Escola</label><input type="text" id="ct-escola" name="escola" placeholder="Nome da sua escola" autocomplete="organization" /></div>
         <div class="frow">
-          <div class="fg"><label for="ct-email">E-mail</label><input type="email" id="ct-email" name="email" placeholder="seu@escola.com.br" required /></div>
-          <div class="fg"><label for="ct-tel">Telefone / WhatsApp</label><input type="tel" id="ct-tel" name="telefone" placeholder="(00) 00000-0000" /></div>
+          <div class="fg"><label for="ct-email">E-mail</label><input type="email" id="ct-email" name="email" placeholder="seu@escola.com.br" required autocomplete="email" /></div>
+          <div class="fg"><label for="ct-tel">Telefone / WhatsApp</label><input type="tel" id="ct-tel" name="telefone" placeholder="(00) 00000-0000" autocomplete="tel" /></div>
         </div>
         <div class="fg"><label for="ct-msg">Mensagem</label><textarea id="ct-msg" name="mensagem" placeholder="Como podemos ajudar sua escola?" required></textarea></div>
         <button type="submit" class="btn-sub">Enviar e Agendar Apresentação</button>
@@ -1584,17 +1595,17 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
 <footer>
   <div class="ft-g container">
     <div class="ft-brand fade-up">
-      <div class="ft-brand-name"><img src="imagens/logo-projeto-imersao-azul-oficial-2026-05-27.png" alt="Projeto Imersão Azul" style="height:42px;width:auto;" /></div>
+      <div class="ft-brand-name"><img loading="lazy" decoding="async" width="400" height="400" src="imagens/logo-projeto-imersao-azul-oficial-2026-05-27.webp" alt="Projeto Imersão Azul" style="height:42px;width:auto;" /></div>
       <p>A plataforma de cultura oceânica que posiciona escolas como referências em inovação, sustentabilidade e educação imersiva no Brasil.</p>
       <div class="ft-soc">
-        <a href="#" class="sb" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        <a href="#" class="sb" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="#" class="sb" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-        <a href="#" class="sb" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://instagram.com/institutogaiasoul" class="sb" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/instituto-gaia-soul/" class="sb" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://www.youtube.com/@InstitutoGaiaSoul" class="sb" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://www.facebook.com/p/Instituto-Gaia-Soul-61552657763845/" class="sb" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
       </div>
     </div>
     <div class="ft-col fade-up">
-      <h5>Produto</h5>
+      <h5 aria-level="3">Produto</h5>
       <ul>
         <li><a href="#solucao">A Solução</a></li>
         <li><a href="#jornada">Jornada do Aluno</a></li>
@@ -1603,7 +1614,7 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
       </ul>
     </div>
     <div class="ft-col fade-up">
-      <h5>Para Escolas</h5>
+      <h5 aria-level="3">Para Escolas</h5>
       <ul>
         <li><a href="#inovacao">Inovação e ESG</a></li>
         <li><a href="#ganhos">Diferenciais</a></li>
@@ -1612,17 +1623,17 @@ section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-c
       </ul>
     </div>
     <div class="ft-col ft-contact fade-up">
-      <h5>Contato</h5>
+      <h5 aria-level="3">Contato</h5>
       <ul>
         <li><a href="mailto:contato@institutogaiasoul.ong.br">contato@institutogaiasoul.ong.br</a></li>
         <li><a href="https://wa.me/5571999972427">(71) 99997-2427</a></li>
-        <li><a href="#">Salvador, BA</a></li>
+        <li>Salvador, BA</li>
       </ul>
     </div>
   </div>
   <div class="ft-bot container">
     <p>&copy; 2026 Imersão Azul. Todos os direitos reservados.</p>
-    <a href="#">Década do Oceano (ONU), 2021 a 2030</a>
+    <a href="https://oceandecade.org" target="_blank" rel="noopener">Década do Oceano (ONU), 2021 a 2030</a>
   </div>
 </footer>
 

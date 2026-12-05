@@ -315,14 +315,14 @@ h1,h2,h3,h4,h5,.h2,.hero-h1,.cta-h,.mq,.ctr-val,.proof-item .pv,.score-big,.quiz
 /* hero: fundo chapado + foto real (Baía do Iguape) em janela circular com o arco da logo, sobreposição chapada */
 .hero-bg{background:var(--profundo)!important;overflow:hidden}
 .hero-bg::before,.hero-bg::after{content:'';position:absolute;left:50%;top:50%;width:max(1100px,92vh);height:max(1100px,92vh);transform:translate(-50%,-50%);border-radius:50%}
-.hero-bg::before{background:url('imagens/hero-baia-iguape-aerea.jpg') center/cover no-repeat;border:6px solid var(--claro)}
+.hero-bg::before{background:url('imagens/hero-baia-iguape-aerea.webp') center/cover no-repeat;border:6px solid var(--claro)}
 .hero-bg::after{background:rgba(10,35,66,.68)}
 #hero::after{content:none!important}
 @media(max-width:700px){.hero-bg::before,.hero-bg::after{width:250vw;height:250vw}}
 /* CTA: foto real do Instituto em janela curva, sobreposição chapada */
 .cta-bg{background:var(--profundo)!important}
 .cta-bg::before,.cta-bg::after{content:'';position:absolute;inset:1.5rem;border-radius:140px 28px 140px 28px}
-.cta-bg::before{background:url('imagens/cta-praia-veleiros.jpg') center/cover no-repeat}
+.cta-bg::before{background:url('imagens/cta-praia-veleiros.webp') center/cover no-repeat}
 .cta-bg::after{background:rgba(10,35,66,.80)}
 @media(max-width:700px){.cta-bg::before,.cta-bg::after{inset:.75rem;border-radius:64px 20px 64px 20px}}
 button i.fa-lock,button i.fa-unlock,button i.fa-unlock-keyhole,.fg i.fa-lock,.fg i.fa-unlock{display:none!important}
@@ -399,6 +399,16 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
 .onda.onda-div{margin:0 auto 1.4rem}
 .onda.ctr{margin-left:auto;margin-right:auto}
 </style>
+<style id="toque-2026">
+@media(max-width:768px){
+button,.btn,.menu-mob,select,[role=button],a.btn-ebook,a[class*="btn"]{min-height:44px}
+.hamburger{min-width:44px;min-height:44px;padding:10px;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box}
+.sb{width:44px!important;height:44px!important;display:inline-flex!important;align-items:center;justify-content:center}
+footer a:not(.btn):not(.sb),.topbar a,.topo nav a{display:inline-flex;align-items:center;min-height:44px}
+input[type=checkbox],input[type=radio]{width:22px;height:22px;flex:none}
+label:has(input[type=checkbox]),label:has(input[type=radio]){min-height:44px;display:flex;align-items:center;gap:.6rem}
+}
+</style>
 <style id="piso-2026">
 /* Piso de leitura: apoio 14px; botões, pílulas e chips 16px (15px no celular) */
 p#accessMessage{font-size:14px!important}
@@ -416,7 +426,7 @@ button#accessSubmit{font-size:15px!important}
 <body>
 
 <header class="topbar">
-  <a href="professores.html" style="line-height:0"><img src="imagens/logo-projeto-imersao-azul-oficial-2026-05-27.png" alt="Projeto Imersão Azul"/></a>
+  <a href="professores.html" style="line-height:0"><img width="400" height="400" src="imagens/logo-projeto-imersao-azul-oficial-2026-05-27.webp" alt="Projeto Imersão Azul"/></a>
 </header>
 
 <!-- Hero personalizado -->
@@ -797,7 +807,7 @@ button#accessSubmit{font-size:15px!important}
 
 <!-- CTA avaliação -->
 <div class="cta-share">
-  <svg class="onda on-dk ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>Avalie o volume da sua série </h2>
+  <h2>Avalie o volume da sua série </h2>
   <p>Nesta página, você terá acesso à coleção completa da Coleção Imersão Azul. Após a leitura do volume correspondente à série ou ao ano em que leciona, preencha o questionário de avaliação pedagógica e compartilhe sua percepção sobre o conteúdo. Sua participação é fundamental para o aprimoramento da coleção e para o processo de validação pedagógica do projeto.</p>
   <div class="share-btns">
     <a href="https://docs.google.com/forms/d/e/1FAIpQLSfc1Glc_djX6eiIwIjn5tdJf62eccWNRQ9BC-y1c60pS9Mjsg/viewform?usp=header"

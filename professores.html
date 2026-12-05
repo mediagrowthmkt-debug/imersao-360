@@ -7,10 +7,11 @@
   <meta name="description" content="Professor, conheça o Projeto Imersão Azul, acesse a coleção integral e contribua com a validação pedagógica da educação oceânica no Brasil." />
   <link rel="icon" type="image/png" sizes="512x512" href="imagens/favicon-imersao-azul.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="imagens/apple-touch-icon.png" />
+  <link rel="preload" as="image" href="imagens/hero-baia-iguape-aerea.webp" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" /><noscript><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" /></noscript>
 
   <style>
     /* === RESET & TOKENS (mesmo design system do index) === */
@@ -577,14 +578,14 @@ h1,h2,h3,h4,h5,.h2,.hero-h1,.cta-h,.mq,.ctr-val,.proof-item .pv,.score-big,.quiz
 /* hero: fundo chapado + foto real (Baía do Iguape) em janela circular com o arco da logo, sobreposição chapada */
 .hero-bg{background:var(--profundo)!important;overflow:hidden}
 .hero-bg::before,.hero-bg::after{content:'';position:absolute;left:50%;top:50%;width:max(1100px,92vh);height:max(1100px,92vh);transform:translate(-50%,-50%);border-radius:50%}
-.hero-bg::before{background:url('imagens/hero-baia-iguape-aerea.jpg') center/cover no-repeat;border:6px solid var(--claro)}
+.hero-bg::before{background:url('imagens/hero-baia-iguape-aerea.webp') center/cover no-repeat;border:6px solid var(--claro)}
 .hero-bg::after{background:rgba(10,35,66,.68)}
 #hero::after{content:none!important}
 @media(max-width:700px){.hero-bg::before,.hero-bg::after{width:250vw;height:250vw}}
 /* CTA: foto real do Instituto em janela curva, sobreposição chapada */
 .cta-bg{background:var(--profundo)!important}
 .cta-bg::before,.cta-bg::after{content:'';position:absolute;inset:1.5rem;border-radius:140px 28px 140px 28px}
-.cta-bg::before{background:url('imagens/cta-praia-veleiros.jpg') center/cover no-repeat}
+.cta-bg::before{background:url('imagens/cta-praia-veleiros.webp') center/cover no-repeat}
 .cta-bg::after{background:rgba(10,35,66,.80)}
 @media(max-width:700px){.cta-bg::before,.cta-bg::after{inset:.75rem;border-radius:64px 20px 64px 20px}}
 button i.fa-lock,button i.fa-unlock,button i.fa-unlock-keyhole,.fg i.fa-lock,.fg i.fa-unlock{display:none!important}
@@ -676,6 +677,16 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
 .onda.ctr{margin-left:auto;margin-right:auto}
 .onda+.h2::after,.onda+.tt::after{display:none!important}
 </style>
+<style id="toque-2026">
+@media(max-width:768px){
+button,.btn,.menu-mob,select,[role=button],a.btn-ebook,a[class*="btn"]{min-height:44px}
+.hamburger{min-width:44px;min-height:44px;padding:10px;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box}
+.sb{width:44px!important;height:44px!important;display:inline-flex!important;align-items:center;justify-content:center}
+footer a:not(.btn):not(.sb),.topbar a,.topo nav a{display:inline-flex;align-items:center;min-height:44px}
+input[type=checkbox],input[type=radio]{width:22px;height:22px;flex:none}
+label:has(input[type=checkbox]),label:has(input[type=radio]){min-height:44px;display:flex;align-items:center;gap:.6rem}
+}
+</style>
 <style id="piso-2026">
 /* Piso de leitura: apoio 14px; botões, pílulas e chips 16px (15px no celular) */
 section#hero>div:nth-child(2)>div:nth-child(5)>div:nth-child(1)>span:nth-child(2){font-size:14px!important}
@@ -688,12 +699,12 @@ section#sobre>div:nth-child(1)>div:nth-child(2)>div:nth-child(2)>p:nth-child(3){
 section#sobre>div:nth-child(1)>div:nth-child(2)>div:nth-child(3)>p:nth-child(3){font-size:14px!important}
 section#sobre>div:nth-child(1)>div:nth-child(2)>div:nth-child(4)>p:nth-child(3){font-size:14px!important}
 section#como-funciona>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
-section#beneficios>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
-section#beneficios>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(2)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
-section#beneficios>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(3)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
-section#beneficios>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(4)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#beneficios>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#beneficios>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(2)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#beneficios>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(3)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#beneficios>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(4)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
 section#certificado>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
-section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size:16px!important}
+section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(4){font-size:16px!important}
 section#ebooks>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
 section#ebooks>div:nth-child(1)>div:nth-child(4)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
 section#ebooks>div:nth-child(1)>div:nth-child(4)>div:nth-child(2)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
@@ -717,14 +728,14 @@ section#faq>div:nth-child(1)>div:nth-child(2)>div:nth-child(7)>div:nth-child(2)>
 section#faq>div:nth-child(1)>div:nth-child(2)>div:nth-child(8)>div:nth-child(2)>p:nth-child(1){font-size:14px!important}
 section#galeria>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
 section#credibilidade>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
-section#credibilidade>div:nth-child(1)>div:nth-child(4)>div:nth-child(1)>p:nth-child(3){font-size:14px!important}
-section#credibilidade>div:nth-child(1)>div:nth-child(4)>div:nth-child(2)>p:nth-child(3){font-size:14px!important}
-section#credibilidade>div:nth-child(1)>div:nth-child(4)>div:nth-child(3)>p:nth-child(3){font-size:14px!important}
+section#credibilidade>div:nth-child(1)>div:nth-child(3)>div:nth-child(1)>p:nth-child(3){font-size:14px!important}
+section#credibilidade>div:nth-child(1)>div:nth-child(3)>div:nth-child(2)>p:nth-child(3){font-size:14px!important}
+section#credibilidade>div:nth-child(1)>div:nth-child(3)>div:nth-child(3)>p:nth-child(3){font-size:14px!important}
 section#strip-prof>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>p:nth-child(2){font-size:14px!important}
 section#strip-prof>div:nth-child(1)>div:nth-child(2)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
 section#strip-prof>div:nth-child(1)>div:nth-child(2)>div:nth-child(3)>p:nth-child(2){font-size:14px!important}
 @media(max-width:768px){
-section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size:15px!important}
+section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(4){font-size:15px!important}
 }
 </style>
 </head>
@@ -734,7 +745,7 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
 <nav id="navbar">
   <div class="container nav-inner">
     <a href="#hero" class="nav-logo">
-      <img src="imagens/logo-projeto-imersao-azul-oficial-2026-05-27.png" alt="Projeto Imersão Azul" />
+      <img width="400" height="400" src="imagens/logo-projeto-imersao-azul-oficial-2026-05-27.webp" alt="Projeto Imersão Azul" />
     </a>
     <div class="nav-logo-spacer"></div>
     <ul class="nav-links">
@@ -827,7 +838,7 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
   <div class="container">
     <div class="sobre-intro">
       <span class="lbl lbl-dk fade-up">Conheça o Projeto</span>
-      <svg class="onda ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">O que é o Imersão Azul?</h2>
+      <h2 class="h2 h2-dk fade-up">O que é o Imersão Azul?</h2>
       <p class="sub sub-dk fade-up" style="margin:.9rem auto 0;">O Projeto Imersão Azul é uma iniciativa educacional do Instituto Gaia Soul que integra ciência oceânica, tecnologia e conteúdos pedagógicos alinhados à Base Nacional Comum Curricular (BNCC). Nesta fase, o objetivo é validar a coleção junto aos professores.</p>
     </div>
     <div class="sobre-grid">
@@ -861,7 +872,7 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
   <div class="container">
     <div class="cf-hd">
       <span class="lbl fade-up">Passo a Passo</span>
-      <svg class="onda on-dk ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 fade-up">Como funciona a sua participação?</h2>
+      <h2 class="h2 fade-up">Como funciona a sua participação?</h2>
       <p class="sub fade-up" style="margin:.9rem auto 0;text-align:center;">Em poucos minutos, você já pode começar a explorar a coleção e contribuir com sua avaliação.</p>
     </div>
     <div class="steps-track">
@@ -903,34 +914,34 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
         <span class="tag tag-gold">Reconhecimento</span>
         <span class="tag tag-sage">Impacto Real</span>
       </div>
-      <svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">Por que participar faz diferença para a validação da coleção.</h2>
+      <h2 class="h2 h2-dk fade-up">Por que participar faz diferença para a validação da coleção.</h2>
       <p class="sub sub-dk fade-up" style="margin:.9rem 0 0;">Sua experiência em sala de aula é insubstituível. O Brasil é um país imenso e diverso: o que funciona em uma rede pode precisar de ajuste em outra. Precisamos de você para tornar este material relevante em cada realidade.</p>
       <div class="ben-list">
         <div class="ben-item fade-up">
           <div class="ben-ico" style="background:rgba(26,143,160,.12);color:var(--teal);"><i class="fa-solid fa-medal"></i></div>
           <div>
-            <h4>Seu nome nos agradecimentos formais</h4>
+            <h4 aria-level="3">Seu nome nos agradecimentos formais</h4>
             <p>Os participantes serão reconhecidos nos agradecimentos formais do estudo de validação pedagógica do Projeto Imersão Azul, sem que isso implique autoria ou produção do conteúdo dos livros.</p>
           </div>
         </div>
         <div class="ben-item fade-up">
           <div class="ben-ico" style="background:rgba(196,154,60,.12);color:var(--gold);"><i class="fa-solid fa-map-location-dot"></i></div>
           <div>
-            <h4>Adaptação à sua realidade regional</h4>
+            <h4 aria-level="3">Adaptação à sua realidade regional</h4>
             <p>Seu feedback ajuda a tornar o conteúdo mais relevante para diferentes contextos e realidades do Brasil. Cada região possui características, vivências e desafios próprios que merecem ser representados no material.</p>
           </div>
         </div>
         <div class="ben-item fade-up">
           <div class="ben-ico" style="background:rgba(122,171,138,.14);color:var(--sage);"><i class="fa-solid fa-graduation-cap"></i></div>
           <div>
-            <h4>Certificado de participação</h4>
+            <h4 aria-level="3">Certificado de participação</h4>
             <p>Os participantes receberão um certificado oficial emitido pelo Instituto Gaia Soul, com registro da carga horária e reconhecimento pela contribuição à leitura e avaliação da coleção educacional.</p>
           </div>
         </div>
         <div class="ben-item fade-up">
           <div class="ben-ico" style="background:rgba(26,143,160,.12);color:var(--teal);"><i class="fa-solid fa-hand-holding-heart"></i></div>
           <div>
-            <h4>Impacto na sua comunidade</h4>
+            <h4 aria-level="3">Impacto na sua comunidade</h4>
             <p>Sua contribuição ajuda a fortalecer a educação oceânica e a ampliar seu alcance, beneficiando estudantes, escolas e comunidades em diferentes regiões do país.</p>
           </div>
         </div>
@@ -939,10 +950,10 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
     <div class="ben-visual fade-up">
       <div class="card-stack">
         <div class="cs-card cs-card-1">
-          <img src="imagens/lousa-digital-colegio-moraes.jpg" alt="Professor em ambiente educacional" />
+          <img width="1200" height="800" src="imagens/lousa-digital-colegio-moraes.webp" alt="Professor em ambiente educacional" />
         </div>
         <div class="cs-card cs-card-2">
-          <img src="imagens 2/costa.jpg" alt="Costa brasileira" />
+          <img loading="lazy" decoding="async" width="1200" height="800" src="imagens 2/costa.webp" alt="Costa brasileira" />
         </div>
         <div class="cs-badge">
           <div class="cb-icon"></div>
@@ -962,7 +973,7 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
   <div class="container cert-grid">
     <div class="cert-copy">
       <span class="lbl lbl-dk fade-up">Certificado</span>
-      <svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">Reconhecimento pela sua participação.</h2>
+      <h2 class="h2 h2-dk fade-up">Reconhecimento pela sua participação.</h2>
       <p class="fade-up">Ao concluir a leitura e a avaliação pedagógica da coleção, o professor participante receberá um certificado oficial emitido pelo Instituto Gaia Soul, com registro da carga horária e reconhecimento por sua contribuição ao estudo de validação pedagógica do Projeto Imersão Azul. O certificado poderá ser utilizado como comprovante de participação em atividades formativas, de acordo com os critérios e normas da instituição ou rede de ensino à qual o professor esteja vinculado.</p>
       <div class="cert-text fade-up">
         Certifica: 20 horas de atividade pedagógica desenvolvida em colaboração com o Projeto Imersão Azul.
@@ -1243,12 +1254,12 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
   <div class="container">
     <div class="faq-hd">
       <span class="lbl fade-up">Dúvidas Frequentes</span>
-      <svg class="onda on-dk ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 fade-up">Tudo o que você precisa saber.</h2>
+      <h2 class="h2 fade-up">Tudo o que você precisa saber.</h2>
     </div>
     <div class="faq-list">
       <div class="faq-item fade-up">
         <div class="faq-q">
-          <h4>Preciso pagar alguma coisa?</h4>
+          <h4 aria-level="3">Preciso pagar alguma coisa?</h4>
           <i class="fa-solid fa-chevron-down faq-arrow"></i>
         </div>
         <div class="faq-a">
@@ -1257,7 +1268,7 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
       </div>
       <div class="faq-item fade-up">
         <div class="faq-q">
-          <h4>Como acesso a coleção?</h4>
+          <h4 aria-level="3">Como acesso a coleção?</h4>
           <i class="fa-solid fa-chevron-down faq-arrow"></i>
         </div>
         <div class="faq-a">
@@ -1266,7 +1277,7 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
       </div>
       <div class="faq-item fade-up">
         <div class="faq-q">
-          <h4>Preciso instalar algum aplicativo?</h4>
+          <h4 aria-level="3">Preciso instalar algum aplicativo?</h4>
           <i class="fa-solid fa-chevron-down faq-arrow"></i>
         </div>
         <div class="faq-a">
@@ -1275,7 +1286,7 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
       </div>
       <div class="faq-item fade-up">
         <div class="faq-q">
-          <h4>Sou obrigado a dar feedback depois?</h4>
+          <h4 aria-level="3">Sou obrigado a dar feedback depois?</h4>
           <i class="fa-solid fa-chevron-down faq-arrow"></i>
         </div>
         <div class="faq-a">
@@ -1284,7 +1295,7 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
       </div>
       <div class="faq-item fade-up">
         <div class="faq-q">
-          <h4>O que é o Imersão Azul exatamente?</h4>
+          <h4 aria-level="3">O que é o Imersão Azul exatamente?</h4>
           <i class="fa-solid fa-chevron-down faq-arrow"></i>
         </div>
         <div class="faq-a">
@@ -1293,7 +1304,7 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
       </div>
       <div class="faq-item fade-up">
         <div class="faq-q">
-          <h4>Preciso avaliar todos os volumes?</h4>
+          <h4 aria-level="3">Preciso avaliar todos os volumes?</h4>
           <i class="fa-solid fa-chevron-down faq-arrow"></i>
         </div>
         <div class="faq-a">
@@ -1302,7 +1313,7 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
       </div>
       <div class="faq-item fade-up">
         <div class="faq-q">
-          <h4>Meu nome realmente vai aparecer no projeto?</h4>
+          <h4 aria-level="3">Meu nome realmente vai aparecer no projeto?</h4>
           <i class="fa-solid fa-chevron-down faq-arrow"></i>
         </div>
         <div class="faq-a">
@@ -1311,7 +1322,7 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
       </div>
       <div class="faq-item fade-up">
         <div class="faq-q">
-          <h4>A participação é exclusiva para professores nesta fase?</h4>
+          <h4 aria-level="3">A participação é exclusiva para professores nesta fase?</h4>
           <i class="fa-solid fa-chevron-down faq-arrow"></i>
         </div>
         <div class="faq-a">
@@ -1327,11 +1338,11 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
 <section id="galeria">
   <div class="gal-hd container">
     <span class="lbl fade-up">O conteúdo da coleção</span>
-    <svg class="onda on-dk ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 fade-up" style="margin-bottom:.75rem;">Do litoral ao abismo:<br>conhecimento, ciência e cultura oceânica em cada volume.</h2>
+    <h2 class="h2 fade-up" style="margin-bottom:.75rem;">Do litoral ao abismo:<br>conhecimento, ciência e cultura oceânica em cada volume.</h2>
   </div>
   <div class="img-grid">
     <div class="ig ig-tall">
-      <img src="imagens 2/costa.jpg" alt="Costa brasileira" loading="lazy"/>
+      <img width="1200" height="800" src="imagens 2/costa.webp" alt="Costa brasileira" loading="lazy"/>
       <div class="ig-overlay"><span>Costa Brasileira</span></div>
     </div>
     <div class="ig">
@@ -1363,7 +1374,7 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
   <div class="cta-bg"></div>
   <div class="container cta-c">
     <span class="cta-ey fade-up">Pronto para fazer a diferença?</span>
-    <svg class="onda onda-div on-dk ctr" viewBox="0 0 60 24" width="96" height="38" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="cta-h fade-up">Acesse a coleção integral e contribua com a <span class="cy">validação pedagógica</span> do projeto.</h2>
+    <h2 class="cta-h fade-up">Acesse a coleção integral e contribua com a <span class="cy">validação pedagógica</span> do projeto.</h2>
     <p class="cta-desc fade-up">Informe seu nome e WhatsApp. Você receberá uma mensagem com as orientações para acessar a coleção e participar do processo de avaliação.</p>
     <div class="cta-btns fade-up">
       <button class="btn btn-primary btn-lg" id="btn-download-cta">Acessar a Coleção Integral</button>
@@ -1377,27 +1388,27 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
 <section id="credibilidade">
   <div class="container">
     <span class="cred-lbl fade-up">Parceiros Oficiais</span>
-    <svg class="onda ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up" style="margin-bottom:2.5rem;">Parceiros Institucionais</h2>
+    <h2 class="h2 h2-dk fade-up" style="margin-bottom:2.5rem;">Parceiros Institucionais</h2>
     <div class="parceiros-grid fade-up">
       <div class="parceiro-card">
         <div class="parceiro-logo">
-          <img src="imagens/WhatsApp Image 2026-04-02 at 17.04.53.jpeg" alt="Década do Oceano (ONU)" />
+          <img loading="lazy" decoding="async" src="imagens/WhatsApp Image 2026-04-02 at 17.04.53.jpeg" alt="Década do Oceano (ONU)" />
         </div>
-        <h4>Década do Oceano (ONU)</h4>
+        <h4 aria-level="3">Década do Oceano (ONU)</h4>
         <p>Apoio da Década das Nações Unidas da Ciência Oceânica para o Desenvolvimento Sustentável (2021 a 2030).</p>
       </div>
       <div class="parceiro-card">
         <div class="parceiro-logo">
-          <img src="imagens/WhatsApp Image 2026-04-02 at 17.04.540.jpeg" alt="AOCEANO" />
+          <img loading="lazy" decoding="async" src="imagens/WhatsApp Image 2026-04-02 at 17.04.540.jpeg" alt="AOCEANO" />
         </div>
-        <h4>AOCEANO</h4>
+        <h4 aria-level="3">AOCEANO</h4>
         <p>Associação Brasileira de Oceanografia.</p>
       </div>
       <div class="parceiro-card">
         <div class="parceiro-logo">
-          <img src="imagens/logo-instituto-gaia-soul-transp.png" alt="Instituto Gaia Soul" />
+          <img loading="lazy" decoding="async" width="400" height="400" src="imagens/logo-instituto-gaia-soul-transp.webp" alt="Instituto Gaia Soul" />
         </div>
-        <h4>Instituto Gaia Soul</h4>
+        <h4 aria-level="3">Instituto Gaia Soul</h4>
         <p>Educação oceânica, sustentabilidade e conexão entre a ciência e a sala de aula.</p>
       </div>
     </div>
@@ -1419,17 +1430,17 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
 <footer>
   <div class="ft-g container">
     <div class="ft-brand fade-up">
-      <div class="ft-brand-name"><img src="imagens/logo-projeto-imersao-azul-oficial-2026-05-27.png" alt="Projeto Imersão Azul" style="height:42px;width:auto;" /></div>
+      <div class="ft-brand-name"><img loading="lazy" decoding="async" width="400" height="400" src="imagens/logo-projeto-imersao-azul-oficial-2026-05-27.webp" alt="Projeto Imersão Azul" style="height:42px;width:auto;" /></div>
       <p>Projeto de educação oceânica que transforma e aproxima a ciência do cotidiano escolar por meio de conteúdo autoral, base científica e da participação ativa de professores de todo o Brasil.</p>
       <div class="ft-soc">
-        <a href="#" class="sb" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        <a href="#" class="sb" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="#" class="sb" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-        <a href="#" class="sb" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://instagram.com/institutogaiasoul" class="sb" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/instituto-gaia-soul/" class="sb" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://www.youtube.com/@InstitutoGaiaSoul" class="sb" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://www.facebook.com/p/Instituto-Gaia-Soul-61552657763845/" class="sb" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
       </div>
     </div>
     <div class="ft-col fade-up">
-      <h5>Projeto</h5>
+      <h5 aria-level="3">Projeto</h5>
       <ul>
         <li><a href="#sobre">O que é</a></li>
         <li><a href="#como-funciona">Como funciona</a></li>
@@ -1438,7 +1449,7 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
       </ul>
     </div>
     <div class="ft-col fade-up">
-      <h5>Para Professores</h5>
+      <h5 aria-level="3">Para Professores</h5>
       <ul>
         <li><a href="#beneficios">Benefícios</a></li>
         <li><a href="#faq">Dúvidas</a></li>
@@ -1446,17 +1457,17 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
       </ul>
     </div>
     <div class="ft-col ft-contact fade-up">
-      <h5>Contato</h5>
+      <h5 aria-level="3">Contato</h5>
       <ul>
         <li><a href="mailto:contato@institutogaiasoul.ong.br">contato@institutogaiasoul.ong.br</a></li>
         <li><a href="https://wa.me/5571999972427">(71) 99997-2427</a></li>
-        <li><a href="#">Salvador, BA</a></li>
+        <li>Salvador, BA</li>
       </ul>
     </div>
   </div>
   <div class="ft-bot container">
     <p>&copy; 2026 Imersão Azul. Todos os direitos reservados.</p>
-    <a href="#">Década do Oceano (ONU), 2021 a 2030</a>
+    <a href="https://oceandecade.org" target="_blank" rel="noopener">Década do Oceano (ONU), 2021 a 2030</a>
   </div>
 </footer>
 
@@ -1485,25 +1496,25 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
         </div>
 
         <div class="terms-box" id="termsBox" tabindex="0" aria-label="Termo de cooperação, confidencialidade e uso restrito">
-          <h4>TERMO DE COOPERAÇÃO, CONFIDENCIALIDADE E USO RESTRITO DE MATERIAL DIDÁTICO EM FASE DE VALIDAÇÃO</h4>
+          <h4 aria-level="3">TERMO DE COOPERAÇÃO, CONFIDENCIALIDADE E USO RESTRITO DE MATERIAL DIDÁTICO EM FASE DE VALIDAÇÃO</h4>
           <p><strong>Coleção Imersão Azul: Instituto Gaia Soul</strong></p>
           <p>Este Termo de Confidencialidade e Uso Restrito de Material Didático em Fase de Validação, doravante denominado "Termo", é celebrado entre as partes identificadas abaixo, tendo por objeto o acesso controlado e temporário à Coleção Imersão Azul para fins exclusivos de validação pedagógica, nos termos e condições aqui estabelecidos.</p>
 
-          <h4>Das Partes</h4>
+          <h4 aria-level="3">Das Partes</h4>
           <p><strong>Parte Divulgadora:</strong> Instituto Gaia Soul, pessoa jurídica sem fins lucrativos, representado por seu fundador e CEO, Marcelo Dantas Telles, oceanógrafo, Mestre em Oceanografia Biológica, doravante denominado "INSTITUTO".</p>
           <p><strong>Parte Intermediária:</strong> Projeto Escola Azul Brasil, representada pela Profa. Thaís Pileggi, doravante denominado "ESCOLA AZUL", responsável pela articulação junto aos professores e educadores participantes do processo de validação.</p>
           <p><strong>Parte Receptora:</strong> Professor(a) participante do processo de validação, identificado(a) ao final deste Termo, doravante denominado(a) "PROFESSOR(A) VALIDADOR(A)".</p>
 
-          <h4>Cláusula Primeira: Do Objeto</h4>
+          <h4 aria-level="3">Cláusula Primeira: Do Objeto</h4>
           <p>O presente Termo regula o acesso, uso e tratamento dos livros didáticos digitais, em PDF, integrantes da Coleção Imersão Azul, obra de educação para a Cultura Oceânica desenvolvida pelo INSTITUTO para todos os anos do Ensino Fundamental e Ensino Médio, em conformidade com a Lei nº 14.461/2023, cedidos ao(à) PROFESSOR(A) VALIDADOR(A) exclusivamente para fins de avaliação pedagógica durante o Período de Validação definido neste instrumento.</p>
 
-          <h4>Cláusula Segunda: Das Definições</h4>
+          <h4 aria-level="3">Cláusula Segunda: Das Definições</h4>
           <p>Para os fins deste Termo, adotam-se as seguintes definições:</p>
           <p><strong>Material Confidencial:</strong> os arquivos em formato PDF dos livros didáticos da Coleção Imersão Azul, seus textos, imagens, atividades pedagógicas, metodologias, diagramação e qualquer conteúdo neles contido, em versão pré-comercial, ainda não publicada para o mercado editorial.</p>
           <p><strong>Período de Validação:</strong> prazo determinado de até 60 dias a contar do recebimento do Material Confidencial pelo(a) PROFESSOR(A) VALIDADOR(A), salvo prorrogação expressa por escrito pelo INSTITUTO.</p>
           <p><strong>Uso Autorizado:</strong> leitura, análise pedagógica, aplicação em sala de aula para fins avaliativos e preenchimento do formulário de retorno estruturado fornecido pelo INSTITUTO.</p>
 
-          <h4>Cláusula Terceira: Das Obrigações do(a) Professor(a) Validador(a)</h4>
+          <h4 aria-level="3">Cláusula Terceira: Das Obrigações do(a) Professor(a) Validador(a)</h4>
           <ul>
             <li>Utilizar o Material Confidencial única e exclusivamente para os fins de validação pedagógica descritos neste Termo.</li>
             <li>Manter sigilo absoluto sobre o conteúdo do material, não divulgando, compartilhando, reproduzindo, distribuindo ou publicando, total ou parcialmente, em qualquer meio físico ou digital, incluindo redes sociais, aplicativos de mensagens, plataformas de ensino a distância ou qualquer outro canal.</li>
@@ -1512,17 +1523,17 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
             <li>Informar a ESCOLA AZUL e o INSTITUTO, em até 48 horas, qualquer incidente de segurança que resulte ou possa resultar em acesso não autorizado ao Material Confidencial.</li>
           </ul>
 
-          <h4>Cláusula Quarta: Do Uso em Sala de Aula</h4>
+          <h4 aria-level="3">Cláusula Quarta: Do Uso em Sala de Aula</h4>
           <ul>
             <li>A exibição dos materiais deve ocorrer de forma oral ou projetada, sem geração de cópias físicas ou digitais para os alunos.</li>
             <li>Eventuais atividades aplicadas com alunos devem ser registradas como parte do processo de validação e reportadas no formulário de avaliação.</li>
             <li>Os alunos não podem, em nenhuma hipótese, receber ou reter cópias, mesmo parciais, do material.</li>
           </ul>
 
-          <h4>Cláusula Quinta: Da Propriedade Intelectual</h4>
+          <h4 aria-level="3">Cláusula Quinta: Da Propriedade Intelectual</h4>
           <p>A cessão dos arquivos para fins de validação não implica, em qualquer hipótese, transferência de direitos autorais, de propriedade intelectual ou de qualquer outro direito sobre o Material Confidencial. Todos os direitos patrimoniais e morais sobre a Coleção Imersão Azul pertencem exclusivamente ao INSTITUTO GAIA SOUL e aos seus coautores.</p>
 
-          <h4>Cláusula Sexta: Das Penalidades</h4>
+          <h4 aria-level="3">Cláusula Sexta: Das Penalidades</h4>
           <ul>
             <li>Imediata exclusão do processo de validação, com comunicação formal à instituição de ensino à qual está vinculado(a).</li>
             <li>Responsabilidade civil pelos danos materiais e morais causados ao INSTITUTO, nos termos dos artigos 186 e 927 do Código Civil Brasileiro.</li>
@@ -1530,10 +1541,10 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
             <li>Comunicação ao Ministério Público, caso a conduta configure ilícito penal.</li>
           </ul>
 
-          <h4>Cláusula Sétima: Da Vigência</h4>
+          <h4 aria-level="3">Cláusula Sétima: Da Vigência</h4>
           <p>Este Termo entra em vigor na data de sua assinatura e permanece vigente pelo Período de Validação estabelecido na Cláusula Segunda, II. As obrigações de confidencialidade subsistem por prazo indeterminado após o término da vigência, enquanto o material não for formalmente publicado pelo INSTITUTO para o mercado geral.</p>
 
-          <h4>Cláusula Oitava: Das Disposições Gerais</h4>
+          <h4 aria-level="3">Cláusula Oitava: Das Disposições Gerais</h4>
           <ul>
             <li>Este Termo poderá ser assinado de forma eletrônica, com validade jurídica nos termos da Lei nº 14.063/2020 e do Decreto nº 10.543/2020.</li>
             <li>O INSTITUTO atuará como responsável pelo gerenciamento e guarda dos Termos assinados.</li>
@@ -1578,7 +1589,7 @@ section#certificado>div:nth-child(1)>div:nth-child(1)>div:nth-child(5){font-size
     <!-- Sucesso -->
     <div class="modal-success" id="modalSuccess">
       <div class="check-big"></div>
-      <h4>Recebemos seu contato!</h4>
+      <h4 aria-level="3">Recebemos seu contato!</h4>
       <p>Seu cadastro foi recebido e o acesso individual à coleção será enviado pelo <strong>WhatsApp</strong>.</p>
       <div class="access-link-box show">
         <strong>Como o acesso será liberado:</strong>

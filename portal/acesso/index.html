@@ -185,6 +185,20 @@ input:focus,select:focus,textarea:focus{border-color:#126782!important;outline:0
 .onda.onda-div{margin:0 auto 1.4rem}
 .onda.ctr{margin-left:auto;margin-right:auto}
 </style>
+<style id="arcos-portal-2026">
+.cab h2::after{content:"";display:block;width:46px;height:10px;border-top:3px solid #2CA6A4;border-radius:50%/100% 100% 0 0;margin:.7rem 0 0}
+.onda+h2::after{display:none!important}
+</style>
+<style id="toque-2026">
+@media(max-width:768px){
+button,.btn,.menu-mob,select,[role=button],a.btn-ebook,a[class*="btn"]{min-height:44px}
+.hamburger{min-width:44px;min-height:44px;padding:10px;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box}
+.sb{width:44px!important;height:44px!important;display:inline-flex!important;align-items:center;justify-content:center}
+footer a:not(.btn):not(.sb),.topbar a,.topo nav a{display:inline-flex;align-items:center;min-height:44px}
+input[type=checkbox],input[type=radio]{width:22px;height:22px;flex:none}
+label:has(input[type=checkbox]),label:has(input[type=radio]){min-height:44px;display:flex;align-items:center;gap:.6rem}
+}
+</style>
 <style id="piso-2026">
 /* Piso de leitura: apoio 14px; botões, pílulas e chips 16px (15px no celular) */
 span#pTxt{font-size:14px!important}
@@ -354,7 +368,7 @@ footer:nth-child(6)>span:nth-child(6)>span:nth-child(3){font-size:14px!important
     <section class="sec" id="s-videos">
       <p class="prof">Mergulhos</p>
       <div id="videosLista">
-        <div class="cab"><div><svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>Vídeos 360°</h2><p>Cada vídeo funciona como um fichário: o mergulho em 360°, uma introdução, informações complementares, a lição e a ficha de atividade relacionadas.</p></div></div>
+        <div class="cab"><div><h2>Vídeos 360°</h2><p>Cada vídeo funciona como um fichário: o mergulho em 360°, uma introdução, informações complementares, a lição e a ficha de atividade relacionadas.</p></div></div>
         <div class="videos" id="gradeVideos"></div>
         <div class="bloco"><h3>Como assistir com a turma</h3><ul><li><b>TV ou projetor:</b> a turma explora o vídeo junta, com a mediação do professor.</li><li><b>Computador, tablet ou celular:</b> arraste a tela ou gire o aparelho para olhar em todas as direções.</li><li><b>Óculos de papelão (cardboard):</b> com um celular compatível, a experiência fica imersiva.</li></ul></div>
       </div>
@@ -363,7 +377,7 @@ footer:nth-child(6)>span:nth-child(6)>span:nth-child(3){font-size:14px!important
 
     <section class="sec" id="s-licoes">
       <p class="prof">Lições</p>
-      <div class="cab"><div><svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>Lições por tema</h2><p>Sequências didáticas prontas para usar e adaptar a cada etapa de ensino, pensadas para reduzir o tempo de preparação do professor.</p></div></div>
+      <div class="cab"><div><h2>Lições por tema</h2><p>Sequências didáticas prontas para usar e adaptar a cada etapa de ensino, pensadas para reduzir o tempo de preparação do professor.</p></div></div>
       <div id="listaLicoes"></div>
       <div class="grupo">O que cada lição traz</div>
       <div class="tabela">
@@ -383,7 +397,7 @@ footer:nth-child(6)>span:nth-child(6)>span:nth-child(3){font-size:14px!important
 
     <section class="sec" id="s-fichas">
       <p class="prof">Atividades</p>
-      <div class="cab"><div><svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>Fichas de atividades e oficinas</h2><p>Atividades simples, com materiais acessíveis, que ligam o oceano à realidade dos estudantes, mesmo onde o mar não pode ser visto da janela.</p></div></div>
+      <div class="cab"><div><h2>Fichas de atividades e oficinas</h2><p>Atividades simples, com materiais acessíveis, que ligam o oceano à realidade dos estudantes, mesmo onde o mar não pode ser visto da janela.</p></div></div>
       <div class="fichas" id="gradeFichas"></div>
       <div class="grupo">Também chegam ao portal</div>
       <div class="mais">
