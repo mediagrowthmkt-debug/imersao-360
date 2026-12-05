@@ -14,10 +14,10 @@
   <style>
     *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
     :root{
-      --deep:#0d2438;--deep2:#0b1e30;--teal:#1a8fa0;--teal2:#147a8a;
-      --teal-lt:#7dd4e8;--sand:#f0ebe3;--fog:#f5f7f6;--white:#ffffff;
-      --ink:#1a2e3b;--ink-md:#3d5566;--ink-lt:#6b8799;
-      --gold:#c49a3c;--sage:#7aab8a;--coral:#e07060;
+      --deep:#0A2342;--deep2:#0A2342;--teal:#2CA6A4;--teal2:#126782;
+      --teal-lt:#8CDBEA;--sand:#F3EBDD;--fog:#FFFFFF;--white:#ffffff;
+      --ink:#0A2342;--ink-md:#126782;--ink-lt:#2CA6A4;
+      --gold:#329020;--sage:#2CA6A4;--coral:#e07060;
       --muted:rgba(255,255,255,.62);--fh:'Sora',sans-serif;--fb:'Inter',sans-serif;
     }
     html{scroll-behavior:smooth}
@@ -53,7 +53,7 @@
       .step{width:100%;max-width:280px;justify-content:flex-start}
       .form-section{padding:2rem 1rem 4rem}
       .form-head{padding:1.45rem 1.25rem!important}
-      .form-head h2{font-size:1.05rem!important;line-height:1.35;max-width:280px;overflow-wrap:anywhere}
+      .form-head h2{font-size:1.35rem!important;line-height:1.35;max-width:320px;overflow-wrap:anywhere}
       .form-head p{font-size:.82rem!important;line-height:1.55;max-width:280px;overflow-wrap:anywhere}
       .form-body{padding:1.35rem!important}
     }
@@ -78,7 +78,7 @@
       transition:border-color .2s,box-shadow .2s;width:100%;
     }
     .fg input:focus,.fg select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(26,143,160,.12)}
-    .fg input::placeholder{color:#b0bec5}
+    .fg input::placeholder{color:#8CDBEA}
     .f2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
     @media(max-width:520px){.f2{grid-template-columns:1fr}}
 
@@ -330,6 +330,53 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
 /* cabeçalho branco */
 .topbar{background:#FFFFFF!important;border-bottom:1px solid rgba(10,35,66,.10)!important}
 </style>
+
+<style id="tamanhos-2026">
+/* Tamanhos mínimos: menu 17px/600; botões, pílulas, chips e selos 16px (15px no celular); apoio 14px */
+#navbar .nav-links a,#navbar.scrolled .nav-links a,.nav-links a{font-size:17px!important;font-weight:600!important;white-space:nowrap}
+#navbar .nav-links{gap:1.35rem!important}
+.topo nav a{font-size:17px!important;font-weight:600!important;opacity:1!important;white-space:nowrap}
+.topo nav{gap:1.3rem!important}
+.topo .acoes .bt,.bt,.menu-mob,.topbar a,.topbar button{font-size:16px!important;font-weight:700!important;white-space:nowrap}
+.topo .acoes .bt{padding:.7rem 1.2rem!important}
+.topbar nav a,.topbar .links a{font-size:17px!important;font-weight:600!important}
+#navbar .btn,.nav-cta .btn,.nav-right .btn,.nav-links+div .btn{font-size:16px!important;font-weight:700!important;white-space:nowrap}
+.btn,.btn-ebook,.btn-wpp,.btn-form,.btn-back,.btn-sub,.back-link,.mob-cta a,.mob-menu a,.hero-badge,.tag,.bncc-tag,.dtag,.sec-divider .dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.op.chip,.cs-badge p,.cameleon-badge .cb-text,.cta-ey,.step-num,.step,.qopt,.chip,.pill{font-size:16px!important}
+.hero-badge,.tag,.bncc-tag,.dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.chip,.pill{padding:.5em 1.1em!important;line-height:1.3!important}
+.cs-badge span,.cameleon-badge .cb-sub,.pillar p,.step-card p,.jor-step p,.jor-step h4,.cta-note,.cta-desc,.pain-cta-strip p,.fg label,.mfg label,label,.consent label,.access-link-box strong,.access-link-box a,.tabela span,.flip-f small,.flip-hint,.ms,.ft-bot p,.ft-bot a,.ft-brand>p,.ft-col ul li a,.cta-share p,.back-link{font-size:max(14px,1em)!important}
+.ft-bot p,.ft-bot a,.ft-brand>p,.ft-col ul li a{color:rgba(255,255,255,.78)!important}
+@media(max-width:768px){
+.btn,.btn-ebook,.btn-wpp,.btn-form,.btn-back,.btn-sub,.back-link,.mob-cta a,.mob-menu a,.hero-badge,.tag,.bncc-tag,.dtag,.sec-divider .dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.op.chip,.cs-badge p,.cameleon-badge .cb-text,.cta-ey,.step-num,.step,.qopt,.chip,.pill{font-size:15px!important}
+.mob-menu a{font-size:17px!important;font-weight:600!important}
+}
+</style>
+<style id="ondas-2026">
+/* Ondas: 3 linhas paralelas, traço Turquesa em fundo escuro e Azul Maré em fundo claro, sem preenchimento */
+.onda{display:block;color:#126782;margin:0 0 .9rem;flex:none}
+.onda.on-dk{color:#2CA6A4}
+.onda.onda-div{margin:0 auto 1.4rem}
+.onda.ctr{margin-left:auto;margin-right:auto}
+</style>
+<style id="piso-2026">
+/* Piso de leitura: apoio 14px; botões, pílulas e chips 16px (15px no celular) */
+div:nth-child(3)>div:nth-child(1)>div:nth-child(1){font-size:16px!important}
+div:nth-child(3)>div:nth-child(3)>div:nth-child(1){font-size:16px!important}
+div:nth-child(3)>div:nth-child(5)>div:nth-child(1){font-size:16px!important}
+div:nth-child(4)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>p:nth-child(3){font-size:14px!important}
+form#confirmForm>p:nth-child(1){font-size:14px!important}
+form#confirmForm>p:nth-child(4){font-size:14px!important}
+form#confirmForm>p:nth-child(8){font-size:14px!important}
+form#confirmForm>p:nth-child(14){font-size:14px!important}
+footer:nth-child(5)>p:nth-child(1){font-size:14px!important}
+footer:nth-child(5)>p:nth-child(1)>a:nth-child(1){font-size:14px!important}
+footer:nth-child(5)>p:nth-child(1)>a:nth-child(2){font-size:14px!important}
+footer:nth-child(5)>p:nth-child(2){font-size:14px!important}
+@media(max-width:768px){
+div:nth-child(3)>div:nth-child(1)>div:nth-child(1){font-size:15px!important}
+div:nth-child(3)>div:nth-child(3)>div:nth-child(1){font-size:15px!important}
+div:nth-child(3)>div:nth-child(5)>div:nth-child(1){font-size:15px!important}
+}
+</style>
 </head>
 <body>
 
@@ -356,7 +403,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
     <div class="form-card">
 
       <div class="form-head">
-        <h2> Dados do professor parceiro</h2>
+        <svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2> Dados do professor parceiro</h2>
         <p>Suas informações são usadas exclusivamente no âmbito do projeto Imersão Azul.</p>
       </div>
 
@@ -433,7 +480,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
               <input type="text" id="disciplina" name="disciplina" placeholder="Ex: Ciências, Biologia, Geografia..." required/>
             </div>
             <div class="fg">
-              <label>Faixa etária dos seus alunos * <span style="font-weight:400;color:var(--ink-lt);font-size:.71rem;">(marque todas que se aplicam)</span></label>
+              <label>Faixa etária dos seus alunos * <span style="font-weight:400;color:var(--ink-lt);font-size:.9rem;">(marque todas que se aplicam)</span></label>
               <div class="check-grp">
                 <label class="ci"><input type="checkbox" name="faixa_etaria" value="Fundamental I (1º ao 5º)"><span>Fundamental I (1º ao 5º)</span></label>
                 <label class="ci"><input type="checkbox" name="faixa_etaria" value="Fundamental II (6º ao 9º)"><span>Fundamental II (6º ao 9º)</span></label>

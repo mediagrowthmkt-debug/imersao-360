@@ -32,22 +32,22 @@ body{background:var(--areia)}
 .abas button.on{color:var(--petroleo);border-bottom-color:var(--petroleo);background:rgba(255,255,255,.55)}
 .acesso .card{max-width:none;border-top:0}
 .prog{display:flex;align-items:center;justify-content:space-between;font:600 .7rem var(--c);letter-spacing:.2em;text-transform:uppercase;color:var(--ink-lt);margin-bottom:.6rem}
-.barra{height:2px;background:#DCE6E8;margin-bottom:1.6rem}
+.barra{height:2px;background:#F3EBDD;margin-bottom:1.6rem}
 .barra i{display:block;height:100%;background:var(--petroleo);transition:width .35s}
 .passo{display:none}.passo.on{display:block;animation:entra .3s ease}
 @keyframes entra{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
 .passo h3{font-family:var(--t);font-weight:800;font-size:2.2rem;line-height:.98;text-transform:uppercase;color:var(--petroleo);margin-bottom:.4rem}
 .passo .dica{font-size:.98rem;color:var(--ink-md);margin-bottom:1.2rem;line-height:1.55}
-.opcoes{display:grid;border-top:1px solid #D5E1E4}
+.opcoes{display:grid;border-top:1px solid #F3EBDD}
 .opcoes.duas{grid-template-columns:1fr 1fr;border-top:0;gap:.5rem}
-.op{display:flex;align-items:center;gap:1rem;text-align:left;border:0;border-bottom:1px solid #D5E1E4;background:#fff;padding:1.05rem .3rem;font:600 1.05rem var(--c);color:var(--texto);cursor:pointer;transition:background .15s,padding .15s}
-.op:hover{background:#F3FAFB;padding-left:.7rem}
+.op{display:flex;align-items:center;gap:1rem;text-align:left;border:0;border-bottom:1px solid #F3EBDD;background:#fff;padding:1.05rem .3rem;font:600 1.05rem var(--c);color:var(--texto);cursor:pointer;transition:background .15s,padding .15s}
+.op:hover{background:#FFFFFF;padding-left:.7rem}
 .op.on{background:var(--petroleo);color:#fff;padding-left:.7rem}
 .op.on small{color:rgba(255,255,255,.8)}
 .op .ic{flex:0 0 2.2rem;font-family:var(--t);font-weight:800;font-size:1.7rem;line-height:1;color:var(--petroleo);opacity:.6}
 .op.on .ic{color:#fff;opacity:.8}
 .op small{display:block;font:400 .86rem var(--c);color:var(--ink-lt);margin-top:.15rem}
-.op.chip{border:1.5px solid #C8D7DA;padding:.85rem .6rem;font-size:.95rem;justify-content:center;text-align:center}
+.op.chip{border:1.5px solid #F3EBDD;padding:.85rem .6rem;font-size:.95rem;justify-content:center;text-align:center}
 .op.chip:hover{padding-left:.6rem;border-color:var(--petroleo)}
 .op.chip.on{border-color:var(--petroleo)}
 .linha{display:grid;grid-template-columns:1fr 92px;gap:.9rem}
@@ -84,7 +84,7 @@ body{background:var(--areia)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1.4rem}
 @media(max-width:520px){.grid{grid-template-columns:1fr 1fr;gap:1rem}}
 .livro{background:none;border:0;cursor:pointer;display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit;padding:0}
-.livro img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#dfe9ec;display:block;transition:transform .25s}
+.livro img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#F3EBDD;display:block;transition:transform .25s}
 .livro:hover img{transform:translateY(-4px)}
 .livro div{padding:.7rem 0 0}.livro b{font-family:var(--t);font-weight:800;font-size:1.25rem;line-height:1.05;display:block;color:var(--petroleo);text-transform:uppercase}
 .livro small{font:700 .66rem var(--c);letter-spacing:.18em;text-transform:uppercase;color:var(--ink-lt);margin-top:.35rem;display:block}
@@ -157,6 +157,52 @@ input:focus,select:focus,textarea:focus{border-color:#126782!important;outline:0
 .abas-mob{background:#FFFFFF!important;border-bottom:1px solid rgba(10,35,66,.10)}
 .abas-mob a{color:#0A2342!important}
 .abas-mob a.on{color:#126782!important;border-bottom-color:#8CDBEA!important}
+</style>
+
+<style id="tamanhos-2026">
+/* Tamanhos mínimos: menu 17px/600; botões, pílulas, chips e selos 16px (15px no celular); apoio 14px */
+#navbar .nav-links a,#navbar.scrolled .nav-links a,.nav-links a{font-size:17px!important;font-weight:600!important;white-space:nowrap}
+#navbar .nav-links{gap:1.35rem!important}
+.topo nav a{font-size:17px!important;font-weight:600!important;opacity:1!important;white-space:nowrap}
+.topo nav{gap:1.3rem!important}
+.topo .acoes .bt,.bt,.menu-mob,.topbar a,.topbar button{font-size:16px!important;font-weight:700!important;white-space:nowrap}
+.topo .acoes .bt{padding:.7rem 1.2rem!important}
+.topbar nav a,.topbar .links a{font-size:17px!important;font-weight:600!important}
+#navbar .btn,.nav-cta .btn,.nav-right .btn,.nav-links+div .btn{font-size:16px!important;font-weight:700!important;white-space:nowrap}
+.btn,.btn-ebook,.btn-wpp,.btn-form,.btn-back,.btn-sub,.back-link,.mob-cta a,.mob-menu a,.hero-badge,.tag,.bncc-tag,.dtag,.sec-divider .dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.op.chip,.cs-badge p,.cameleon-badge .cb-text,.cta-ey,.step-num,.step,.qopt,.chip,.pill{font-size:16px!important}
+.hero-badge,.tag,.bncc-tag,.dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.chip,.pill{padding:.5em 1.1em!important;line-height:1.3!important}
+.cs-badge span,.cameleon-badge .cb-sub,.pillar p,.step-card p,.jor-step p,.jor-step h4,.cta-note,.cta-desc,.pain-cta-strip p,.fg label,.mfg label,label,.consent label,.access-link-box strong,.access-link-box a,.tabela span,.flip-f small,.flip-hint,.ms,.ft-bot p,.ft-bot a,.ft-brand>p,.ft-col ul li a,.cta-share p,.back-link{font-size:max(14px,1em)!important}
+.ft-bot p,.ft-bot a,.ft-brand>p,.ft-col ul li a{color:rgba(255,255,255,.78)!important}
+@media(max-width:768px){
+.btn,.btn-ebook,.btn-wpp,.btn-form,.btn-back,.btn-sub,.back-link,.mob-cta a,.mob-menu a,.hero-badge,.tag,.bncc-tag,.dtag,.sec-divider .dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.op.chip,.cs-badge p,.cameleon-badge .cb-text,.cta-ey,.step-num,.step,.qopt,.chip,.pill{font-size:15px!important}
+.mob-menu a{font-size:17px!important;font-weight:600!important}
+}
+</style>
+<style id="ondas-2026">
+/* Ondas: 3 linhas paralelas, traço Turquesa em fundo escuro e Azul Maré em fundo claro, sem preenchimento */
+.onda{display:block;color:#126782;margin:0 0 .9rem;flex:none}
+.onda.on-dk{color:#2CA6A4}
+.onda.onda-div{margin:0 auto 1.4rem}
+.onda.ctr{margin-left:auto;margin-right:auto}
+</style>
+<style id="piso-2026">
+/* Piso de leitura: apoio 14px; botões, pílulas e chips 16px (15px no celular) */
+span#pTxt{font-size:14px!important}
+span#pNome{font-size:14px!important}
+div#opPerfil>button:nth-child(1)>span:nth-child(2)>small:nth-child(1){font-size:14px!important}
+div#opPerfil>button:nth-child(2)>span:nth-child(2)>small:nth-child(1){font-size:14px!important}
+div#opPerfil>button:nth-child(3)>span:nth-child(2)>small:nth-child(1){font-size:14px!important}
+div#opPerfil>button:nth-child(4)>span:nth-child(2)>small:nth-child(1){font-size:14px!important}
+footer:nth-child(6){font-size:14px!important}
+footer:nth-child(6)>a:nth-child(1){font-size:14px!important}
+footer:nth-child(6)>a:nth-child(3){font-size:14px!important}
+footer:nth-child(6)>span:nth-child(5){font-size:14px!important}
+footer:nth-child(6)>span:nth-child(6){font-size:14px!important}
+footer:nth-child(6)>span:nth-child(6)>a:nth-child(1){font-size:14px!important}
+footer:nth-child(6)>span:nth-child(6)>span:nth-child(2){font-size:14px!important}
+footer:nth-child(6)>span:nth-child(6)>span:nth-child(3){font-size:14px!important}
+@media(max-width:768px){
+}
 </style>
 </head>
 <body>
@@ -301,14 +347,14 @@ input:focus,select:focus,textarea:focus{border-color:#126782!important;outline:0
 
     <section class="sec" id="s-ebooks">
       <p class="prof">Biblioteca</p>
-      <div class="cab"><div><h2>E-books · Coleção Imersão Azul</h2><p>Toque no livro para ler dentro do portal. Cada etapa de ensino tem os seus volumes.</p></div></div>
+      <div class="cab"><div><svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>E-books · Coleção Imersão Azul</h2><p>Toque no livro para ler dentro do portal. Cada etapa de ensino tem os seus volumes.</p></div></div>
       <div id="estante"></div>
     </section>
 
     <section class="sec" id="s-videos">
       <p class="prof">Mergulhos</p>
       <div id="videosLista">
-        <div class="cab"><div><h2>Vídeos 360°</h2><p>Cada vídeo funciona como um fichário: o mergulho em 360°, uma introdução, informações complementares, a lição e a ficha de atividade relacionadas.</p></div></div>
+        <div class="cab"><div><svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>Vídeos 360°</h2><p>Cada vídeo funciona como um fichário: o mergulho em 360°, uma introdução, informações complementares, a lição e a ficha de atividade relacionadas.</p></div></div>
         <div class="videos" id="gradeVideos"></div>
         <div class="bloco"><h3>Como assistir com a turma</h3><ul><li><b>TV ou projetor:</b> a turma explora o vídeo junta, com a mediação do professor.</li><li><b>Computador, tablet ou celular:</b> arraste a tela ou gire o aparelho para olhar em todas as direções.</li><li><b>Óculos de papelão (cardboard):</b> com um celular compatível, a experiência fica imersiva.</li></ul></div>
       </div>
@@ -317,7 +363,7 @@ input:focus,select:focus,textarea:focus{border-color:#126782!important;outline:0
 
     <section class="sec" id="s-licoes">
       <p class="prof">Lições</p>
-      <div class="cab"><div><h2>Lições por tema</h2><p>Sequências didáticas prontas para usar e adaptar a cada etapa de ensino, pensadas para reduzir o tempo de preparação do professor.</p></div></div>
+      <div class="cab"><div><svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>Lições por tema</h2><p>Sequências didáticas prontas para usar e adaptar a cada etapa de ensino, pensadas para reduzir o tempo de preparação do professor.</p></div></div>
       <div id="listaLicoes"></div>
       <div class="grupo">O que cada lição traz</div>
       <div class="tabela">
@@ -337,7 +383,7 @@ input:focus,select:focus,textarea:focus{border-color:#126782!important;outline:0
 
     <section class="sec" id="s-fichas">
       <p class="prof">Atividades</p>
-      <div class="cab"><div><h2>Fichas de atividades e oficinas</h2><p>Atividades simples, com materiais acessíveis, que ligam o oceano à realidade dos estudantes, mesmo onde o mar não pode ser visto da janela.</p></div></div>
+      <div class="cab"><div><svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>Fichas de atividades e oficinas</h2><p>Atividades simples, com materiais acessíveis, que ligam o oceano à realidade dos estudantes, mesmo onde o mar não pode ser visto da janela.</p></div></div>
       <div class="fichas" id="gradeFichas"></div>
       <div class="grupo">Também chegam ao portal</div>
       <div class="mais">
@@ -540,7 +586,7 @@ function licoes() {
     : '<p class="vazio">As primeiras lições estão sendo preparadas a partir da revisão da coleção, pelo menos uma para cada eixo temático. Elas aparecem aqui assim que forem publicadas.</p>';
 }
 function fichas() {
-  $('gradeFichas').innerHTML = C.fichas.map(f => '<div class="ficha"><span class="estado"' + (f.url ? ' style="color:#1d6b4f;background:#e6f6f1">Disponível' : '>Em preparação') + '</span><b>' + esc(f.titulo) + '</b><p><strong>Atividade:</strong> ' + esc(f.atividade) + '</p><p><strong>Conexão com o território:</strong> ' + esc(f.conexao) + '</p>' +
+  $('gradeFichas').innerHTML = C.fichas.map(f => '<div class="ficha"><span class="estado"' + (f.url ? ' style="color:#126782;background:#F3EBDD">Disponível' : '>Em preparação') + '</span><b>' + esc(f.titulo) + '</b><p><strong>Atividade:</strong> ' + esc(f.atividade) + '</p><p><strong>Conexão com o território:</strong> ' + esc(f.conexao) + '</p>' +
     (f.url ? '<a class="btn" href="' + esc(f.url) + '" target="_blank" rel="noopener">Baixar a ficha</a>' : '') + '</div>').join('');
 }
 function meusDados() {

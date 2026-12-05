@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Leve o Projeto Imersão Azul para a sua escola. Cadastre seu interesse e converse com o Instituto Gaia Soul." />
-  <meta name="theme-color" content="#0d2438" />
+  <meta name="theme-color" content="#0A2342" />
   <title>Imersão Azul para Escolas | Instituto Gaia Soul</title>
   <link rel="icon" type="image/png" href="../imagens/favicon-imersao-azul.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -12,18 +12,18 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --deep: #0d2438;
-      --deep-2: #081a2a;
-      --teal: #1a8fa0;
-      --teal-light: #7dd4e8;
-      --gold: #c49a3c;
+      --deep: #0A2342;
+      --deep-2: #0A2342;
+      --teal: #2CA6A4;
+      --teal-light: #8CDBEA;
+      --gold: #329020;
       --white: #ffffff;
-      --fog: #f5f7f6;
-      --ink: #1a2e3b;
-      --muted: #647986;
-      --line: #dce6e8;
+      --fog: #FFFFFF;
+      --ink: #0A2342;
+      --muted: #2CA6A4;
+      --line: #F3EBDD;
       --danger: #b74242;
-      --success: #25795d;
+      --success: #126782;
       --font-heading: "Sora", sans-serif;
       --font-body: "Inter", sans-serif;
     }
@@ -96,18 +96,18 @@
     .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 17px 15px; }
     .field { display: flex; flex-direction: column; gap: 7px; }
     .field.full { grid-column: 1 / -1; }
-    label { color: #314c5a; font-size: 12px; font-weight: 600; }
-    label .optional { color: #91a1aa; font-weight: 400; }
+    label { color: #126782; font-size: 12px; font-weight: 600; }
+    label .optional { color: #8CDBEA; font-weight: 400; }
     input, select {
-      width: 100%; height: 48px; border: 1px solid var(--line); border-radius: 9px; padding: 0 13px; background: #fbfcfc; color: var(--ink); outline: none; transition: border-color .2s, box-shadow .2s, background .2s;
+      width: 100%; height: 48px; border: 1px solid var(--line); border-radius: 9px; padding: 0 13px; background: #FFFFFF; color: var(--ink); outline: none; transition: border-color .2s, box-shadow .2s, background .2s;
     }
-    input::placeholder { color: #9aaab2; }
+    input::placeholder { color: #8CDBEA; }
     input:focus, select:focus { background: var(--white); border-color: var(--teal); box-shadow: 0 0 0 3px rgba(26,143,160,.12); }
     input[aria-invalid="true"], select[aria-invalid="true"] { border-color: var(--danger); box-shadow: 0 0 0 3px rgba(183,66,66,.1); }
     .location-row { display: grid; grid-template-columns: 1fr 92px; gap: 12px; }
     .consent { grid-column: 1 / -1; display: flex; align-items: flex-start; gap: 10px; margin-top: 2px; }
     .consent input { width: 17px; height: 17px; margin-top: 2px; accent-color: var(--teal); flex: 0 0 auto; }
-    .consent label { color: #617581; font-size: 11px; font-weight: 400; line-height: 1.5; }
+    .consent label { color: #2CA6A4; font-size: 11px; font-weight: 400; line-height: 1.5; }
     .consent a { color: var(--teal); }
     .honeypot { position: absolute !important; left: -9999px !important; opacity: 0 !important; pointer-events: none !important; }
     .submit {
@@ -115,14 +115,14 @@
     }
     .submit:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(26,143,160,.33); }
     .submit:disabled { opacity: .65; cursor: wait; }
-    .privacy-note { grid-column: 1 / -1; margin: -5px 0 0; text-align: center; color: #91a1aa; font-size: 10px; line-height: 1.4; }
+    .privacy-note { grid-column: 1 / -1; margin: -5px 0 0; text-align: center; color: #8CDBEA; font-size: 10px; line-height: 1.4; }
     .status { display: none; grid-column: 1 / -1; border-radius: 10px; padding: 13px 15px; font-size: 13px; line-height: 1.5; }
     .status.show { display: block; }
     .status.error { color: #852f2f; background: #fff0f0; border: 1px solid #f4cccc; }
-    .status.success { color: #195f48; background: #edf9f4; border: 1px solid #bde7d6; }
+    .status.success { color: #126782; background: #FFFFFF; border: 1px solid #8CDBEA; }
     .success-panel { display: none; text-align: center; padding: 34px 6px 14px; }
     .success-panel.show { display: block; }
-    .success-icon { width: 68px; height: 68px; margin: 0 auto 20px; display: grid; place-items: center; border-radius: 50%; background: #e7f7f1; color: var(--success); font-size: 30px; }
+    .success-icon { width: 68px; height: 68px; margin: 0 auto 20px; display: grid; place-items: center; border-radius: 50%; background: #F3EBDD; color: var(--success); font-size: 30px; }
     .success-panel h3 { margin: 0 0 10px; font: 700 27px/1.25 var(--font-heading); }
     .success-panel p { margin: 0 auto; max-width: 380px; color: var(--muted); line-height: 1.65; }
 
@@ -205,6 +205,43 @@ input:focus,select:focus,textarea:focus{border-color:#126782!important;outline:0
 .back-link{color:#0A2342!important;font-weight:500}
 .back-link:hover{color:#126782!important}
 </style>
+
+<style id="tamanhos-2026">
+/* Tamanhos mínimos: menu 17px/600; botões, pílulas, chips e selos 16px (15px no celular); apoio 14px */
+#navbar .nav-links a,#navbar.scrolled .nav-links a,.nav-links a{font-size:17px!important;font-weight:600!important;white-space:nowrap}
+#navbar .nav-links{gap:1.35rem!important}
+.topo nav a{font-size:17px!important;font-weight:600!important;opacity:1!important;white-space:nowrap}
+.topo nav{gap:1.3rem!important}
+.topo .acoes .bt,.bt,.menu-mob,.topbar a,.topbar button{font-size:16px!important;font-weight:700!important;white-space:nowrap}
+.topo .acoes .bt{padding:.7rem 1.2rem!important}
+.topbar nav a,.topbar .links a{font-size:17px!important;font-weight:600!important}
+#navbar .btn,.nav-cta .btn,.nav-right .btn,.nav-links+div .btn{font-size:16px!important;font-weight:700!important;white-space:nowrap}
+.btn,.btn-ebook,.btn-wpp,.btn-form,.btn-back,.btn-sub,.back-link,.mob-cta a,.mob-menu a,.hero-badge,.tag,.bncc-tag,.dtag,.sec-divider .dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.op.chip,.cs-badge p,.cameleon-badge .cb-text,.cta-ey,.step-num,.step,.qopt,.chip,.pill{font-size:16px!important}
+.hero-badge,.tag,.bncc-tag,.dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.chip,.pill{padding:.5em 1.1em!important;line-height:1.3!important}
+.cs-badge span,.cameleon-badge .cb-sub,.pillar p,.step-card p,.jor-step p,.jor-step h4,.cta-note,.cta-desc,.pain-cta-strip p,.fg label,.mfg label,label,.consent label,.access-link-box strong,.access-link-box a,.tabela span,.flip-f small,.flip-hint,.ms,.ft-bot p,.ft-bot a,.ft-brand>p,.ft-col ul li a,.cta-share p,.back-link{font-size:max(14px,1em)!important}
+.ft-bot p,.ft-bot a,.ft-brand>p,.ft-col ul li a{color:rgba(255,255,255,.78)!important}
+@media(max-width:768px){
+.btn,.btn-ebook,.btn-wpp,.btn-form,.btn-back,.btn-sub,.back-link,.mob-cta a,.mob-menu a,.hero-badge,.tag,.bncc-tag,.dtag,.sec-divider .dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.op.chip,.cs-badge p,.cameleon-badge .cb-text,.cta-ey,.step-num,.step,.qopt,.chip,.pill{font-size:15px!important}
+.mob-menu a{font-size:17px!important;font-weight:600!important}
+}
+</style>
+<style id="ondas-2026">
+/* Ondas: 3 linhas paralelas, traço Turquesa em fundo escuro e Azul Maré em fundo claro, sem preenchimento */
+.onda{display:block;color:#126782;margin:0 0 .9rem;flex:none}
+.onda.on-dk{color:#2CA6A4}
+.onda.onda-div{margin:0 auto 1.4rem}
+.onda.ctr{margin-left:auto;margin-right:auto}
+</style>
+<style id="piso-2026">
+/* Piso de leitura: apoio 14px; botões, pílulas e chips 16px (15px no celular) */
+main#escolas-email>div:nth-child(1)>header:nth-child(1)>a:nth-child(1)>span:nth-child(2)>span:nth-child(2){font-size:14px!important}
+main#escolas-email>div:nth-child(1)>section:nth-child(2)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
+main#escolas-email>div:nth-child(1)>section:nth-child(2)>div:nth-child(1)>div:nth-child(5)>span:nth-child(3){font-size:14px!important}
+div#form-wrap>p:nth-child(1){font-size:14px!important}
+form#school-form>p:nth-child(12){font-size:14px!important}
+@media(max-width:768px){
+}
+</style>
 </head>
 <body>
   <main class="page" id="escolas-email">
@@ -239,7 +276,7 @@ input:focus,select:focus,textarea:focus{border-color:#126782!important;outline:0
         <div class="card">
           <div id="form-wrap">
             <p class="card-kicker">Cadastro de interesse</p>
-            <h2>Conte um pouco sobre a sua escola</h2>
+            <svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>Conte um pouco sobre a sua escola</h2>
             <p class="card-sub">É rápido. Preencha os dados abaixo para que o Instituto Gaia Soul conheça a sua instituição.</p>
 
             <form id="school-form" class="form-grid" novalidate>

@@ -16,20 +16,20 @@
     /* === RESET & TOKENS === */
     *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
     :root {
-      --deep:    #0d2438;
-      --deep2:   #0b1e30;
-      --teal:    #1a8fa0;
-      --teal2:   #147a8a;
-      --teal-lt: #7dd4e8;
-      --sand:    #f0ebe3;
-      --fog:     #f5f7f6;
+      --deep:    #0A2342;
+      --deep2:   #0A2342;
+      --teal:    #2CA6A4;
+      --teal2:   #126782;
+      --teal-lt: #8CDBEA;
+      --sand:    #F3EBDD;
+      --fog:     #FFFFFF;
       --white:   #ffffff;
-      --ink:     #1a2e3b;
-      --ink-md:  #3d5566;
-      --ink-lt:  #6b8799;
-      --gold:    #c49a3c;
-      --gold-lt: #fdf3dc;
-      --sage:    #7aab8a;
+      --ink:     #0A2342;
+      --ink-md:  #126782;
+      --ink-lt:  #2CA6A4;
+      --gold:    #329020;
+      --gold-lt: #F3EBDD;
+      --sage:    #2CA6A4;
       --coral:   #e07060;
       --muted:   rgba(255,255,255,.62);
       --fh: 'Sora', sans-serif;
@@ -64,9 +64,9 @@
     .btn-ghost { background:transparent; color:var(--white); border:1.5px solid rgba(255,255,255,.3); }
     .btn-ghost:hover { border-color:rgba(255,255,255,.65); background:rgba(255,255,255,.06); }
     .btn-gold { background:var(--gold); color:var(--white); }
-    .btn-gold:hover { background:#b8893a; }
+    .btn-gold:hover { background:#329020; }
     .btn-ink { background:var(--ink); color:var(--white); }
-    .btn-ink:hover { background:#223848; }
+    .btn-ink:hover { background:#0A2342; }
     .btn-outline-dk { background:transparent; color:var(--ink); border:1.5px solid rgba(26,46,59,.22); border-radius:8px; }
     .btn-outline-dk:hover { border-color:var(--teal); color:var(--teal); }
 
@@ -103,7 +103,7 @@
     .hero-badge .dot { width:6px; height:6px; border-radius:50%; background:var(--teal); }
     .hero-h1 { font-family:var(--fh); font-size:clamp(2.5rem,6.5vw,5rem); font-weight:800; line-height:1.08; letter-spacing:-1px; margin-bottom:1.5rem; }
     .hero-h1 .accent { color:var(--teal-lt); }
-    .hero-h1 .accent-g { color:#e8c97a; }
+    .hero-h1 .accent-g { color:#F3EBDD; }
     .hero-p { font-size:clamp(.96rem,1.5vw,1.08rem); line-height:1.92; color:rgba(255,255,255,.76); max-width:650px; margin:0 auto 2.5rem; }
     .hero-p strong { color:var(--white); }
     .hero-logos { display:flex; align-items:center; justify-content:center; gap:1rem; flex-wrap:wrap; margin:-.8rem auto 2.3rem; }
@@ -124,7 +124,7 @@
     #pain { background:var(--fog); padding:6rem 1.5rem; }
     .pain-intro { text-align:center; max-width:680px; margin:0 auto 3.5rem; }
     .pain-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:1.25rem; max-width:1100px; margin:0 auto; }
-    .pain-card { background:var(--white); border:1px solid #e2e8ec; border-radius:14px; padding:1.75rem 1.5rem; box-shadow:0 2px 12px rgba(0,0,0,.04); transition:box-shadow .25s, transform .25s; }
+    .pain-card { background:var(--white); border:1px solid #F3EBDD; border-radius:14px; padding:1.75rem 1.5rem; box-shadow:0 2px 12px rgba(0,0,0,.04); transition:box-shadow .25s, transform .25s; }
     .pain-card:hover { box-shadow:0 8px 28px rgba(0,0,0,.08); transform:translateY(-3px); }
     .pain-icon { font-size:1.75rem; margin-bottom:.9rem; }
     .pain-card h3 { font-family:var(--fh); font-size:.95rem; font-weight:700; color:var(--ink); margin-bottom:.45rem; line-height:1.4; }
@@ -148,18 +148,18 @@
     .quiz-hd { max-width:640px; margin:0 auto 3rem; }
     .quiz-box { max-width:720px; margin:0 auto; background:var(--white); border-radius:20px; padding:2.5rem 2rem; box-shadow:0 8px 40px rgba(0,0,0,.08); }
     .quiz-progress { display:flex; gap:.4rem; margin-bottom:2rem; }
-    .qp { flex:1; height:4px; border-radius:4px; background:#e0e8ec; transition:background .4s; }
+    .qp { flex:1; height:4px; border-radius:4px; background:#F3EBDD; transition:background .4s; }
     .qp.done { background:var(--teal); }
     .qp.active { background:var(--teal); opacity:.45; }
     .quiz-q { font-family:var(--fh); font-size:1.05rem; font-weight:700; color:var(--ink); margin-bottom:1.5rem; line-height:1.5; }
     .quiz-opts { display:flex; flex-direction:column; gap:.65rem; }
-    .qopt { background:var(--fog); border:1.5px solid #dde4e8; border-radius:10px; padding:.85rem 1.2rem; text-align:left; font-size:.9rem; color:var(--ink-md); cursor:pointer; font-family:var(--fb); transition:border-color .2s, background .2s, color .2s; }
+    .qopt { background:var(--fog); border:1.5px solid #F3EBDD; border-radius:10px; padding:.85rem 1.2rem; text-align:left; font-size:.9rem; color:var(--ink-md); cursor:pointer; font-family:var(--fb); transition:border-color .2s, background .2s, color .2s; }
     .qopt:hover { border-color:var(--teal); color:var(--teal); background:var(--teal-lt); }
-    .qopt.correct { border-color:var(--sage); background:rgba(122,171,138,.12); color:#3d7a52; }
+    .qopt.correct { border-color:var(--sage); background:rgba(122,171,138,.12); color:#329020; }
     .qopt.wrong { border-color:var(--coral); background:rgba(224,112,96,.08); color:var(--coral); }
     .quiz-feedback { display:none; margin-top:1.25rem; font-size:.88rem; line-height:1.65; padding:1rem 1.2rem; border-radius:10px; text-align:left; }
     .quiz-feedback.show { display:block; }
-    .quiz-feedback.ok { background:rgba(122,171,138,.12); color:#2e6644; border:1px solid rgba(122,171,138,.3); }
+    .quiz-feedback.ok { background:rgba(122,171,138,.12); color:#329020; border:1px solid rgba(122,171,138,.3); }
     .quiz-feedback.nok { background:rgba(224,112,96,.08); color:#a03020; border:1px solid rgba(224,112,96,.2); }
     .quiz-nav { display:flex; align-items:center; justify-content:space-between; margin-top:1.5rem; flex-wrap:wrap; gap:.7rem; }
     .quiz-score-lbl { font-size:.78rem; color:var(--ink-lt); }
@@ -207,7 +207,7 @@
     .tag { display:inline-flex; align-items:center; gap:.35rem; padding:.3rem .82rem; border-radius:6px; font-size:.72rem; font-weight:600; }
     .tag-teal { background:rgba(26,143,160,.1); color:var(--teal); border:1px solid rgba(26,143,160,.2); }
     .tag-gold { background:rgba(196,154,60,.1); color:var(--gold); border:1px solid rgba(196,154,60,.22); }
-    .tag-sage { background:rgba(122,171,138,.12); color:#3d7a52; border:1px solid rgba(122,171,138,.28); }
+    .tag-sage { background:rgba(122,171,138,.12); color:#329020; border:1px solid rgba(122,171,138,.28); }
     .inov-list { display:flex; flex-direction:column; gap:1.1rem; margin-top:2rem; }
     .inov-item { display:flex; gap:1rem; align-items:flex-start; }
     .inov-ico { width:40px; height:40px; border-radius:10px; display:grid; place-items:center; flex-shrink:0; font-size:1rem; }
@@ -234,7 +234,7 @@
     .flip-inner { width:100%; height:100%; position:relative; transform-style:preserve-3d; transition:transform .55s cubic-bezier(.4,0,.2,1); }
     .flip-card:hover .flip-inner, .flip-card.flipped .flip-inner { transform:rotateY(180deg); }
     .flip-f, .flip-b { position:absolute; inset:0; border-radius:14px; backface-visibility:hidden; padding:1.75rem 1.5rem; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
-    .flip-f { background:var(--fog); border:1px solid #dde4e8; }
+    .flip-f { background:var(--fog); border:1px solid #F3EBDD; }
     .flip-b { background:var(--teal); transform:rotateY(180deg); }
     .flip-f .fi { font-size:2rem; margin-bottom:.7rem; }
     .flip-f h4 { font-family:var(--fh); font-size:.9rem; font-weight:700; color:var(--ink); line-height:1.4; }
@@ -264,13 +264,13 @@
     .cnt-inner { display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center; max-width:1100px; margin:0 auto; }
     .bncc-tag { display:inline-flex; align-items:center; gap:.45rem; background:rgba(196,154,60,.1); border:1px solid rgba(196,154,60,.26); color:var(--gold); border-radius:6px; padding:.3rem .85rem; font-size:.69rem; font-weight:600; margin-bottom:1.2rem; }
     .cnt-nums { display:grid; grid-template-columns:1fr 1fr; gap:.85rem; margin:1.5rem 0 1.75rem; }
-    .cnum { background:var(--white); border:1px solid #e2dcd4; border-radius:10px; padding:1rem; text-align:center; box-shadow:0 2px 8px rgba(0,0,0,.04); }
+    .cnum { background:var(--white); border:1px solid #F3EBDD; border-radius:10px; padding:1rem; text-align:center; box-shadow:0 2px 8px rgba(0,0,0,.04); }
     .cnum .v { font-family:var(--fh); font-size:1.45rem; font-weight:800; color:var(--teal); }
     .cnum .l { font-size:.69rem; color:var(--ink-md); margin-top:.18rem; line-height:1.4; }
     .discs { display:flex; flex-wrap:wrap; gap:.4rem; }
     .dtag { background:rgba(26,143,160,.1); border:1px solid rgba(26,143,160,.18); color:var(--teal); border-radius:6px; padding:.22rem .75rem; font-size:.73rem; font-weight:500; }
-    .tabs-w { background:var(--white); border:1px solid #dde4e8; border-radius:14px; overflow:hidden; box-shadow:0 4px 20px rgba(0,0,0,.06); }
-    .tabs-nav { display:flex; overflow-x:auto; border-bottom:1px solid #eaecef; scrollbar-width:none; }
+    .tabs-w { background:var(--white); border:1px solid #F3EBDD; border-radius:14px; overflow:hidden; box-shadow:0 4px 20px rgba(0,0,0,.06); }
+    .tabs-nav { display:flex; overflow-x:auto; border-bottom:1px solid #F3EBDD; scrollbar-width:none; }
     .tabs-nav::-webkit-scrollbar { display:none; }
     .ti { flex-shrink:0; padding:.68rem .88rem; font-size:.74rem; font-weight:600; color:var(--ink-md); cursor:pointer; border-bottom:2px solid transparent; transition:color .2s, border-color .2s; white-space:nowrap; background:none; border-top:none; border-left:none; border-right:none; font-family:var(--fb); }
     .ti.active { color:var(--teal); border-bottom-color:var(--teal); }
@@ -285,12 +285,12 @@
     #beneficios { padding:6.5rem 1.5rem; background:var(--fog); }
     .ben-hd { text-align:center; max-width:620px; margin:0 auto 3rem; }
     .ben-tabs { display:flex; justify-content:center; gap:.5rem; flex-wrap:wrap; margin-bottom:2.5rem; }
-    .bt { padding:.48rem 1.2rem; border-radius:7px; font-size:.82rem; font-weight:600; cursor:pointer; border:1.5px solid #ccd4da; color:var(--ink-md); background:transparent; font-family:var(--fb); transition:all .22s; }
+    .bt { padding:.48rem 1.2rem; border-radius:7px; font-size:.82rem; font-weight:600; cursor:pointer; border:1.5px solid #F3EBDD; color:var(--ink-md); background:transparent; font-family:var(--fb); transition:all .22s; }
     .bt.active { background:var(--teal); color:var(--white); border-color:var(--teal); }
     .bp { display:none; max-width:860px; margin:0 auto; }
     .bp.active { display:block; }
     .ben-g { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1rem; }
-    .bi { background:var(--white); border:1px solid #e2e8ec; border-radius:12px; padding:1.4rem; transition:border-color .25s, box-shadow .25s; box-shadow:0 2px 8px rgba(0,0,0,.04); }
+    .bi { background:var(--white); border:1px solid #F3EBDD; border-radius:12px; padding:1.4rem; transition:border-color .25s, box-shadow .25s; box-shadow:0 2px 8px rgba(0,0,0,.04); }
     .bi:hover { border-color:var(--teal); box-shadow:0 6px 20px rgba(26,143,160,.1); }
     .bi .icon { font-size:1.35rem; margin-bottom:.65rem; }
     .bi h4 { font-family:var(--fh); font-size:.86rem; font-weight:700; margin-bottom:.32rem; color:var(--ink); }
@@ -314,10 +314,10 @@
     .esg-cert p { font-size:.76rem; color:var(--muted); line-height:1.55; }
 
     /* === CREDIBILIDADE / PARCEIROS === */
-    #credibilidade { padding:5rem 1.5rem; background:var(--white); text-align:center; border-top:1px solid #eaeeef; }
+    #credibilidade { padding:5rem 1.5rem; background:var(--white); text-align:center; border-top:1px solid #F3EBDD; }
     .cred-lbl { font-size:.66rem; letter-spacing:2.5px; text-transform:uppercase; color:var(--teal); margin-bottom:1rem; display:block; }
     .parceiros-grid { display:flex; justify-content:center; gap:2rem; flex-wrap:wrap; max-width:900px; margin:0 auto; }
-    .parceiro-card { background:var(--white); border:1px solid #e2e8ec; border-radius:16px; padding:2rem 1.75rem; width:240px; box-shadow:0 4px 20px rgba(0,0,0,.07); transition:transform .25s, box-shadow .25s; display:flex; flex-direction:column; align-items:center; gap:.85rem; }
+    .parceiro-card { background:var(--white); border:1px solid #F3EBDD; border-radius:16px; padding:2rem 1.75rem; width:240px; box-shadow:0 4px 20px rgba(0,0,0,.07); transition:transform .25s, box-shadow .25s; display:flex; flex-direction:column; align-items:center; gap:.85rem; }
     .parceiro-card:hover { transform:translateY(-5px); box-shadow:0 12px 36px rgba(0,0,0,.12); }
     .parceiro-logo { width:100%; height:120px; display:flex; align-items:center; justify-content:center; }
     .parceiro-logo img { max-width:100%; max-height:110px; object-fit:contain; }
@@ -335,7 +335,7 @@
     .cta-btns { display:flex; gap:.9rem; justify-content:center; flex-wrap:wrap; margin-bottom:1.5rem; }
     .cta-note { font-size:.74rem; color:rgba(255,255,255,.34); }
     /* Urgency bar */
-    .urgency { display:inline-flex; align-items:center; gap:.5rem; background:rgba(196,154,60,.15); border:1px solid rgba(196,154,60,.28); border-radius:8px; padding:.45rem 1rem; font-size:.76rem; color:#e8c97a; font-weight:500; margin-bottom:2rem; }
+    .urgency { display:inline-flex; align-items:center; gap:.5rem; background:rgba(196,154,60,.15); border:1px solid rgba(196,154,60,.28); border-radius:8px; padding:.45rem 1rem; font-size:.76rem; color:#F3EBDD; font-weight:500; margin-bottom:2rem; }
 
     /* === CONTATO  deep2 === */
     #contato { padding:6rem 1.5rem; background:var(--deep2); }
@@ -357,7 +357,7 @@
     .frow { display:grid; grid-template-columns:1fr 1fr; gap:.85rem; }
     .btn-sub { background:var(--teal); color:var(--white); border:none; padding:.82rem 1.5rem; border-radius:9px; font-family:var(--fh); font-size:.92rem; font-weight:600; cursor:pointer; width:100%; display:flex; align-items:center; justify-content:center; gap:.45rem; transition:background .22s; }
     .btn-sub:hover { background:var(--teal2); }
-    #fsuccess { display:none; color:#5ec98c; text-align:center; font-size:.8rem; margin-top:.35rem; }
+    #fsuccess { display:none; color:#2CA6A4; text-align:center; font-size:.8rem; margin-top:.35rem; }
 
     /* === MANIFESTO === */
     #manifesto { background:var(--deep); padding:5.5rem 1.5rem; text-align:center; }
@@ -365,7 +365,7 @@
     .ms { font-size:.72rem; letter-spacing:1.8px; text-transform:uppercase; color:var(--teal); }
 
     /* === FOOTER === */
-    footer { background:#07151f; padding:4.5rem 1.5rem 2rem; color:rgba(255,255,255,.42); }
+    footer { background:#0A2342; padding:4.5rem 1.5rem 2rem; color:rgba(255,255,255,.42); }
     .ft-g { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:2.5rem; max-width:1160px; margin:0 auto; padding-bottom:3rem; border-bottom:1px solid rgba(255,255,255,.07); }
     .ft-brand-name { font-family:var(--fh); font-size:1.02rem; font-weight:700; color:var(--white); margin-bottom:.65rem; display:flex; align-items:center; gap:.5rem; }
     .ft-brand-name .fm { width:28px; height:28px; border-radius:7px; background:var(--teal); display:grid; place-items:center; font-size:.85rem; }
@@ -465,7 +465,7 @@
         padding:1.3rem 1.15rem;
       }
       .flip-f {
-        border:1px solid #dde4e8;
+        border:1px solid #F3EBDD;
         border-bottom:0;
       }
       .flip-b {
@@ -709,6 +709,125 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
 .mob-cta a.btn-ink,.mob-cta a.btn-ghost{background:transparent!important;border:2px solid var(--mare)!important;color:var(--mare)!important}
 .mob-cta a.btn-primary{color:var(--profundo)!important}
 </style>
+
+<style id="tamanhos-2026">
+/* Tamanhos mínimos: menu 17px/600; botões, pílulas, chips e selos 16px (15px no celular); apoio 14px */
+#navbar .nav-links a,#navbar.scrolled .nav-links a,.nav-links a{font-size:17px!important;font-weight:600!important;white-space:nowrap}
+#navbar .nav-links{gap:1.35rem!important}
+.topo nav a{font-size:17px!important;font-weight:600!important;opacity:1!important;white-space:nowrap}
+.topo nav{gap:1.3rem!important}
+.topo .acoes .bt,.bt,.menu-mob,.topbar a,.topbar button{font-size:16px!important;font-weight:700!important;white-space:nowrap}
+.topo .acoes .bt{padding:.7rem 1.2rem!important}
+.topbar nav a,.topbar .links a{font-size:17px!important;font-weight:600!important}
+#navbar .btn,.nav-cta .btn,.nav-right .btn,.nav-links+div .btn{font-size:16px!important;font-weight:700!important;white-space:nowrap}
+.btn,.btn-ebook,.btn-wpp,.btn-form,.btn-back,.btn-sub,.back-link,.mob-cta a,.mob-menu a,.hero-badge,.tag,.bncc-tag,.dtag,.sec-divider .dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.op.chip,.cs-badge p,.cameleon-badge .cb-text,.cta-ey,.step-num,.step,.qopt,.chip,.pill{font-size:16px!important}
+.hero-badge,.tag,.bncc-tag,.dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.chip,.pill{padding:.5em 1.1em!important;line-height:1.3!important}
+.cs-badge span,.cameleon-badge .cb-sub,.pillar p,.step-card p,.jor-step p,.jor-step h4,.cta-note,.cta-desc,.pain-cta-strip p,.fg label,.mfg label,label,.consent label,.access-link-box strong,.access-link-box a,.tabela span,.flip-f small,.flip-hint,.ms,.ft-bot p,.ft-bot a,.ft-brand>p,.ft-col ul li a,.cta-share p,.back-link{font-size:max(14px,1em)!important}
+.ft-bot p,.ft-bot a,.ft-brand>p,.ft-col ul li a{color:rgba(255,255,255,.78)!important}
+@media(max-width:768px){
+#vr-strip .container>div{min-width:0;max-width:100%}
+#vr-strip .container>div:last-child{flex-shrink:1!important;width:100%}
+#vr-strip .container>div:last-child>div{flex:1 1 120px;padding:.8rem .9rem!important}
+.btn,.btn-ebook,.btn-wpp,.btn-form,.btn-back,.btn-sub,.back-link,.mob-cta a,.mob-menu a,.hero-badge,.tag,.bncc-tag,.dtag,.sec-divider .dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.op.chip,.cs-badge p,.cameleon-badge .cb-text,.cta-ey,.step-num,.step,.qopt,.chip,.pill{font-size:15px!important}
+.mob-menu a{font-size:17px!important;font-weight:600!important}
+}
+</style>
+<style id="ondas-2026">
+/* Ondas: 3 linhas paralelas, traço Turquesa em fundo escuro e Azul Maré em fundo claro, sem preenchimento */
+.onda{display:block;color:#126782;margin:0 0 .9rem;flex:none}
+.onda.on-dk{color:#2CA6A4}
+.onda.onda-div{margin:0 auto 1.4rem}
+.onda.ctr{margin-left:auto;margin-right:auto}
+.onda+.h2::after,.onda+.tt::after{display:none!important}
+</style>
+<style id="piso-2026">
+/* Piso de leitura: apoio 14px; botões, pílulas e chips 16px (15px no celular) */
+section#hero>div:nth-child(2)>div:nth-child(4)>span:nth-child(1){font-size:14px!important}
+section#hero>div:nth-child(2)>div:nth-child(6)>div:nth-child(1)>span:nth-child(2){font-size:14px!important}
+section#hero>div:nth-child(2)>div:nth-child(6)>div:nth-child(2)>span:nth-child(2){font-size:14px!important}
+section#hero>div:nth-child(2)>div:nth-child(6)>div:nth-child(3)>span:nth-child(2){font-size:14px!important}
+section#hero>div:nth-child(2)>div:nth-child(6)>div:nth-child(4)>span:nth-child(2){font-size:14px!important}
+section#pain>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
+section#pain>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>p:nth-child(3){font-size:14px!important}
+section#pain>div:nth-child(1)>div:nth-child(2)>div:nth-child(2)>p:nth-child(3){font-size:14px!important}
+section#pain>div:nth-child(1)>div:nth-child(2)>div:nth-child(3)>p:nth-child(3){font-size:14px!important}
+section#pain>div:nth-child(1)>div:nth-child(2)>div:nth-child(4)>p:nth-child(3){font-size:14px!important}
+section#solucao>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
+section#quiz>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
+span#qscore{font-size:14px!important}
+section#galeria>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
+section#impacto>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
+section#impacto>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(2){font-size:14px!important}
+section#impacto>div:nth-child(1)>div:nth-child(2)>div:nth-child(3)>div:nth-child(2){font-size:14px!important}
+section#impacto>div:nth-child(1)>div:nth-child(2)>div:nth-child(5)>div:nth-child(2){font-size:14px!important}
+section#impacto>div:nth-child(1)>div:nth-child(2)>div:nth-child(7)>div:nth-child(2){font-size:14px!important}
+section#inovacao>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#inovacao>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(2)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#inovacao>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(3)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#ganhos>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
+section#ganhos>div:nth-child(1)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#ganhos>div:nth-child(1)>div:nth-child(3)>div:nth-child(2)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#ganhos>div:nth-child(1)>div:nth-child(3)>div:nth-child(3)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#ganhos>div:nth-child(1)>div:nth-child(3)>div:nth-child(4)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#ganhos>div:nth-child(1)>div:nth-child(3)>div:nth-child(5)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#ganhos>div:nth-child(1)>div:nth-child(3)>div:nth-child(6)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#jornada>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(1)>div:nth-child(2){font-size:14px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(2)>div:nth-child(2){font-size:14px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(3)>div:nth-child(2){font-size:14px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(4)>div:nth-child(2){font-size:14px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-child(1){font-size:16px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-child(2){font-size:16px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-child(3){font-size:16px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-child(4){font-size:16px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-child(5){font-size:16px!important}
+div#t0>ul:nth-child(2)>li:nth-child(1){font-size:14px!important}
+div#t0>ul:nth-child(2)>li:nth-child(2){font-size:14px!important}
+div#t0>ul:nth-child(2)>li:nth-child(3){font-size:14px!important}
+div#t0>ul:nth-child(2)>li:nth-child(4){font-size:14px!important}
+div#t0>ul:nth-child(2)>li:nth-child(5){font-size:14px!important}
+div#t0>ul:nth-child(2)>li:nth-child(6){font-size:14px!important}
+section#beneficios>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
+div#be0>div:nth-child(1)>div:nth-child(1)>p:nth-child(3){font-size:14px!important}
+div#be0>div:nth-child(1)>div:nth-child(2)>p:nth-child(3){font-size:14px!important}
+div#be0>div:nth-child(1)>div:nth-child(3)>p:nth-child(3){font-size:14px!important}
+div#be0>div:nth-child(1)>div:nth-child(4)>p:nth-child(3){font-size:14px!important}
+section#esg>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
+section#esg>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#esg>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(2)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#esg>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(3)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#esg>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#esg>div:nth-child(1)>div:nth-child(2)>div:nth-child(2)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#esg>div:nth-child(1)>div:nth-child(2)>div:nth-child(3)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#credibilidade>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
+section#credibilidade>div:nth-child(1)>div:nth-child(4)>div:nth-child(1)>p:nth-child(3){font-size:14px!important}
+section#credibilidade>div:nth-child(1)>div:nth-child(4)>div:nth-child(2)>p:nth-child(3){font-size:14px!important}
+section#credibilidade>div:nth-child(1)>div:nth-child(4)>div:nth-child(3)>p:nth-child(3){font-size:14px!important}
+section#credibilidade>div:nth-child(1)>div:nth-child(4)>div:nth-child(4)>p:nth-child(3){font-size:14px!important}
+section#credibilidade>div:nth-child(1)>div:nth-child(4)>div:nth-child(5)>p:nth-child(3){font-size:14px!important}
+section#contato>div:nth-child(1)>div:nth-child(1)>span:nth-child(1){font-size:14px!important}
+section#contato>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>h4:nth-child(1){font-size:20px!important}
+section#contato>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#contato>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(2)>div:nth-child(2)>h4:nth-child(1){font-size:20px!important}
+section#contato>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(2)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#contato>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(3)>div:nth-child(2)>h4:nth-child(1){font-size:20px!important}
+section#contato>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(3)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+section#contato>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(4)>div:nth-child(2)>h4:nth-child(1){font-size:20px!important}
+section#contato>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(4)>div:nth-child(2)>p:nth-child(2){font-size:14px!important}
+@media(max-width:768px){
+section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-child(1){font-size:15px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-child(2){font-size:15px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-child(3){font-size:15px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-child(4){font-size:15px!important}
+section#conteudo>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>button:nth-child(5){font-size:15px!important}
+}
+</style>
+<style id="stats-bncc-2026">
+.proof-bar{display:flex!important;flex-wrap:nowrap!important;justify-content:center!important;align-items:flex-start!important;gap:clamp(1rem,3vw,3rem)!important}
+.proof-item{flex:1 1 0;min-width:0;max-width:260px;text-align:center}
+.proof-item .pl{text-align:center;line-height:1.3}
+@media(max-width:768px){.proof-bar{display:grid!important;grid-template-columns:1fr 1fr!important;gap:1.2rem 1rem!important;max-width:100%!important}.proof-item{max-width:none;align-items:center}}
+</style>
 </head>
 <body>
 
@@ -730,8 +849,8 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
       <li><a href="area/">Área do Educador</a></li>
     </ul>
     <div class="nav-cta">
-      <a href="https://wa.me/5571999972427" target="_blank" rel="noopener" class="btn btn-ghost" style="padding:.44rem 1.1rem;font-size:.81rem;">Falar com Consultor</a>
-      <a href="#cta" class="btn btn-primary" style="padding:.44rem 1.25rem;font-size:.81rem;">Agendar Apresentação</a>
+      <a href="https://wa.me/5571999972427" target="_blank" rel="noopener" class="btn btn-ghost" style="padding:.6rem 1.3rem;font-size:1rem;">Falar com Consultor</a>
+      <a href="#cta" class="btn btn-primary" style="padding:.6rem 1.4rem;font-size:1rem;">Agendar Apresentação</a>
     </div>
     <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -747,8 +866,8 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
   <a href="#contato">Contato</a>
   <a href="area/">Área do Educador</a>
   <div class="mob-cta">
-    <a href="https://wa.me/5571999972427" target="_blank" rel="noopener" class="btn btn-ink" style="padding:.6rem 1.1rem;font-size:.82rem;">Consultor</a>
-    <a href="#cta" class="btn btn-primary" style="padding:.6rem 1.25rem;font-size:.82rem;">Agendar</a>
+    <a href="https://wa.me/5571999972427" target="_blank" rel="noopener" class="btn btn-ink" style="padding:.7rem 1.3rem;font-size:1rem;">Consultor</a>
+    <a href="#cta" class="btn btn-primary" style="padding:.7rem 1.4rem;font-size:1rem;">Agendar</a>
   </div>
 </div>
 
@@ -795,21 +914,21 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
       <div style="font-size:2.8rem;line-height:1;"></div>
       <div>
         <p style="font-family:var(--fh);font-size:1.05rem;font-weight:800;color:var(--white);margin-bottom:.25rem;">Como funciona na prática?</p>
-        <p style="font-size:.88rem;color:rgba(255,255,255,.85);line-height:1.6;max-width:560px;">O aluno coloca os <strong style="color:var(--white);">óculos de realidade virtual</strong> e mergulha em recifes de coral, observa baleias e explora o oceano profundo sem sair da escola, por meio de experiências imersivas de 5 a 10 minutos por aula.</p>
+        <p style="font-size:.95rem;color:rgba(255,255,255,.92);line-height:1.6;max-width:560px;">O aluno coloca os <strong style="color:var(--white);">óculos de realidade virtual</strong> e mergulha em recifes de coral, observa baleias e explora o oceano profundo sem sair da escola, por meio de experiências imersivas de 5 a 10 minutos por aula.</p>
       </div>
     </div>
     <div style="display:flex;gap:.75rem;flex-wrap:wrap;flex-shrink:0;">
-      <div style="background:rgba(255,255,255,.18);border-radius:10px;padding:.75rem 1.1rem;text-align:center;">
+      <div style="background:#0A2342;border-radius:999px;padding:.85rem 1.4rem;text-align:center;">
         <div style="font-size:1.4rem;"></div>
-        <p style="font-size:.72rem;font-weight:700;color:var(--white);margin-top:.3rem;">Oceano imersivo</p>
+        <p style="font-size:1rem;font-weight:700;color:var(--white);margin-top:.35rem;">Oceano imersivo</p>
       </div>
-      <div style="background:rgba(255,255,255,.18);border-radius:10px;padding:.75rem 1.1rem;text-align:center;">
+      <div style="background:#0A2342;border-radius:999px;padding:.85rem 1.4rem;text-align:center;">
         <div style="font-size:1.4rem;"></div>
-        <p style="font-size:.72rem;font-weight:700;color:var(--white);margin-top:.3rem;">Alinhado à BNCC</p>
+        <p style="font-size:1rem;font-weight:700;color:var(--white);margin-top:.35rem;">Alinhado à BNCC</p>
       </div>
-      <div style="background:rgba(255,255,255,.18);border-radius:10px;padding:.75rem 1.1rem;text-align:center;">
+      <div style="background:#0A2342;border-radius:999px;padding:.85rem 1.4rem;text-align:center;">
         <div style="font-size:1.4rem;"></div>
-        <p style="font-size:.72rem;font-weight:700;color:var(--white);margin-top:.3rem;">Qualquer série</p>
+        <p style="font-size:1rem;font-weight:700;color:var(--white);margin-top:.35rem;">Qualquer série</p>
       </div>
     </div>
   </div>
@@ -821,7 +940,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
   <div class="container">
     <div class="pain-intro">
       <span class="lbl lbl-dk fade-up">O Cenário Atual</span>
-      <h2 class="h2 h2-dk fade-up">Sua escola quer se diferenciar.<br>Os pais exigem mais.<br>O mercado também.</h2>
+      <svg class="onda ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">Sua escola quer se diferenciar.<br>Os pais exigem mais.<br>O mercado também.</h2>
       <p class="sub sub-dk fade-up" style="margin:.9rem auto 0;">As escolas que crescem hoje têm algo em comum: oferecem uma experiência educacional que vai além do currículo tradicional.</p>
     </div>
     <div class="pain-grid">
@@ -859,22 +978,22 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
   <div class="container">
     <div class="sol-hd">
       <span class="lbl fade-up">A Solução</span>
-      <h2 class="h2 fade-up">Uma plataforma educacional completa <br>que sua escola apresenta com orgulho.</h2>
+      <svg class="onda on-dk ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 fade-up">Uma plataforma educacional completa <br>que sua escola apresenta com orgulho.</h2>
     </div>
     <p class="sol-desc fade-up">Não é um projeto pontual. Não é um curso avulso. É um ecossistema de aprendizado que combina tecnologia imersiva, conteúdo pedagógico profundo e uma jornada que engaja os alunos ao longo de todo o ano letivo.</p>
     <div class="pillars">
       <div class="pillar fade-up">
-        <div class="p-ico" style="background:rgba(26,143,160,.14);color:#7dd4e8;"><i class="fa-solid fa-vr-cardboard"></i></div>
+        <div class="p-ico" style="background:rgba(26,143,160,.14);color:#8CDBEA;"><i class="fa-solid fa-vr-cardboard"></i></div>
         <h3>Óculos de Realidade Virtual em Sala de Aula</h3>
         <p>O aluno coloca os óculos de realidade virtual e mergulha em recifes de coral, observa baleias e explora o oceano profundo sem sair da escola, por meio de experiências imersivas de 5 a 10 minutos por aula.</p>
       </div>
       <div class="pillar fade-up">
-        <div class="p-ico" style="background:rgba(196,154,60,.14);color:#e8c97a;"><i class="fa-solid fa-book-open"></i></div>
+        <div class="p-ico" style="background:rgba(196,154,60,.14);color:#F3EBDD;"><i class="fa-solid fa-book-open"></i></div>
         <h3>Conteúdo Pedagógico Autoral</h3>
         <p>Mais de 1.300 páginas de conteúdo autoral alinhado à BNCC, organizadas por série e disciplina, prontas para aplicação em sala de aula.</p>
       </div>
       <div class="pillar fade-up">
-        <div class="p-ico" style="background:rgba(122,171,138,.16);color:#aacdb5;"><i class="fa-solid fa-route"></i></div>
+        <div class="p-ico" style="background:rgba(122,171,138,.16);color:#8CDBEA;"><i class="fa-solid fa-route"></i></div>
         <h3>Jornada Gamificada</h3>
         <p>Missões, desafios, trilhas de progressão, conquistas e um avatar oceânico transformam a aprendizagem em uma experiência contínua e envolvente ao longo de todo o ano letivo.</p>
       </div>
@@ -888,7 +1007,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
   <div class="container">
     <div class="quiz-hd">
       <span class="lbl lbl-dk fade-up">Teste seus alunos e você</span>
-      <h2 class="h2 h2-dk fade-up">O oceano está mais perto do que você imagina.</h2>
+      <svg class="onda ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">O oceano está mais perto do que você imagina.</h2>
       <p class="sub sub-dk fade-up" style="margin:.8rem auto 0;">Responda 5 perguntas e descubra o quanto você sabe sobre o oceano. É exatamente esse nível de curiosidade que a Imersão Azul desperta nos alunos.</p>
     </div>
     <div class="quiz-box fade-up" id="quiz-inner">
@@ -929,7 +1048,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
 <section id="galeria">
   <div class="gal-hd container">
     <span class="lbl fade-up">O Mundo que Seus Alunos Vão Conhecer</span>
-    <h2 class="h2 fade-up" style="margin-bottom:.75rem;">Do litoral ao abismo <br>em cada aula.</h2>
+    <svg class="onda on-dk ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 fade-up" style="margin-bottom:.75rem;">Do litoral ao abismo <br>em cada aula.</h2>
   </div>
   <div class="img-grid">
     <div class="ig ig-tall">
@@ -968,7 +1087,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
   <div class="container">
     <div class="imp-intro">
       <span class="lbl fade-up">Escala Real</span>
-      <h2 class="h2 fade-up">Números que comprovam a profundidade da plataforma</h2>
+      <svg class="onda on-dk ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 fade-up">Números que comprovam a profundidade da plataforma</h2>
     </div>
     <div class="counters fade-up">
       <div class="ctr">
@@ -1004,7 +1123,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
         <span class="tag tag-gold">Valor Percebido</span>
         <span class="tag tag-sage">ESG Educacional</span>
       </div>
-      <h2 class="h2 h2-dk fade-up">A Imersão Azul transforma o que os pais veem e o que sentem.</h2>
+      <svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">A Imersão Azul transforma o que os pais veem e o que sentem.</h2>
       <p class="sub sub-dk fade-up" style="margin:.9rem 0 0;">Quando um pai vê o filho saindo de um mergulho virtual no oceano profundo e falando sobre a acidificação dos mares, ele não pensa em "educação ambiental". Ele pensa: <em>"Essa escola é diferente."</em></p>
       <div class="inov-list">
         <div class="inov-item fade-up">
@@ -1056,7 +1175,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
   <div class="container">
     <div class="ganhos-hd">
       <span class="lbl lbl-dk fade-up">O que sua escola ganha</span>
-      <h2 class="h2 h2-dk fade-up">Explore os benefícios.</h2>
+      <svg class="onda ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">Explore os benefícios.</h2>
     </div>
     <p class="ganhos-sub fade-up">Cada card revela um benefício concreto. Assim como a Imersão Azul, o maior valor está além do que se vê na superfície.</p>
     <div class="flip-grid">
@@ -1107,7 +1226,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
   <div class="container">
     <div class="jor-hd">
       <span class="lbl fade-up">Experiência do Aluno</span>
-      <h2 class="h2 fade-up">A jornada que o aluno vai lembrar para sempre.</h2>
+      <svg class="onda on-dk ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 fade-up">A jornada que o aluno vai lembrar para sempre.</h2>
       <p class="sub fade-up" style="margin:.9rem auto 0;text-align:center;">Clique em cada etapa para entender o que o aluno vive.</p>
     </div>
     <div class="jor-track">
@@ -1153,7 +1272,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
   <div class="container cnt-inner">
     <div class="cnt-text">
       <div class="bncc-tag fade-up">Alinhado à BNCC</div>
-      <h2 class="h2 h2-dk fade-up">Mais de 1.300 páginas.<br>Cada uma pronta para ser utilizada em sala de aula.</h2>
+      <svg class="onda" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">Mais de 1.300 páginas.<br>Cada uma pronta para ser utilizada em sala de aula.</h2>
       <p class="sub sub-dk fade-up" style="margin:.85rem 0 0;">Material autoral desenvolvido por especialistas em educação oceânica, organizado por segmento de ensino, disciplina e competências curriculares.</p>
       <div class="cnt-nums fade-up">
         <div class="cnum"><div class="v">1.300<sup style="font-size:.55em">+</sup></div><div class="l">Páginas de conteúdo autoral</div></div>
@@ -1161,7 +1280,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
         <div class="cnum"><div class="v">10<sup style="font-size:.55em">+</sup></div><div class="l">Ecossistemas oceânicos mapeados</div></div>
         <div class="cnum"><div class="v">Multi</div><div class="l">Disciplinas integradas</div></div>
       </div>
-      <p class="fade-up" style="font-size:.83rem;color:var(--ink-md);margin-bottom:.8rem;">Integração curricular com:</p>
+      <p class="fade-up" style="font-size:.92rem;color:var(--ink-md);margin-bottom:.8rem;">Integração curricular com:</p>
       <div class="discs fade-up">
         <span class="dtag">Ciências</span><span class="dtag">Biologia</span><span class="dtag">Geografia</span>
         <span class="dtag">Física</span><span class="dtag">Química</span><span class="dtag">Português</span>
@@ -1241,7 +1360,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
   <div class="container">
     <div class="ben-hd">
       <span class="lbl lbl-dk fade-up">Para Toda a Comunidade Escolar</span>
-      <h2 class="h2 h2-dk fade-up">Cada perfil ganha de um jeito diferente.</h2>
+      <svg class="onda ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up">Cada perfil ganha de um jeito diferente.</h2>
     </div>
     <div class="ben-tabs fade-up">
       <button class="bt active" data-b="be0"> Para a Escola</button>
@@ -1290,7 +1409,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
   <div class="container esg-inner">
     <div class="esg-text">
       <span class="lbl fade-up">Compromisso Real com o Futuro</span>
-      <h2 class="h2 fade-up">ESG não é trend.<br>É responsabilidade e diferencial.</h2>
+      <svg class="onda on-dk" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 fade-up">ESG não é trend.<br>É responsabilidade e diferencial.</h2>
       <p class="sub fade-up" style="margin:.9rem 0 2rem;">A Imersão Azul posiciona sua escola na agenda global da sustentabilidade, unindo credibilidade, indicadores de impacto e consistência pedagógica.</p>
       <div class="esg-pillars">
         <div class="esg-p fade-up">
@@ -1325,14 +1444,14 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
         </div>
       </div>
       <div class="esg-cert">
-        <div class="ec-ico" style="background:rgba(196,154,60,.12);color:#e8c97a;">S</div>
+        <div class="ec-ico" style="background:rgba(196,154,60,.12);color:#F3EBDD;">S</div>
         <div>
           <h4>Social (S)</h4>
           <p>Experiências imersivas que democratizam e ampliam o acesso ao conhecimento sobre os oceanos, especialmente para quem nunca viu o mar.</p>
         </div>
       </div>
       <div class="esg-cert">
-        <div class="ec-ico" style="background:rgba(122,171,138,.14);color:#aacdb5;">G</div>
+        <div class="ec-ico" style="background:rgba(122,171,138,.14);color:#8CDBEA;">G</div>
         <div>
           <h4>Governança (G)</h4>
           <p>Relatórios de impacto, indicadores de engajamento e alinhamento às diretrizes da Década das Nações Unidas da Ciência Oceânica para o Desenvolvimento Sustentável (2021 a 2030), fortalecendo a transparência e a gestão institucional.</p>
@@ -1347,7 +1466,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
 <section id="credibilidade">
   <div class="container">
     <span class="cred-lbl fade-up">Estrutura Institucional</span>
-    <h2 class="h2 h2-dk fade-up" style="margin-bottom:2.5rem;">Idealização, realização e apoios</h2>
+    <svg class="onda ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 h2-dk fade-up" style="margin-bottom:2.5rem;">Idealização, realização e apoios</h2>
     <div class="parceiros-grid fade-up">
       <div class="parceiro-card">
         <div class="parceiro-logo">
@@ -1395,11 +1514,11 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
   <div class="cta-bg"></div>
   <div class="container cta-c">
     <span class="cta-ey fade-up">Pronto para liderar o futuro?</span>
-    <h2 class="cta-h fade-up">Transforme sua escola na referência de <span class="cy">inovação e ESG</span> da sua cidade.</h2>
+    <svg class="onda onda-div on-dk ctr" viewBox="0 0 60 24" width="96" height="38" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="cta-h fade-up">Transforme sua escola na referência de <span class="cy">inovação e ESG</span> da sua cidade.</h2>
     <p class="cta-desc fade-up">Agende uma apresentação gratuita e personalizada. Em 45 minutos, sua equipe pedagógica verá como o Projeto Imersão Azul se encaixa na grade curricular, no calendário escolar e na narrativa que diferencia sua escola.</p>
     <div class="cta-btns fade-up">
-      <a href="#contato" class="btn btn-primary" style="padding:.95rem 2rem;font-size:.97rem;">Agendar Apresentação Gratuita</a>
-      <a href="https://wa.me/5571999972427" target="_blank" rel="noopener" class="btn btn-ghost" style="padding:.95rem 2rem;font-size:.97rem;"><i class="fa-brands fa-whatsapp"></i> Falar com Consultor</a>
+      <a href="#contato" class="btn btn-primary" style="padding:.95rem 2rem;font-size:1rem;">Agendar Apresentação Gratuita</a>
+      <a href="https://wa.me/5571999972427" target="_blank" rel="noopener" class="btn btn-ghost" style="padding:.95rem 2rem;font-size:1rem;"><i class="fa-brands fa-whatsapp"></i> Falar com Consultor</a>
     </div>
     <p class="cta-note fade-up">Sem compromisso. Apresentação gratuita e personalizada para a realidade da sua escola.</p>
   </div>
@@ -1411,7 +1530,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
   <div class="container">
     <div class="ct-hd">
       <span class="lbl fade-up">Contato</span>
-      <h2 class="h2 fade-up">Vamos conversar?</h2>
+      <svg class="onda on-dk ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 class="h2 fade-up">Vamos conversar?</h2>
       <p class="sub fade-up" style="margin:.8rem auto 0;text-align:center;">Nossa equipe está pronta para apresentar a plataforma, responder suas dúvidas e montar uma proposta para a sua escola.</p>
     </div>
     <div class="ct-grid">
@@ -1421,7 +1540,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
           <div><h4>E-mail</h4><p>contato@institutogaiasoul.ong.br</p></div>
         </div>
         <div class="ct-card">
-          <div class="cc-ico" style="background:rgba(34,197,94,.14);color:#3dba6e;"><i class="fa-brands fa-whatsapp"></i></div>
+          <div class="cc-ico" style="background:rgba(34,197,94,.14);color:#2CA6A4;"><i class="fa-brands fa-whatsapp"></i></div>
           <div><h4>WhatsApp</h4><p>(71) 99997-2427</p></div>
         </div>
         <div class="ct-card">

@@ -14,10 +14,10 @@
   <style>
     *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
     :root{
-      --deep:#0d2438;--deep2:#0b1e30;--teal:#1a8fa0;--teal2:#147a8a;
-      --teal-lt:#7dd4e8;--sand:#f0ebe3;--fog:#f5f7f6;--white:#ffffff;
-      --ink:#1a2e3b;--ink-md:#3d5566;--ink-lt:#6b8799;
-      --gold:#c49a3c;--sage:#7aab8a;--coral:#e07060;
+      --deep:#0A2342;--deep2:#0A2342;--teal:#2CA6A4;--teal2:#126782;
+      --teal-lt:#8CDBEA;--sand:#F3EBDD;--fog:#FFFFFF;--white:#ffffff;
+      --ink:#0A2342;--ink-md:#126782;--ink-lt:#2CA6A4;
+      --gold:#329020;--sage:#2CA6A4;--coral:#e07060;
       --muted:rgba(255,255,255,.65);--fh:'Sora',sans-serif;--fb:'Inter',sans-serif;
     }
     html{scroll-behavior:smooth}
@@ -39,7 +39,7 @@
     /* === INSTRUCTION STRIP === */
     .instr{background:var(--white);border-bottom:1px solid rgba(0,0,0,.07);padding:1.4rem 1.5rem}
     .instr-inner{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;justify-content:center;max-width:900px;margin:0 auto}
-    .instr-chip{display:flex;align-items:center;gap:.55rem;font-size:.83rem;color:var(--ink-md);background:var(--fog);border:1px solid rgba(0,0,0,.08);border-radius:8px;padding:.55rem .9rem}
+    .instr-chip{display:flex;align-items:center;gap:.55rem;font-size:.92rem;color:var(--ink-md);background:var(--fog);border:1px solid rgba(0,0,0,.08);border-radius:8px;padding:.55rem .9rem}
     .instr-chip i{color:var(--teal);font-size:.9rem}
 
     /* === ACCESS GATE === */
@@ -54,7 +54,7 @@
     .access-actions .primary{background:var(--teal);color:var(--white)}
     .access-actions .ghost{background:var(--fog);color:var(--ink-md);border:1px solid rgba(0,0,0,.08)}
     .access-form{display:grid;grid-template-columns:1fr auto;gap:.65rem;margin-top:1rem}
-    .access-form input{min-width:0;border:1.5px solid #d7e2e6;border-radius:10px;padding:.82rem .95rem;font:500 .88rem var(--fb);color:var(--ink);outline:none}
+    .access-form input{min-width:0;border:1.5px solid #F3EBDD;border-radius:10px;padding:.82rem .95rem;font:500 .88rem var(--fb);color:var(--ink);outline:none}
     .access-form input:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(26,143,160,.12)}
     .access-form button{border:0;border-radius:10px;padding:.82rem 1.1rem;background:var(--teal);color:var(--white);font:700 .82rem var(--fh);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.45rem}
     .access-form button:disabled{opacity:.72;cursor:not-allowed}
@@ -140,7 +140,7 @@
     .btn-form{background:#2CA6A4}
     .btn-back{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.8rem;border-radius:10px;background:transparent;color:rgba(255,255,255,.75);font-family:var(--fh);font-size:.9rem;font-weight:600;text-decoration:none;border:1.5px solid rgba(255,255,255,.25);transition:border-color .2s,color .2s}
     .btn-back:hover{border-color:rgba(255,255,255,.6);color:var(--white)}
-    .cert-box{max-width:960px;margin:2.5rem auto 0;background:var(--white);border:1px solid #e1e9ec;border-radius:18px;box-shadow:0 8px 30px rgba(0,0,0,.08);display:grid;grid-template-columns:1fr 1.1fr;gap:1.5rem;align-items:center;padding:1rem}
+    .cert-box{max-width:960px;margin:2.5rem auto 0;background:var(--white);border:1px solid #F3EBDD;border-radius:18px;box-shadow:0 8px 30px rgba(0,0,0,.08);display:grid;grid-template-columns:1fr 1.1fr;gap:1.5rem;align-items:center;padding:1rem}
     .cert-box img{width:100%;height:auto;border-radius:12px;display:block}
     .cert-copy{padding:1rem 1rem 1rem .2rem}
     .cert-copy h3{font-family:var(--fh);font-size:1.2rem;color:var(--ink);margin-bottom:.6rem}
@@ -372,6 +372,46 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
 /* cabeçalho branco */
 .topbar{background:#FFFFFF!important;border-bottom:1px solid rgba(10,35,66,.10)!important}
 </style>
+
+<style id="tamanhos-2026">
+/* Tamanhos mínimos: menu 17px/600; botões, pílulas, chips e selos 16px (15px no celular); apoio 14px */
+#navbar .nav-links a,#navbar.scrolled .nav-links a,.nav-links a{font-size:17px!important;font-weight:600!important;white-space:nowrap}
+#navbar .nav-links{gap:1.35rem!important}
+.topo nav a{font-size:17px!important;font-weight:600!important;opacity:1!important;white-space:nowrap}
+.topo nav{gap:1.3rem!important}
+.topo .acoes .bt,.bt,.menu-mob,.topbar a,.topbar button{font-size:16px!important;font-weight:700!important;white-space:nowrap}
+.topo .acoes .bt{padding:.7rem 1.2rem!important}
+.topbar nav a,.topbar .links a{font-size:17px!important;font-weight:600!important}
+#navbar .btn,.nav-cta .btn,.nav-right .btn,.nav-links+div .btn{font-size:16px!important;font-weight:700!important;white-space:nowrap}
+.btn,.btn-ebook,.btn-wpp,.btn-form,.btn-back,.btn-sub,.back-link,.mob-cta a,.mob-menu a,.hero-badge,.tag,.bncc-tag,.dtag,.sec-divider .dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.op.chip,.cs-badge p,.cameleon-badge .cb-text,.cta-ey,.step-num,.step,.qopt,.chip,.pill{font-size:16px!important}
+.hero-badge,.tag,.bncc-tag,.dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.chip,.pill{padding:.5em 1.1em!important;line-height:1.3!important}
+.cs-badge span,.cameleon-badge .cb-sub,.pillar p,.step-card p,.jor-step p,.jor-step h4,.cta-note,.cta-desc,.pain-cta-strip p,.fg label,.mfg label,label,.consent label,.access-link-box strong,.access-link-box a,.tabela span,.flip-f small,.flip-hint,.ms,.ft-bot p,.ft-bot a,.ft-brand>p,.ft-col ul li a,.cta-share p,.back-link{font-size:max(14px,1em)!important}
+.ft-bot p,.ft-bot a,.ft-brand>p,.ft-col ul li a{color:rgba(255,255,255,.78)!important}
+@media(max-width:768px){
+.btn,.btn-ebook,.btn-wpp,.btn-form,.btn-back,.btn-sub,.back-link,.mob-cta a,.mob-menu a,.hero-badge,.tag,.bncc-tag,.dtag,.sec-divider .dtag,.level-badge,.welcome-badge,.instr-chip,.badge,.op.chip,.cs-badge p,.cameleon-badge .cb-text,.cta-ey,.step-num,.step,.qopt,.chip,.pill{font-size:15px!important}
+.mob-menu a{font-size:17px!important;font-weight:600!important}
+}
+</style>
+<style id="ondas-2026">
+/* Ondas: 3 linhas paralelas, traço Turquesa em fundo escuro e Azul Maré em fundo claro, sem preenchimento */
+.onda{display:block;color:#126782;margin:0 0 .9rem;flex:none}
+.onda.on-dk{color:#2CA6A4}
+.onda.onda-div{margin:0 auto 1.4rem}
+.onda.ctr{margin-left:auto;margin-right:auto}
+</style>
+<style id="piso-2026">
+/* Piso de leitura: apoio 14px; botões, pílulas e chips 16px (15px no celular) */
+p#accessMessage{font-size:14px!important}
+button#accessSubmit{font-size:16px!important}
+section#accessGate>div:nth-child(1)>div:nth-child(2)>p:nth-child(4){font-size:14px!important}
+footer:nth-child(6)>p:nth-child(1){font-size:14px!important}
+footer:nth-child(6)>p:nth-child(1)>a:nth-child(1){font-size:14px!important}
+footer:nth-child(6)>p:nth-child(1)>a:nth-child(2){font-size:14px!important}
+footer:nth-child(6)>p:nth-child(2){font-size:14px!important}
+@media(max-width:768px){
+button#accessSubmit{font-size:15px!important}
+}
+</style>
 </head>
 <body>
 
@@ -475,7 +515,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
 <div class="sec-title">
   <div class="container">
     <p class="lbl">Ensino Fundamental</p>
-    <h2>1º ao 9º Ano do Fundamental</h2>
+    <svg class="onda ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>1º ao 9º Ano do Fundamental</h2>
   </div>
 </div>
 
@@ -757,7 +797,7 @@ h1,h2,h3,h4,.h2,.hero-h1,.cta-h,.mq,.hero h1,.pain-card h3,.pillar h3,.inov-item
 
 <!-- CTA avaliação -->
 <div class="cta-share">
-  <h2>Avalie o volume da sua série </h2>
+  <svg class="onda on-dk ctr" viewBox="0 0 60 24" width="48" height="19" aria-hidden="true" focusable="false"><path d="M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>Avalie o volume da sua série </h2>
   <p>Nesta página, você terá acesso à coleção completa da Coleção Imersão Azul. Após a leitura do volume correspondente à série ou ao ano em que leciona, preencha o questionário de avaliação pedagógica e compartilhe sua percepção sobre o conteúdo. Sua participação é fundamental para o aprimoramento da coleção e para o processo de validação pedagógica do projeto.</p>
   <div class="share-btns">
     <a href="https://docs.google.com/forms/d/e/1FAIpQLSfc1Glc_djX6eiIwIjn5tdJf62eccWNRQ9BC-y1c60pS9Mjsg/viewform?usp=header"
