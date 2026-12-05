@@ -422,11 +422,19 @@ footer:nth-child(6)>p:nth-child(2){font-size:14px!important}
 button#accessSubmit{font-size:15px!important}
 }
 </style>
+<style id="onda-2026">
+/* ondinha da Milena no lugar dos traços/arcos soltos dos títulos */
+.h2::after,.cta-h::after,.tt::after,.cab h2::after{content:"";display:block;width:48px;height:19px;border:0!important;border-radius:0!important;margin-top:.9rem!important;margin-bottom:1.1rem!important;background:var(--onda,#126782)!important;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 24'%3E%3Cpath d='M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 24'%3E%3Cpath d='M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain}
+.lbl::before,.prof::before,.hero .badge::before{display:none!important}
+.hero h1::after{content:"";display:block;width:48px;height:19px;margin-top:.9rem;background:#126782;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 24'%3E%3Cpath d='M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 24'%3E%3Cpath d='M2 5q7-6 14 0t14 0t14 0t14 0M2 12q7-6 14 0t14 0t14 0t14 0M2 19q7-6 14 0t14 0t14 0t14 0' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain}
+.escuro,#solucao,#jornada,#galeria,#impacto,#contato,#cta,.hero,footer{--onda:#2CA6A4}
+.s-mare.escuro,#esg{--onda:#8CDBEA}
+</style>
 </head>
 <body>
 
 <header class="topbar">
-  <a href="professores.html" style="line-height:0"><img width="400" height="400" src="imagens/logo-projeto-imersao-azul-oficial-2026-05-27.webp" alt="Projeto Imersão Azul"/></a>
+  <a href="portal/acesso/" style="line-height:0"><img width="400" height="400" src="imagens/logo-projeto-imersao-azul-oficial-2026-05-27.webp" alt="Projeto Imersão Azul"/></a>
 </header>
 
 <!-- Hero personalizado -->
@@ -459,8 +467,8 @@ button#accessSubmit{font-size:15px!important}
       </form>
       <p class="access-note">Por questões de segurança e rastreabilidade, cada tentativa de acesso registra automaticamente a data, o horário, o número informado, o navegador utilizado e o endereço IP disponibilizado pelo servidor.</p>
       <div class="access-actions" id="accessActions" hidden>
-        <a href="professores.html#cta-download" class="primary">Fazer cadastro</a>
-        <a href="professores.html" class="ghost">Voltar ao início</a>
+        <a href="portal/acesso/" class="primary">Fazer cadastro</a>
+        <a href="portal/acesso/" class="ghost">Voltar ao início</a>
       </div>
     </div>
   </div>
@@ -814,7 +822,7 @@ button#accessSubmit{font-size:15px!important}
        target="_blank" rel="noopener" class="btn-form">
       Responder questionário
     </a>
-    <a href="professores.html" class="btn-back">
+    <a href="portal/acesso/" class="btn-back">
       Voltar ao início
     </a>
   </div>
